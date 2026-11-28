@@ -8,6 +8,7 @@
  * - Everyone else gets analytics by default and can opt out any time from
  *   the "Cookie settings" link in the footer.
  * - The choice is remembered for 12 months (localStorage), then asked again.
+ * - ?internal=on marks this browser as ours (traffic_type=internal, filtered out in GA).
  */
 (function () {
   var GA_ID = 'G-F8CX00NGGY';
@@ -48,8 +49,17 @@
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
     document.head.appendChild(s);
     gtag('js', new Date());
-    gtag('config', GA_ID);
+    gtag('config', GA_ID, internal() ? { traffic_type: 'internal' } : {});
   }
+  /* Our own visits (28 Nov 2026): open any CommandHQ page once with ?internal=on in each browser we use
+   * (?internal=off undoes it). Those visits are sent with traffic_type=internal, and GA's "Internal Traffic"
+   * data filter leaves them out of the reports. Nothing changes for visitors. */
+  var IKEY = 'krida-internal';
+  try {
+    var m = /[?&]internal=(on|off)\b/.exec(location.search);
+    if (m) { if (m[1] === 'on') localStorage.setItem(IKEY, '1'); else localStorage.removeItem(IKEY); }
+  } catch (e) {}
+  function internal() { try { return localStorage.getItem(IKEY) === '1'; } catch (e) { return false; } }
   function clearGaCookies() {
     document.cookie.split(';').forEach(function (c) {
       var name = c.split('=')[0].trim();
