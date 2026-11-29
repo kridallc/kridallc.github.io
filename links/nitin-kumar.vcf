@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Kumar;Nitin;;;PhD
+FN:Nitin Kumar, PhD
+ORG:Krida LLC
+TITLE:Founder
+EMAIL;TYPE=INTERNET,WORK:nitin@kridallc.com
+URL:https://kridallc.com/links/
+ADR;TYPE=WORK:;;;Golden;CO;;USA
+NOTE:Met via Krida card. Apps: CommandHQ, Maths Dash, Swarm Dodge, CrystalRoom.
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/nkumar-founder/
+END:VCARD
