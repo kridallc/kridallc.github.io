@@ -6,19 +6,34 @@
   <title>Get Maths Dash</title>
   <meta name="robots" content="noindex" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F8CX00NGGY"></script>
   <script>
+    /* Smart store link (1 Dec 2026): sends iPhone/iPad to the App Store, Android to Google Play, others to the site.
+     * ?src=<post tag> (e.g. r1202-tiktok) is recorded as md_store_redirect in GA and carried into the stores:
+     * App Store campaign ct=<src> (App Store Connect › Acquisition › Campaigns) and Play install referrer utm_source=<src>.
+     * Without src it behaves as before (the app's share link: utm_source=share). */
+    window.dataLayer = window.dataLayer || []; function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-F8CX00NGGY', (function(){ try { return localStorage.getItem('krida-internal') === '1' ? { traffic_type: 'internal' } : {}; } catch (e) { return {}; } })());
     (function () {
       var ua = navigator.userAgent || '';
       var ios = /iPhone|iPad|iPod/.test(ua) ||
                 (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); // iPadOS
       var android = /Android/.test(ua);
-      var apple = 'https://apps.apple.com/app/id6698856562';
+      var src = (/[?&]src=([A-Za-z0-9_.-]{1,40})/.exec(location.search) || [])[1] || '';
+      var apple = src ? 'https://apps.apple.com/app/apple-store/id6698856562?pt=126462323&ct=' + encodeURIComponent(src) + '&mt=8'
+                      : 'https://apps.apple.com/app/id6698856562';
       // referrer= is read by Google Play and handed to the app on first
       // launch, so shared installs show up in analytics as their own source.
       var play = 'https://play.google.com/store/apps/details?id=com.krida.mathsdash' +
-                 '&referrer=' + encodeURIComponent('utm_source=share&utm_medium=app&utm_campaign=speed_record');
+                 '&referrer=' + encodeURIComponent(src ? 'utm_source=' + src + '&utm_medium=social&utm_campaign=reach'
+                                                       : 'utm_source=share&utm_medium=app&utm_campaign=speed_record');
       var site = '/mathsdash/';
-      window.location.replace(ios ? apple : android ? play : site);
+      var dest = ios ? apple : android ? play : site, gone = false;
+      function go() { if (!gone) { gone = true; window.location.replace(dest); } }
+      gtag('event', 'md_store_redirect', { platform: ios ? 'ios' : android ? 'android' : 'other', src: src || '(none)',
+                                          transport_type: 'beacon', event_callback: go });
+      setTimeout(go, 700);   // never hold a visitor more than 0.7 s if analytics is blocked
     })();
   </script>
   <style>
