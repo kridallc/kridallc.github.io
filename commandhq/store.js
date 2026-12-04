@@ -11,7 +11,7 @@ window.CHQ_STORE = {
   // App Store Connect › Apps › CommandHQ › App Analytics › Campaigns: the "pt" provider token.
   // With it set, every store button carries a campaign (ct) naming its page and section,
   // so App Analytics shows downloads per button. Empty = plain links.
-  pt: ''
+  pt: '126462323'
 };
 /* Campaign name for one store button: page + section, e.g. "web-pricing-plans" (≤ 40 chars). */
 window.chqCampaign = function (a) {
