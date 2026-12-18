@@ -97,7 +97,7 @@
   <main>
     <div class="page-hero">
       <h1><span>Privacy</span> Policy</h1>
-      <p class="meta">Maths Dash · Krida LLC · Last updated: September 2026</p>
+      <p class="meta">Maths Dash · Krida LLC · Last updated: December 2026</p>
     </div>
 
     <div class="toc">
@@ -125,7 +125,7 @@
       <h2 id="overview">1. Overview</h2>
       <p>Maths Dash ("the App") is developed and operated by Krida LLC, an independent app studio based in Golden, Colorado, USA ("we," "us," or "our"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application and any related web pages.</p>
       <p>By downloading and using Maths Dash, you agree to the collection and use of information in accordance with this policy. If you do not agree with any part of this policy, please discontinue use of the App.</p>
-      <div class="highlight-box"><p><strong>Summary:</strong> Maths Dash collects minimal data. We use Firebase for authentication, secure data storage, and usage analytics. We do not sell your personal data. All payments are processed by Apple or Google, depending on your platform.</p></div>
+      <div class="highlight-box"><p><strong>Summary:</strong> Maths Dash collects minimal data. We use Firebase for authentication, secure data storage, and usage analytics. To measure our own advertising, the App sends a small number of events (installs and app opens, free-trial starts, and subscription purchases) to Meta; it does not collect your device's advertising identifier. We do not sell your personal data. All payments are processed by Apple or Google, depending on your platform.</p></div>
 
       <h2 id="collect">2. Information We Collect</h2>
 
@@ -154,8 +154,20 @@
       </ul>
       <p>This data is keyed to your account identifier — an opaque Firebase user ID, never your name or email address — and is analysed in aggregate. It is used solely to improve the App's performance and user experience, and is never used to identify you by name.</p>
 
+      <h3>Advertising Measurement Data (Meta)</h3>
+      <p>The App includes Meta's software development kit (the Facebook SDK) so that we can tell whether our advertising on Meta's platforms leads to installs and subscriptions. Through it, the App sends Meta Platforms the following events:</p>
+      <ul>
+        <li><strong>Installs and app opens:</strong> that the App was installed and when it is opened.</li>
+        <li><strong>Free-trial starts:</strong> that a free trial began, with the plan (product ID) and the store's order reference.</li>
+        <li><strong>Subscription purchases:</strong> that a subscription was paid for, with the plan (product ID), the price and currency, and the store's order reference.</li>
+      </ul>
+      <p>Along with these events, Meta's SDK receives technical information such as your device model, operating system and app version, your IP address, and an identifier the SDK generates for this installation of the App. The App does not collect your device's advertising identifier (the IDFA on iOS or the advertising ID on Android), does not ask for permission to track you across other companies' apps and websites, and does not send your name, email address, or learning progress to Meta.</p>
+
+      <h3>Handwriting Input</h3>
+      <p>When you write an answer by hand, your strokes are recognised on your device using Google ML Kit's digital ink recognition. Your handwriting is not sent to us or to Google and is not stored. ML Kit downloads its recognition model from Google the first time it is needed, and Google may collect limited technical and diagnostic information about how ML Kit performs on your device, as described in its terms.</p>
+
       <h3>Subscription and Purchase Data</h3>
-      <p>All in-app purchases and subscription management are handled entirely by Apple (through the App Store) or Google (through Google Play), depending on your platform. Krida LLC does not collect, process, or store your payment card information, billing address, Apple ID, or Google account credentials. We receive only a confirmation of your subscription status (active, expired, or cancelled) to grant or revoke access to premium features.</p>
+      <p>All in-app purchases and subscription management are handled entirely by Apple (through the App Store) or Google (through Google Play), depending on your platform. Krida LLC does not collect, process, or store your payment card information, billing address, Apple ID, or Google account credentials. We receive a confirmation of your subscription status (active, expired, or cancelled) to grant or revoke access to premium features. When a free trial or a subscription starts, the App also records that event (the plan, the price and currency, and the store's order reference) in our analytics and sends it to Meta as described above.</p>
 
       <h3>Device and Technical Data</h3>
       <p>Our third-party service providers may automatically collect certain technical information when you use the App, including your IP address (used for general location inference and security), device identifiers, and log data. This is governed by those providers' own privacy policies.</p>
@@ -168,6 +180,12 @@
 
       <h3>Firebase (Google LLC)</h3>
       <p>We use Firebase Authentication to manage user sign-in, Firebase Firestore to securely store user profiles and learning progress, Firebase Analytics for usage insights, and Firebase Crashlytics for crash detection and diagnostics. Data collected through Firebase is subject to Google's Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+
+      <h3>Meta (Meta Platforms, Inc.)</h3>
+      <p>We use Meta's Facebook SDK to measure our advertising, as described under "Advertising Measurement Data (Meta)" above. Meta handles the data it receives under its own terms and Privacy Policy: <a href="https://www.facebook.com/privacy/policy/" target="_blank">facebook.com/privacy/policy</a></p>
+
+      <h3>Google ML Kit (Google LLC)</h3>
+      <p>We use Google ML Kit to recognise handwritten answers on your device, as described under "Handwriting Input" above. ML Kit's terms apply: <a href="https://developers.google.com/ml-kit/terms" target="_blank">developers.google.com/ml-kit/terms</a></p>
 
       <h3>Apple Sign-In (Apple Inc.)</h3>
       <p>Apple Sign-In is available as an authentication option. Apple may provide us with a unique user identifier and, at your option, a private relay email address. This data is used only for authentication purposes. Apple's Privacy Policy applies: <a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></p>
@@ -184,17 +202,19 @@
         <li><strong>Authentication:</strong> To verify your identity and maintain your signed-in session.</li>
         <li><strong>Personalisation:</strong> To save and restore your learning progress, coin balance, streaks, and preferences across sessions.</li>
         <li><strong>App Improvement:</strong> To understand how users interact with the App, identify bugs, and improve features and performance.</li>
+        <li><strong>Advertising Measurement:</strong> To understand whether our advertising leads to installs, free trials, and subscriptions.</li>
         <li><strong>Subscription Management:</strong> To verify your subscription status and provide appropriate access to premium content.</li>
         <li><strong>Customer Support:</strong> To respond to your questions, feedback, and support requests.</li>
         <li><strong>Legal Compliance:</strong> To comply with applicable laws, regulations, and lawful legal processes.</li>
         <li><strong>Security and Fraud Prevention:</strong> To detect, prevent, and address technical issues, fraud, and abuse of the App.</li>
       </ul>
-      <p>We do not use your information for advertising, behavioral profiling, or any purpose not listed above. We do not share data with advertising networks.</p>
+      <p>The App does not show advertisements, and we do not use your information for behavioral profiling or any purpose not listed above. We share the limited events described in Section 2 with Meta to measure our own advertising; we do not collect your advertising identifier, and we do not share your name, email address, or learning progress with Meta or any advertising network.</p>
 
       <h2 id="sharing">5. Data Sharing and Disclosure</h2>
       <p>Krida LLC does not sell, trade, rent, or otherwise transfer your personal information to third parties for commercial purposes. We may share information only in the following limited circumstances:</p>
       <ul>
         <li><strong>Service Providers:</strong> We share data with Google (Firebase) as described above, solely to operate the App. These providers are contractually bound to protect your data and may not use it for their own commercial purposes beyond the services they provide to us.</li>
+        <li><strong>Advertising Measurement:</strong> We share the events described in Section 2 with Meta Platforms so that we can measure our advertising. Meta handles this data under its own terms and privacy policy.</li>
         <li><strong>Legal Requirements:</strong> We may disclose information if required by law, court order, governmental authority, or to protect the rights, property, or safety of Krida LLC, our users, or the public.</li>
         <li><strong>Business Transfers:</strong> In the event of a merger, acquisition, bankruptcy, or sale of Krida LLC's assets, user information may be transferred as part of that transaction. We will provide advance notice via the App or email before your data becomes subject to a materially different privacy policy.</li>
         <li><strong>With Your Consent:</strong> We may share your information for any other purpose with your explicit prior consent.</li>
@@ -246,8 +266,8 @@
         <li>The right to withdraw consent at any time where processing is based on consent, without affecting the lawfulness of prior processing</li>
         <li>The right to lodge a complaint with your national supervisory authority</li>
       </ul>
-      <p><strong>Legal basis for processing:</strong> We process your data on the basis of (a) contractual necessity — to provide the App's services; (b) legitimate interests — to improve the App and prevent abuse; and (c) compliance with legal obligations where applicable.</p>
-      <p>Krida LLC acts as the Data Controller. As we are a US-based entity, transfers of data to the US by our third-party providers (Google/Firebase) are made under standard contractual clauses or equivalent safeguards as maintained by those providers.</p>
+      <p><strong>Legal basis for processing:</strong> We process your data on the basis of (a) contractual necessity — to provide the App's services; (b) legitimate interests — to improve the App, measure our advertising, and prevent abuse; and (c) compliance with legal obligations where applicable.</p>
+      <p>Krida LLC acts as the Data Controller. As we are a US-based entity, transfers of data to the US by our third-party providers (Google/Firebase and Meta) are made under standard contractual clauses or equivalent safeguards as maintained by those providers.</p>
 
       <h2 id="children">11. Children's Privacy</h2>
       <p>Maths Dash is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13 years of age. If you are a parent or guardian and believe your child has provided personal information to us without your consent, please contact us immediately at the address in Section 14. If we determine that we have inadvertently collected personal information from a child under 13, we will take prompt steps to delete that information from our systems.</p>
