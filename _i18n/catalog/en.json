@@ -116,7 +116,8 @@
   "kind": "text",
   "pages": [
    "features/index.html",
-   "support/index.html"
+   "support/index.html",
+   "press/index.html"
   ]
  },
  "17eab4422812": {
@@ -369,7 +370,8 @@
   "en": "Roadmap on iPhone",
   "kind": "attr:alt",
   "pages": [
-   "features/index.html"
+   "features/index.html",
+   "press/index.html"
   ]
  },
  "5c35de972f1f": {
@@ -493,6 +495,13 @@
  },
  "73b72e2f28a2": {
   "en": "And the rest",
+  "kind": "text",
+  "pages": [
+   "features/index.html"
+  ]
+ },
+ "76982a9dca00": {
+  "en": "Optional. Only when you ask or switch it on.",
   "kind": "text",
   "pages": [
    "features/index.html"
@@ -633,13 +642,6 @@
  },
  "8a67281a5971": {
   "en": "App Store privacy label: “Data Not Collected”",
-  "kind": "text",
-  "pages": [
-   "features/index.html"
-  ]
- },
- "8c44f5f5bcf4": {
-  "en": "Optional. Only when you ask.",
   "kind": "text",
   "pages": [
    "features/index.html"
@@ -1184,6 +1186,13 @@
    "press/index.html"
   ]
  },
+ "044cc77836af": {
+  "en": "Yes. CommandHQ has Gantt charts with dependencies on Mac, iPhone and iPad. Gantt is part of CommandHQ Pro, and you can unlock Pro once with a Lifetime purchase instead of a subscription. One purchase covers all your Apple devices.",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
  "056d1792ca41": {
   "en": "Screenshot, full size",
   "kind": "attr:aria-label",
@@ -1205,6 +1214,13 @@
    "index.html"
   ]
  },
+ "096503b3e73d": {
+  "en": "More answers in Support →",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
  "09e0c12928cc": {
   "en": "The Gantt on Mac, iPad and Duo, milestones on the iPhone roadmap, and today’s planned time on your Watch.",
   "kind": "text",
@@ -1215,13 +1231,6 @@
  "0a8e28821211": {
   "en": "→ Steady",
   "kind": "text",
-  "pages": [
-   "index.html"
-  ]
- },
- "0ca46c9b8878": {
-  "en": "CommandHQ checks every deadline against the pace you actually work, shows planned vs actual time, and helps you fix the plan while there’s still time. iPhone, iPad and Mac. No account; your plans never touch our servers.",
-  "kind": "attr:content",
   "pages": [
    "index.html"
   ]
@@ -1296,6 +1305,13 @@
    "index.html"
   ]
  },
+ "1656091bcd22": {
+  "en": "CommandHQ runs on Mac, iPhone, iPad and Apple Watch. On the Watch you see today’s plan, the current time block with a timer, and this week’s milestones, with a warning when one is likely to run late, and you can add tasks by voice. The Watch app works with the iPhone app.",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
  "16bc05688e68": {
   "en": "The app collects nothing: no account, no server that receives your data",
   "kind": "text",
@@ -1319,6 +1335,13 @@
  },
  "1c4b368b03d6": {
   "en": "Real screenshots from the Mac app, in order. Click or tap one to see it full size. The same journey works on iPhone and iPad.",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
+ "1d54b8e59746": {
+  "en": "What people ask about CommandHQ.",
   "kind": "text",
   "pages": [
    "index.html"
@@ -1378,6 +1401,13 @@
    "privacy/index.html",
    "terms/index.html",
    "press/index.html"
+  ]
+ },
+ "26db0f8f21cb": {
+  "en": "CommandHQ forecasts each milestone’s likely finish date from the pace you actually work, and flags the ones likely to be late. It’s an estimate that updates as you work, and forecasts are included on every plan, free too.",
+  "kind": "text",
+  "pages": [
+   "index.html"
   ]
  },
  "28701db9ac24": {
@@ -1492,6 +1522,13 @@
    "press/index.html"
   ]
  },
+ "3e0000827c95": {
+  "en": "CommandHQ, the project management app for people running several projects",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
  "3e761252b3ff": {
   "en": "Likely finish Jan 12",
   "kind": "text",
@@ -1502,6 +1539,13 @@
  "3eb3fc4695f6": {
   "en": "The milestone roadmap on iPhone",
   "kind": "attr:alt",
+  "pages": [
+   "index.html"
+  ]
+ },
+ "4168306f3bfb": {
+  "en": "Can an app tell me if my deadline will slip?",
+  "kind": "text",
   "pages": [
    "index.html"
   ]
@@ -1612,20 +1656,6 @@
    "press/index.html"
   ]
  },
- "5721bbef40b2": {
-  "en": "Instagram",
-  "kind": "attr:title",
-  "pages": [
-   "index.html",
-   "features/index.html",
-   "pricing/index.html",
-   "support/index.html",
-   "videos/index.html",
-   "privacy/index.html",
-   "terms/index.html",
-   "press/index.html"
-  ]
- },
  "57f5f5efbc59": {
   "en": "Menu",
   "kind": "attr:aria-label",
@@ -1669,13 +1699,6 @@
    "index.html"
   ]
  },
- "5f7ffe12ce46": {
-  "en": "The project planner for people running several projects",
-  "kind": "text",
-  "pages": [
-   "index.html"
-  ]
- },
  "5f8674090cc9": {
   "en": "Apple Watch Today list: an overdue task, then the milestones due this week",
   "kind": "attr:alt",
@@ -1685,6 +1708,20 @@
  },
  "60ab790e5aaf": {
   "en": "One plan",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
+ "612ef71d3428": {
+  "en": "CommandHQ runs on Mac, iPhone, iPad and Apple Watch, works offline with no account, and has Gantt charts (Pro) alongside Kanban, Calendar and Roadmap views.",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
+ "6374b38807cb": {
+  "en": "Yes. It’s built for one person running several projects of their own: freelancers, founders, consultants and researchers, for example one project per client (unlimited projects with Pro). It isn’t a team collaboration tool.",
   "kind": "text",
   "pages": [
    "index.html"
@@ -1704,6 +1741,13 @@
    "index.html"
   ]
  },
+ "6a6cccf02233": {
+  "en": "Is there a Gantt chart app for Mac that’s a one-time purchase?",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
  "6be0d91c250f": {
   "en": "CommandHQ on social media",
   "kind": "attr:aria-label",
@@ -1716,6 +1760,13 @@
    "privacy/index.html",
    "terms/index.html",
    "press/index.html"
+  ]
+ },
+ "6c0fe328fddd": {
+  "en": "Which project app works on Mac, iPhone, iPad and Apple Watch, offline, with Gantt charts?",
+  "kind": "text",
+  "pages": [
+   "index.html"
   ]
  },
  "70f8bb9a8a53": {
@@ -1809,6 +1860,13 @@
    "index.html"
   ]
  },
+ "81d3d325e54f": {
+  "en": "CommandHQ is a project management app for Mac, iPhone, iPad and Apple Watch: Gantt charts, Kanban, calendar time-blocking and forecasts of which deadlines are likely to slip. Works offline with no account; none of your data goes to our servers.",
+  "kind": "attr:content",
+  "pages": [
+   "index.html"
+  ]
+ },
  "822f7daf0554": {
   "en": "<strong>Your data outlives the app.</strong>If CommandHQ ever stopped, you would keep every project and could read it anywhere.",
   "kind": "text",
@@ -1837,29 +1895,8 @@
    "press/index.html"
   ]
  },
- "84272279bd41": {
-  "en": "CommandHQ — Project planner that shows which deadlines are likely to slip",
-  "kind": "text",
-  "pages": [
-   "index.html"
-  ]
- },
  "8431395b5208": {
   "en": "CommandHQ on X",
-  "kind": "attr:aria-label",
-  "pages": [
-   "index.html",
-   "features/index.html",
-   "pricing/index.html",
-   "support/index.html",
-   "videos/index.html",
-   "privacy/index.html",
-   "terms/index.html",
-   "press/index.html"
-  ]
- },
- "844f8b21c8ea": {
-  "en": "CommandHQ on Instagram",
   "kind": "attr:aria-label",
   "pages": [
    "index.html",
@@ -1916,6 +1953,13 @@
  },
  "95b0fbc95565": {
   "en": "Next milestone: about 6 days late",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
+ "9a1fc1731f62": {
+  "en": "Questions",
   "kind": "text",
   "pages": [
    "index.html"
@@ -2019,6 +2063,13 @@
    "index.html"
   ]
  },
+ "ae2fe581e7ee": {
+  "en": "<strong>AI only when you ask or switch it on.</strong>On-device, Ollama on your Mac, or your own key. Settings shows exactly what gets sent.",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
  "b15fdbb4648e": {
   "en": "Save a plan and compare it with what actually happened",
   "kind": "text",
@@ -2074,27 +2125,6 @@
   "pages": [
    "index.html",
    "features/index.html"
-  ]
- },
- "bb12e8aaaecc": {
-  "en": "Threads",
-  "kind": "attr:title",
-  "pages": [
-   "index.html",
-   "features/index.html",
-   "pricing/index.html",
-   "support/index.html",
-   "videos/index.html",
-   "privacy/index.html",
-   "terms/index.html",
-   "press/index.html"
-  ]
- },
- "bb617e9fbb74": {
-  "en": "<strong>AI only when you ask.</strong>On-device, Ollama on your Mac, or your own key. Settings shows exactly what gets sent.",
-  "kind": "text",
-  "pages": [
-   "index.html"
   ]
  },
  "bbfa773e5a63": {
@@ -2153,6 +2183,13 @@
    "press/index.html"
   ]
  },
+ "cf270c9f2cf5": {
+  "en": "Yes. There is no sign-up and no CommandHQ account. Your projects are files on your devices, and none of your data goes to our servers. Syncing between your devices is optional and runs through your own iCloud.",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
  "d0a1f3d510a1": {
   "en": "Works on its own on iPhone, iPad or Mac, with Apple Watch alongside. No account, and your plans never touch our servers.",
   "kind": "text",
@@ -2202,20 +2239,6 @@
    "index.html"
   ]
  },
- "d7250e5f16ac": {
-  "en": "CommandHQ on Threads",
-  "kind": "attr:aria-label",
-  "pages": [
-   "index.html",
-   "features/index.html",
-   "pricing/index.html",
-   "support/index.html",
-   "videos/index.html",
-   "privacy/index.html",
-   "terms/index.html",
-   "press/index.html"
-  ]
- },
  "daf16c03e6c3": {
   "en": "Bluesky",
   "kind": "attr:title",
@@ -2228,6 +2251,13 @@
    "privacy/index.html",
    "terms/index.html",
    "press/index.html"
+  ]
+ },
+ "db8fd858deaf": {
+  "en": "Does CommandHQ work offline, without an account?",
+  "kind": "text",
+  "pages": [
+   "index.html"
   ]
  },
  "dd3b86d1ef21": {
@@ -2310,8 +2340,7 @@
    "support/index.html",
    "videos/index.html",
    "privacy/index.html",
-   "terms/index.html",
-   "press/index.html"
+   "terms/index.html"
   ]
  },
  "e6e086d92986": {
@@ -2349,6 +2378,13 @@
    "index.html"
   ]
  },
+ "e9e1c81fc0fd": {
+  "en": "Is there a project management app for Apple Watch?",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
  "ee0ca048fd6e": {
   "en": "The calendar block recording time, with its stop button",
   "kind": "attr:alt",
@@ -2358,6 +2394,13 @@
  },
  "ef6dffaeb16e": {
   "en": "<b>Counted in the project</b><span>The project dashboard picks it up at once: <strong>16 tasks, 6 to do</strong>.</span>",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
+ "f0cfb746e7a6": {
+  "en": "CommandHQ — Project management app with Gantt charts and deadline forecasts",
   "kind": "text",
   "pages": [
    "index.html"
@@ -2412,9 +2455,23 @@
    "press/index.html"
   ]
  },
+ "ff9ca00274cb": {
+  "en": "Is it good for freelancers with several clients?",
+  "kind": "text",
+  "pages": [
+   "index.html"
+  ]
+ },
  "018c3796c32e": {
   "en": "Portfolio on Mac",
   "kind": "attr:alt",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "035eb7eb301f": {
+  "en": "App icon<br /><small>PNG · 1024 px, transparent corners</small>",
+  "kind": "text",
   "pages": [
    "press/index.html"
   ]
@@ -2426,15 +2483,22 @@
    "press/index.html"
   ]
  },
- "0f5d526ea48b": {
-  "en": "Device lineup<br /><small>WebP · 1920 px</small>",
+ "16010f75b03a": {
+  "en": "Free to use in coverage of CommandHQ. Please don’t alter the icon. Screenshots show the real app; any forecast shown is an estimate from that project’s recent pace.",
   "kind": "text",
   "pages": [
    "press/index.html"
   ]
  },
- "12e21f532366": {
-  "en": "<strong>Private by design.</strong> Plain files in your own iCloud, “Data Not Collected”, AI only when you ask.",
+ "1941de59eb42": {
+  "en": "<strong>Planned vs actual time.</strong> Compares scheduled time with recorded time, from calendar blocks, timers and an optional Autolog on the Mac.",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "1abc809d24ab": {
+  "en": "CommandHQ is a native project manager for individuals on Mac, iPhone and iPad that estimates milestone finish dates from recent progress and lets you preview and approve revised schedules.",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2442,6 +2506,13 @@
  },
  "20e338624cee": {
   "en": "Assets",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "26f5aa73e1b7": {
+  "en": "<strong>Local-first and private.</strong> Projects are files on your devices with optional iCloud sync, no account, and the “Data Not Collected” label. AI runs only when you ask or switch it on, with the provider you choose.",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2468,8 +2539,22 @@
    "press/index.html"
   ]
  },
+ "3936054498ab": {
+  "en": "Today on Apple Watch",
+  "kind": "attr:alt",
+  "pages": [
+   "press/index.html"
+  ]
+ },
  "396c2137a0b5": {
   "en": "Short description",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "3d7efd30e9f0": {
+  "en": "Apple Watch · Today<br /><small>WebP · 416 px</small>",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2489,8 +2574,15 @@
    "press/index.html"
   ]
  },
- "4863bd7c9077": {
-  "en": "Social card<br /><small>JPG · 1200×630</small>",
+ "45da4f6f7e77": {
+  "en": "CommandHQ connects tasks, milestones, calendar time, time tracking and canvases for people managing several projects at once. It estimates when each milestone is likely to finish from your recent pace and highlights deadlines likely to slip. Forecasts are free on every plan; with Replan (Pro), you can preview new dates that match your pace and approve them.",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "4988e1bd9294": {
+  "en": "Download all as PNG (zip, 4 MB)",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2510,22 +2602,15 @@
    "press/index.html"
   ]
  },
+ "59157ba0b8c7": {
+  "en": "@commandhqapp on <a href=\"https://x.com/commandhqapp\" rel=\"noopener\">X</a>, <a href=\"https://bsky.app/profile/commandhqapp.bsky.social\" rel=\"noopener\">Bluesky</a>, <a href=\"https://www.youtube.com/@commandhqapp\" rel=\"noopener\">YouTube</a>, <a href=\"https://www.facebook.com/commandhqapp\" rel=\"noopener\">Facebook</a>",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
  "599d0f424006": {
   "en": "About the developer",
-  "kind": "text",
-  "pages": [
-   "press/index.html"
-  ]
- },
- "59e093ecc3e3": {
-  "en": "@commandhqapp on <a href=\"https://www.instagram.com/commandhqapp/\" rel=\"noopener\">Instagram</a>, <a href=\"https://x.com/commandhqapp\" rel=\"noopener\">X</a>, <a href=\"https://www.threads.com/@commandhqapp\" rel=\"noopener\">Threads</a>, <a href=\"https://bsky.app/profile/commandhqapp.bsky.social\" rel=\"noopener\">Bluesky</a>, <a href=\"https://www.youtube.com/@commandhqapp\" rel=\"noopener\">YouTube</a>, <a href=\"https://www.facebook.com/commandhqapp\" rel=\"noopener\">Facebook</a>",
-  "kind": "text",
-  "pages": [
-   "press/index.html"
-  ]
- },
- "613fa61067ce": {
-  "en": "<strong>Forecasts and replans you approve.</strong> Dates come from actual pace, as a likely range with a stated confidence level. CommandHQ never quietly reschedules your week.",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2538,8 +2623,43 @@
    "press/index.html"
   ]
  },
+ "67c1d2078f3b": {
+  "en": "Dashboard on Mac, light mode",
+  "kind": "attr:alt",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "6c2a1d0cf174": {
+  "en": "Live transcription while recording and Apple’s on-device AI need macOS 26 or later; on-device AI also needs Apple silicon with Apple Intelligence turned on.",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "6e4dba7ee8e3": {
+  "en": "Mac (macOS 15+, Apple silicon and Intel), iPhone and iPad (iOS / iPadOS 18+, including iPhone Duo), Apple Watch (watchOS 11+). The Mac, iPhone and iPad apps each work on their own, with a few platform-specific features. The Apple Watch app shows today’s tasks, timers and milestones likely to run late this week. Universal purchase.",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
  "6eb499f0cf08": {
   "en": "Press Kit — CommandHQ",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "6f388e1ce722": {
+  "en": "Need App Store screenshots or the feature videos? Email us and we’ll get back to you as soon as we can. The App Store page also shows the current screenshots.",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "7290db9bfa33": {
+  "en": "apps.apple.com/app/id6783602363",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2552,13 +2672,6 @@
    "press/index.html"
   ]
  },
- "778e9d6e1f34": {
-  "en": "CommandHQ manages the project, not just the list. It connects tasks, milestones, calendar time and canvases for people running several projects on their own. It forecasts milestone dates from your real pace, flags what is at risk, and lets you preview and approve a revised plan. Gantt, Kanban, Roadmap, time-blocking, timers and timesheets, mind-map canvases, Live Notes and optional AI (Apple Intelligence, Ollama, or your own key) are all there on an iPhone or iPad alone, or on a Mac, and sync through your own iCloud when you use several.",
-  "kind": "text",
-  "pages": [
-   "press/index.html"
-  ]
- },
  "78f61cefc234": {
   "en": "kridallc.com/commandhq",
   "kind": "text",
@@ -2566,8 +2679,8 @@
    "press/index.html"
   ]
  },
- "7d1356a4749a": {
-  "en": "Everything you need to write about CommandHQ. Review codes for Lifetime are available: email <a href=\"mailto:support_commandhq@kridallc.com?subject=Press%20%E2%80%94%20CommandHQ\">support_commandhq@kridallc.com</a> with “Press” in the subject.",
+ "7be725823568": {
+  "en": "Current version",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2580,13 +2693,6 @@
    "press/index.html"
   ]
  },
- "80eb7568bafd": {
-  "en": "Need full-resolution screenshots, App Store screenshots or the feature videos? Email us and we’ll send a download link the same day.",
-  "kind": "text",
-  "pages": [
-   "press/index.html"
-  ]
- },
  "84aff1e2996e": {
   "en": "Krida LLC is an independent app studio in Golden, Colorado, founded in 2022. Krida makes apps for Apple Vision Pro, iPhone, iPad, Android and Mac. CommandHQ began as the tool built to run Krida’s own projects, and the studio still uses it every day.",
   "kind": "text",
@@ -2594,29 +2700,22 @@
    "press/index.html"
   ]
  },
- "84ddb865d9e6": {
-  "en": "Free to use in coverage of CommandHQ. Please don’t alter the icon.",
+ "8bee95d0db11": {
+  "en": "<strong>Standalone on Mac, iPhone and iPad.</strong> You can create and run projects on an iPhone or iPad without a Mac. A few extras, such as Autolog and the menu-bar timer, are Mac-only. On iPhone Duo the layout adapts to the unfolded display.",
   "kind": "text",
   "pages": [
    "press/index.html"
   ]
  },
- "8583be59f1f8": {
-  "en": "November 21, 2026 · worldwide",
+ "8d14c8311ae7": {
+  "en": "Optional. Choose Apple’s on-device AI, Ollama on your Mac, or your own Anthropic or OpenAI API key. CommandHQ asks before anything is sent to a cloud model.",
   "kind": "text",
   "pages": [
    "press/index.html"
   ]
  },
- "86f48c2c7b16": {
-  "en": "App icon<br /><small>PNG · 512 px</small>",
-  "kind": "text",
-  "pages": [
-   "press/index.html"
-  ]
- },
- "886572bac36a": {
-  "en": "<strong>CommandHQ tells you honestly whether your deadlines are realistic.</strong> It’s a native project manager for iPhone, iPad and Mac, with an Apple Watch app for today’s tasks, timers and late-milestone warnings, that checks deadlines against your real pace, shows planned vs actual time, and lets you approve a revised plan, with no account and no server that receives your data.",
+ "92cdc799b0f4": {
+  "en": "Views include Dashboard, Kanban, Calendar, Today, Roadmap and Gantt (Pro), with task dependencies, time blocking, timers and timesheets. It also has mind-map canvases, Live Notes for recording and transcribing meetings on your device (with participants’ consent), a Library for PDFs, files, links and notes, and optional AI. The Mac, iPhone and iPad apps each work on their own, store projects as files on your devices, and sync through iCloud if you turn it on.",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2629,15 +2728,15 @@
    "press/index.html"
   ]
  },
- "95cb208a281d": {
-  "en": "<strong>Planned vs actual time.</strong> Calendar blocks, timers and an optional Mac Autolog show where the time really went.",
+ "94d584624122": {
+  "en": "<strong>Forecasts, and replans you approve.</strong> Milestone dates are estimated from the work you actually finish, so you see which deadlines are likely to slip. Replan (Pro) proposes new dates; nothing changes until you approve it.",
   "kind": "text",
   "pages": [
    "press/index.html"
   ]
  },
- "9cf0e4f11926": {
-  "en": "Free with one project. CommandHQ Pro: $5.99/month or $39.99/year (14-day free trial), or $99.99 Lifetime. Launch price: Lifetime $69.99 through December 15.",
+ "9e46bfda6651": {
+  "en": "Product facts, review codes and press assets for CommandHQ. For a Lifetime review code, email <a href=\"mailto:support_commandhq@kridallc.com?subject=Press%20%E2%80%94%20CommandHQ\">support_commandhq@kridallc.com</a> with “Press” in the subject.",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2650,8 +2749,29 @@
    "press/index.html"
   ]
  },
+ "a398b4b39690": {
+  "en": "iPhone · Roadmap<br /><small>WebP · 520 px</small>",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
  "a427eb108ee8": {
   "en": "CommandHQ for press",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "a479c9c34e87": {
+  "en": "Download",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "aaf003817b46": {
+  "en": "Mac · Dashboard (light)<br /><small>WebP · 1600 px</small>",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2671,8 +2791,8 @@
    "press/index.html"
   ]
  },
- "b0b9c8a32bd4": {
-  "en": "<strong>Complete on iPhone, iPad and Mac.</strong> Not a Mac app with a phone companion: an iPhone or iPad on its own runs the whole app (a few extras, such as Autolog, are Mac-only), and on iPhone Duo it opens up to the full inner screen.",
+ "b400c2fd317a": {
+  "en": "App Store label “Data Not Collected”. No account and no in-app analytics. Projects are stored as files on your devices, with optional iCloud sync. Krida runs no server that receives your data.",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2685,13 +2805,6 @@
    "press/index.html"
   ]
  },
- "b9c4f81dbac5": {
-  "en": "One person running several projects. No team features today; a possible future team product would be sold separately.",
-  "kind": "text",
-  "pages": [
-   "press/index.html"
-  ]
- },
  "ba536999186b": {
   "en": "Mac · Gantt<br /><small>WebP · 1600 px</small>",
   "kind": "text",
@@ -2699,9 +2812,23 @@
    "press/index.html"
   ]
  },
- "ba8ee5aea527": {
-  "en": "Social card",
-  "kind": "attr:alt",
+ "c3e073423922": {
+  "en": "App Store",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "c5f942d118f3": {
+  "en": "Individuals running several projects at once, such as freelancers, consultants, founders, team leads planning their own work, researchers and students.",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "c92c5c32365a": {
+  "en": "Free on every plan. Estimated from your recent pace; forecasts are estimates, not guarantees, and update as you work.",
+  "kind": "text",
   "pages": [
    "press/index.html"
   ]
@@ -2709,6 +2836,13 @@
  "cd561893bc80": {
   "en": "Gantt on Mac",
   "kind": "attr:alt",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "d12370e50526": {
+  "en": "iPad · Mind map<br /><small>WebP · 1000 px</small>",
+  "kind": "text",
   "pages": [
    "press/index.html"
   ]
@@ -2727,8 +2861,22 @@
    "press/index.html"
   ]
  },
- "e40f266f1549": {
-  "en": "App Store label “Data Not Collected”. No account, no in-app analytics, no company server.",
+ "e438be513d39": {
+  "en": "Mind map on iPad",
+  "kind": "attr:alt",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "e43e0766bc9b": {
+  "en": "November 24, 2026 · App Store worldwide (except mainland China)",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "ebe5bc9fa99f": {
+  "en": "Free with one project. CommandHQ Pro: $5.99/month or $39.99/year (14-day free trial), or $99.99 Lifetime<span data-offer> (launch price $69.99 until December 15)</span>. One purchase unlocks Pro on Mac, iPhone, iPad and Apple Watch.",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2741,15 +2889,15 @@
    "press/index.html"
   ]
  },
- "f45732be4213": {
-  "en": "iPhone, iPhone Duo and iPad (iOS / iPadOS 18+), Mac (macOS 15+), Apple Watch. Each device runs the full app on its own. Universal purchase.",
+ "f10902556bc5": {
+  "en": "<strong>Apple platform integration.</strong> Liquid Glass design, menu bar, Quick Entry, Shortcuts, widgets, Live Activities, Watch complications and Apple Pencil. Supports VoiceOver and Voice Control.",
   "kind": "text",
   "pages": [
    "press/index.html"
   ]
  },
- "f69741a3ddf2": {
-  "en": "<strong>Deeply Apple-native.</strong> Liquid Glass, menu bar, Quick Entry, Shortcuts, widgets, Live Activities, Watch complications, Apple Pencil, and VoiceOver and Voice Control throughout.",
+ "f28aea812828": {
+  "en": "Free vs Pro",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2776,6 +2924,20 @@
    "press/index.html"
   ]
  },
+ "fe1529bceb80": {
+  "en": "Free: one project, milestone forecasts, Dashboard, Kanban, Calendar, Today and Roadmap views, the Library, and Ask CommandHQ (the built-in guide); canvases can be viewed, presented and exported. Pro adds unlimited projects, Replan, Gantt, time reports, canvas editing with Live Notes, AI features, the PDF reader with highlights and citations, templates and playbooks, and status reports.",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "ff253118165c": {
+  "en": "Device lineup<br /><small>WebP · 1528 px</small>",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
  "000cdf1a9f75": {
   "en": "<strong>Launch offer:</strong> CommandHQ Pro Lifetime <strong>$69.99</strong> through December 15, then $99.99.",
   "kind": "text",
@@ -2797,21 +2959,6 @@
    "pricing/index.html"
   ]
  },
- "09f13b9c1472": {
-  "en": "How does the launch price work?",
-  "kind": "text",
-  "pages": [
-   "pricing/index.html"
-  ]
- },
- "135168683b9c": {
-  "en": "Not today. CommandHQ is built for one person running several projects: freelancers, founders, researchers, students and makers. It has no shared workspaces, comments or assignees. We may offer a team version in the future. If we do, it will be a separate product with its own pricing, and it won’t be included in Lifetime or the current Pro plans. Everything you have for one person, including every future Pro update, stays yours.",
-  "kind": "text",
-  "pages": [
-   "pricing/index.html",
-   "support/index.html"
-  ]
- },
  "160fddb29c5c": {
   "en": "Family Sharing",
   "kind": "text",
@@ -2826,13 +2973,6 @@
    "pricing/index.html"
   ]
  },
- "246baa3d9901": {
-  "en": "CommandHQ is free with one project. Pro is $5.99/month or $39.99/year with a 14-day free trial, or $99.99 Lifetime ($69.99 launch price through December 15).",
-  "kind": "attr:content",
-  "pages": [
-   "pricing/index.html"
-  ]
- },
  "2502483d832c": {
   "en": "Forever",
   "kind": "text",
@@ -2840,9 +2980,9 @@
    "pricing/index.html"
   ]
  },
- "27ef750764cf": {
-  "en": "Lifetime is $69.99 until December 15, 2026, then $99.99. Buy it during that time and it’s yours for good at $69.99.",
-  "kind": "text",
+ "2b85a8db07df": {
+  "en": "CommandHQ is free with one project. Pro is $5.99/month or $39.99/year with a 14-day free trial, or a one-time Lifetime purchase with no subscription.",
+  "kind": "attr:content",
   "pages": [
    "pricing/index.html"
   ]
@@ -2859,6 +2999,14 @@
   "kind": "text",
   "pages": [
    "pricing/index.html"
+  ]
+ },
+ "3b9d476a7e29": {
+  "en": "Not today. CommandHQ is built for one person running several projects: freelancers, founders, project leads keeping their own plan, researchers, students and makers. It has no shared workspaces, comments or assignees. We may offer a team version in the future. If we do, it will be a separate product with its own pricing, and it won’t be included in Lifetime or the current Pro plans. Everything you have for one person, including every future Pro update, stays yours.",
+  "kind": "text",
+  "pages": [
+   "pricing/index.html",
+   "support/index.html"
   ]
  },
  "3bd4c0842d10": {
@@ -3036,6 +3184,13 @@
    "pricing/index.html"
   ]
  },
+ "a7e96ceb8b65": {
+  "en": "Yes. Lifetime is paid once, with no subscription, and unlocks every Pro feature on all your Apple devices, including future Pro updates. The current price is shown on this page and in the App Store.",
+  "kind": "text",
+  "pages": [
+   "pricing/index.html"
+  ]
+ },
  "afe198ecf1ee": {
   "en": "Is there a free trial?",
   "kind": "text",
@@ -3059,6 +3214,13 @@
  },
  "bcfe66679070": {
   "en": "Status reports, PDF export and AI",
+  "kind": "text",
+  "pages": [
+   "pricing/index.html"
+  ]
+ },
+ "bf30dd3d24bb": {
+  "en": "Is Lifetime a one-time purchase?",
   "kind": "text",
   "pages": [
    "pricing/index.html"
@@ -3730,7 +3892,8 @@
   "en": "Requirements",
   "kind": "text",
   "pages": [
-   "support/index.html"
+   "support/index.html",
+   "press/index.html"
   ]
  },
  "0a422023657b": {
@@ -3898,7 +4061,8 @@
   "en": "AI",
   "kind": "text",
   "pages": [
-   "support/index.html"
+   "support/index.html",
+   "press/index.html"
   ]
  },
  "582847e0b07e": {
@@ -4182,15 +4346,15 @@
    "support/index.html"
   ]
  },
- "adfc9cd4e8fd": {
-  "en": "See the <a href=\"/commandhq/pricing/#faq\">Pricing FAQ</a>: what’s free and what needs Pro, the free trial, what Lifetime includes, the launch price, switching to Lifetime, and what happens when a subscription ends.",
+ "bafbec3a6a53": {
+  "en": "Answers to common questions, and a real person when you need one.",
   "kind": "text",
   "pages": [
    "support/index.html"
   ]
  },
- "bafbec3a6a53": {
-  "en": "Answers to common questions, and a real person when you need one.",
+ "bc36de38f134": {
+  "en": "See the <a href=\"/commandhq/pricing/#faq\">Pricing FAQ</a>: what’s free and what needs Pro, the free trial, what Lifetime includes, switching to Lifetime, and what happens when a subscription ends.",
   "kind": "text",
   "pages": [
    "support/index.html"
