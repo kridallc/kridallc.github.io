@@ -1748,6 +1748,20 @@
    "index.html"
   ]
  },
+ "6b6390a44161": {
+  "en": "LinkedIn",
+  "kind": "attr:title",
+  "pages": [
+   "index.html",
+   "features/index.html",
+   "pricing/index.html",
+   "support/index.html",
+   "videos/index.html",
+   "privacy/index.html",
+   "terms/index.html",
+   "press/index.html"
+  ]
+ },
  "6be0d91c250f": {
   "en": "CommandHQ on social media",
   "kind": "attr:aria-label",
@@ -2239,6 +2253,20 @@
    "index.html"
   ]
  },
+ "da1ff35ae939": {
+  "en": "CommandHQ on LinkedIn",
+  "kind": "attr:aria-label",
+  "pages": [
+   "index.html",
+   "features/index.html",
+   "pricing/index.html",
+   "support/index.html",
+   "videos/index.html",
+   "privacy/index.html",
+   "terms/index.html",
+   "press/index.html"
+  ]
+ },
  "daf16c03e6c3": {
   "en": "Bluesky",
   "kind": "attr:title",
@@ -2385,6 +2413,20 @@
    "index.html"
   ]
  },
+ "e9ef2bd5c5d3": {
+  "en": "CommandHQ on TikTok",
+  "kind": "attr:aria-label",
+  "pages": [
+   "index.html",
+   "features/index.html",
+   "pricing/index.html",
+   "support/index.html",
+   "videos/index.html",
+   "privacy/index.html",
+   "terms/index.html",
+   "press/index.html"
+  ]
+ },
  "ee0ca048fd6e": {
   "en": "The calendar block recording time, with its stop button",
   "kind": "attr:alt",
@@ -2444,6 +2486,20 @@
  "fc338f87a058": {
   "en": "Features",
   "kind": "text",
+  "pages": [
+   "index.html",
+   "features/index.html",
+   "pricing/index.html",
+   "support/index.html",
+   "videos/index.html",
+   "privacy/index.html",
+   "terms/index.html",
+   "press/index.html"
+  ]
+ },
+ "fc49f156a23f": {
+  "en": "TikTok",
+  "kind": "attr:title",
   "pages": [
    "index.html",
    "features/index.html",
@@ -2597,13 +2653,6 @@
  },
  "57f6dcedb17b": {
   "en": "One line",
-  "kind": "text",
-  "pages": [
-   "press/index.html"
-  ]
- },
- "59157ba0b8c7": {
-  "en": "@commandhqapp on <a href=\"https://x.com/commandhqapp\" rel=\"noopener\">X</a>, <a href=\"https://bsky.app/profile/commandhqapp.bsky.social\" rel=\"noopener\">Bluesky</a>, <a href=\"https://www.youtube.com/@commandhqapp\" rel=\"noopener\">YouTube</a>, <a href=\"https://www.facebook.com/commandhqapp\" rel=\"noopener\">Facebook</a>",
   "kind": "text",
   "pages": [
    "press/index.html"
@@ -2814,6 +2863,13 @@
  },
  "c3e073423922": {
   "en": "App Store",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
+ "c5879a83b08f": {
+  "en": "@commandhqapp on <a href=\"https://x.com/commandhqapp\" rel=\"noopener\">X</a>, <a href=\"https://bsky.app/profile/commandhqapp.bsky.social\" rel=\"noopener\">Bluesky</a>, <a href=\"https://www.youtube.com/@commandhqapp\" rel=\"noopener\">YouTube</a>, <a href=\"https://www.facebook.com/commandhqapp\" rel=\"noopener\">Facebook</a>, <a href=\"https://www.linkedin.com/showcase/commandhqapp/\" rel=\"noopener\">LinkedIn</a>, <a href=\"https://www.tiktok.com/@commandhqapp\" rel=\"noopener\">TikTok</a>",
   "kind": "text",
   "pages": [
    "press/index.html"
