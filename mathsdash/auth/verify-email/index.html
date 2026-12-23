@@ -56,7 +56,7 @@
     <!-- LOADING -->
     <div id="loading">
       <div class="spinner"></div>
-      <p style="font-size:0.88rem;color:#6b7280;margin-top:0.5rem;">Verifying your email…</p>
+      <p style="font-size:0.88rem;color:#6b7280;margin-top:0.5rem;">Confirming your email…</p>
     </div>
 
     <!-- RESULT (populated by JS) -->
@@ -97,7 +97,7 @@
         showResult(`
           <span class="status-icon">⚠️</span>
           <h1>Invalid Link</h1>
-          <p class="sub">This email verification link is invalid. Please try again from the app.</p>
+          <p class="sub">This confirmation link is invalid. Please ask for a new message from the app.</p>
           <div class="msg-box error">No verification code found in this URL.</div>
         `);
         return;
@@ -107,18 +107,18 @@
         await applyActionCode(auth, oobCode);
         showResult(`
           <span class="status-icon">✅</span>
-          <h1>Email Verified!</h1>
-          <p class="sub">Your email address has been successfully verified. You're all set to use Maths Dash.</p>
-          <div class="accent-pill">Return to the app to continue</div>
+          <h1>Email confirmed</h1>
+          <p class="sub">Thank you. Your email address is confirmed for your Maths Dash grown-up account.</p>
+          <div class="accent-pill">Go back to the app and tap “I have confirmed it”</div>
         `);
       } catch (err) {
         const expired = err.code === 'auth/expired-action-code';
         showResult(`
           <span class="status-icon">${expired ? '⏱️' : '❌'}</span>
-          <h1>${expired ? 'Link Expired' : 'Verification Failed'}</h1>
+          <h1>${expired ? 'Link Expired' : 'Could Not Confirm'}</h1>
           <p class="sub">${expired
-            ? 'This verification link has expired. Please sign in to the app and request a new verification email.'
-            : 'This link has already been used or is invalid. Please sign in to the app to request a new one.'
+            ? 'This confirmation link has expired. Please open the app and ask for a new message.'
+            : 'This link has already been used or is invalid. If the app still says “Not confirmed yet”, ask for a new message there.'
           }</p>
           <div class="msg-box error">${err.message || 'An error occurred. Please try again.'}</div>
         `);

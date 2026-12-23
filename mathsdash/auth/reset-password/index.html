@@ -2,6 +2,16 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    /* One link serves every Firebase email for Maths Dash. Only password resets belong on this page:
+       email confirmation (mode=verifyEmail) and the other modes go to the confirm page, which applies the code. (23 Dec 2026) */
+    (function () {
+      var mode = new URLSearchParams(window.location.search).get('mode');
+      if (mode && mode !== 'resetPassword') {
+        window.location.replace('/mathsdash/auth/verify-email/' + window.location.search);
+      }
+    })();
+  </script>
   <title>Reset Password — Maths Dash</title>
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
