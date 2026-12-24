@@ -1143,18 +1143,18 @@
   "zh-Hans": "确认 — 不会删除任何内容",
   "zh-Hant": "確認 — 不會刪除任何內容"
  },
- "Continue — next it asks what brings you here": {
-  "de": "Fortfahren — dann fragt es, was dich herführt",
-  "es": "Continuar — luego te pregunta qué te trae por aquí",
-  "fr": "Continuer — ensuite, elle vous demande ce qui vous amène",
-  "it": "Continua — poi ti chiede cosa ti porta qui",
-  "ja": "「続ける」 — 次に、利用目的を尋ねられます",
-  "ko": "‘계속’ — 다음으로 여기 온 목적을 묻습니다",
-  "nl": "Ga door — daarna vraagt het wat je hier brengt",
-  "pl": "Dalej — potem padnie pytanie, co cię tu sprowadza",
-  "pt-BR": "Continuar — em seguida, ele pergunta o que traz você aqui",
-  "zh-Hans": "“继续” — 接下来会问你来这里做什么",
-  "zh-Hant": "「繼續」 — 接著會問你來這裡做什麼"
+ "Continue — next, see what may slip": {
+  "de": "Fortfahren — dann siehst du, was rutschen könnte",
+  "es": "Continuar — luego, mira qué podría retrasarse",
+  "fr": "Continuer — ensuite, voyez ce qui risque de glisser",
+  "it": "Continua — poi vedi cosa potrebbe slittare",
+  "ja": "「続ける」 — 次に、遅れそうなものを確かめます",
+  "ko": "‘계속’ — 다음으로 지연될 수 있는 일을 확인합니다",
+  "nl": "Ga door — daarna zie je wat kan uitlopen",
+  "pl": "Dalej — potem zobaczysz, co może się opóźnić",
+  "pt-BR": "Continuar — em seguida, veja o que pode atrasar",
+  "zh-Hans": "“继续” — 接下来，看清哪些可能延误",
+  "zh-Hant": "「繼續」 — 接著，看清哪些可能延誤"
  },
  "Create": {
   "de": "Erstellen",

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-17",
+ "updated": "2026-12-24",
  "app": "CommandHQ",
  "videoBase": "https://videos.kridallc.com/",
  "videos": [
@@ -9,7 +9,7 @@
    "device": "iphone",
    "title": "Take the guided tour",
    "area": "Getting Started",
-   "duration": 36.2,
+   "duration": 31.3,
    "summary": "A six-step tour points at the main places: the Portfolio, the Calendar, the Canvas, Live Notes, the Library and where to ask.",
    "scenarios": [
     "You're new and want a quick look at where everything lives.",
@@ -22,7 +22,7 @@
     "Each step points at one place — tap to move on",
     "A step can take you there — here, the Calendar"
    ],
-   "src": "iphone/en/start.tour.mp4?v=1e9ee071e731",
+   "src": "iphone/en/start.tour.mp4?v=76ec1db994bf",
    "moments": [
     {
      "text": "Open Settings",
@@ -34,18 +34,19 @@
     },
     {
      "text": "Tap Restart Guided Tour",
-     "t": 17.1
+     "t": 14.0
     },
     {
      "text": "Each step points at one place — tap to move on",
-     "t": 21.7
+     "t": 16.9
     },
     {
      "text": "A step can take you there — here, the Calendar",
-     "t": 25.2
+     "t": 20.5
     }
    ],
-   "poster": "iphone/en/start.tour.webp?v=1e9ee071e731"
+   "poster": "iphone/en/start.tour.webp?v=76ec1db994bf",
+   "published": "2026-12-23"
   },
   {
    "id": "start.sample",
@@ -83,7 +84,8 @@
      "t": 17.6
     }
    ],
-   "poster": "iphone/en/start.sample.webp?v=3aaf41e3ebe0"
+   "poster": "iphone/en/start.sample.webp?v=3aaf41e3ebe0",
+   "published": "2026-11-17"
   },
   {
    "id": "start.sync",
@@ -116,7 +118,8 @@
      "t": 14.1
     }
    ],
-   "poster": "iphone/en/start.sync.webp?v=3ba1667f0650"
+   "poster": "iphone/en/start.sync.webp?v=3ba1667f0650",
+   "published": "2026-11-17"
   },
   {
    "id": "start.appearance",
@@ -149,7 +152,8 @@
      "t": 11.8
     }
    ],
-   "poster": "iphone/en/start.appearance.webp?v=d5c93dfb1119"
+   "poster": "iphone/en/start.appearance.webp?v=d5c93dfb1119",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.new",
@@ -212,7 +216,8 @@
      "t": 36.4
     }
    ],
-   "poster": "iphone/en/projects.new.webp?v=224a8bc36f14"
+   "poster": "iphone/en/projects.new.webp?v=224a8bc36f14",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.templates",
@@ -305,7 +310,8 @@
      "t": 61.5
     }
    ],
-   "poster": "iphone/en/projects.templates.webp?v=7610fc9148d4"
+   "poster": "iphone/en/projects.templates.webp?v=7610fc9148d4",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.views",
@@ -352,7 +358,8 @@
      "t": 22.9
     }
    ],
-   "poster": "iphone/en/projects.views.webp?v=f7e428a638b0"
+   "poster": "iphone/en/projects.views.webp?v=f7e428a638b0",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.archive",
@@ -415,7 +422,8 @@
      "t": 32.6
     }
    ],
-   "poster": "iphone/en/projects.archive.webp?v=7418b8cd20c6"
+   "poster": "iphone/en/projects.archive.webp?v=7418b8cd20c6",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.export",
@@ -423,7 +431,7 @@
    "title": "Export a project as a report or a spreadsheet",
    "area": "Projects",
    "duration": 27.1,
-   "summary": "Export a project as a PDF report or a CSV of its tasks; write a status report or a retro with AI.",
+   "summary": "Export a project as a PDF report or a CSV of its tasks.",
    "scenarios": [
     "A client asks where the project stands.",
     "You want the whole task list in a spreadsheet."
@@ -458,7 +466,8 @@
      "t": 17.6
     }
    ],
-   "poster": "iphone/en/projects.export.webp?v=d4d9d4d2a62d"
+   "poster": "iphone/en/projects.export.webp?v=d4d9d4d2a62d",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.add",
@@ -510,7 +519,8 @@
      "t": 35.0
     }
    ],
-   "poster": "iphone/en/tasks.add.webp?v=36f96bbc166a"
+   "poster": "iphone/en/tasks.add.webp?v=36f96bbc166a",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.quickAdd",
@@ -572,7 +582,8 @@
      "t": 40.0
     }
    ],
-   "poster": "iphone/en/tasks.quickAdd.webp?v=d844c1f33434"
+   "poster": "iphone/en/tasks.quickAdd.webp?v=d844c1f33434",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.due",
@@ -595,6 +606,7 @@
     "The date is read as you type",
     "Return sets it",
     "Due time, if the hour matters",
+    "More Details shows the rest of the form",
     "Start date: the day you plan to begin",
     "Save",
     "It starts today, so it moves to the top of the list",
@@ -659,7 +671,8 @@
      "t": 61.2
     }
    ],
-   "poster": "iphone/en/tasks.due.webp?v=da070961c46e"
+   "poster": "iphone/en/tasks.due.webp?v=da070961c46e",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.subtasks",
@@ -722,7 +735,8 @@
      "t": 43.0
     }
    ],
-   "poster": "iphone/en/tasks.subtasks.webp?v=27e8a55d02e4"
+   "poster": "iphone/en/tasks.subtasks.webp?v=27e8a55d02e4",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.depend",
@@ -739,6 +753,7 @@
     "In a project, go down to its tasks",
     "Open the task that has to wait",
     "Tap Edit",
+    "More Details shows the rest of the form",
     "Pull the form up to Depends On",
     "Under Depends On, tap Add",
     "Tick the task it waits for",
@@ -800,7 +815,8 @@
      "t": 47.3
     }
    ],
-   "poster": "iphone/en/tasks.depend.webp?v=3e278c494574"
+   "poster": "iphone/en/tasks.depend.webp?v=3e278c494574",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.recurring",
@@ -873,7 +889,8 @@
      "t": 41.1
     }
    ],
-   "poster": "iphone/en/tasks.recurring.webp?v=9a308a5cec18"
+   "poster": "iphone/en/tasks.recurring.webp?v=9a308a5cec18",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.attach",
@@ -941,7 +958,8 @@
      "t": 40.9
     }
    ],
-   "poster": "iphone/en/tasks.attach.webp?v=d9f0760fc487"
+   "poster": "iphone/en/tasks.attach.webp?v=d9f0760fc487",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.bulk",
@@ -1009,7 +1027,8 @@
      "t": 34.0
     }
    ],
-   "poster": "iphone/en/tasks.bulk.webp?v=01becc198ac3"
+   "poster": "iphone/en/tasks.bulk.webp?v=01becc198ac3",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.move",
@@ -1061,7 +1080,8 @@
      "t": 25.0
     }
    ],
-   "poster": "iphone/en/tasks.move.webp?v=ffa2ddbcaff1"
+   "poster": "iphone/en/tasks.move.webp?v=ffa2ddbcaff1",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.today",
@@ -1094,7 +1114,8 @@
      "t": 12.6
     }
    ],
-   "poster": "iphone/en/tasks.today.webp?v=31aaa775c1f4"
+   "poster": "iphone/en/tasks.today.webp?v=31aaa775c1f4",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.filters",
@@ -1167,7 +1188,8 @@
      "t": 41.8
     }
    ],
-   "poster": "iphone/en/tasks.filters.webp?v=ff020f1d3c6d"
+   "poster": "iphone/en/tasks.filters.webp?v=ff020f1d3c6d",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.calendar",
@@ -1215,7 +1237,8 @@
      "t": 26.2
     }
    ],
-   "poster": "iphone/en/plan.calendar.webp?v=3f79d07662fa"
+   "poster": "iphone/en/plan.calendar.webp?v=3f79d07662fa",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.calendarViews",
@@ -1278,7 +1301,8 @@
      "t": 52.1
     }
    ],
-   "poster": "iphone/en/plan.calendarViews.webp?v=bc8f08964dd2"
+   "poster": "iphone/en/plan.calendarViews.webp?v=bc8f08964dd2",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.calendarTimer",
@@ -1331,7 +1355,8 @@
      "t": 24.6
     }
    ],
-   "poster": "iphone/en/plan.calendarTimer.webp?v=909ac6b7eb33"
+   "poster": "iphone/en/plan.calendarTimer.webp?v=909ac6b7eb33",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.moveBlock",
@@ -1379,7 +1404,8 @@
      "t": 26.0
     }
    ],
-   "poster": "iphone/en/plan.moveBlock.webp?v=fe9ac94236aa"
+   "poster": "iphone/en/plan.moveBlock.webp?v=fe9ac94236aa",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.planWeek",
@@ -1436,7 +1462,8 @@
      "t": 30.0
     }
    ],
-   "poster": "iphone/en/plan.planWeek.webp?v=c05e7becebc9"
+   "poster": "iphone/en/plan.planWeek.webp?v=c05e7becebc9",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.agenda",
@@ -1489,7 +1516,8 @@
      "t": 26.3
     }
    ],
-   "poster": "iphone/en/plan.agenda.webp?v=20891cd67ce2"
+   "poster": "iphone/en/plan.agenda.webp?v=20891cd67ce2",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.eventReminder",
@@ -1537,7 +1565,8 @@
      "t": 22.2
     }
    ],
-   "poster": "iphone/en/plan.eventReminder.webp?v=68ce9ab07847"
+   "poster": "iphone/en/plan.eventReminder.webp?v=68ce9ab07847",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.publishBlocks",
@@ -1570,7 +1599,8 @@
      "t": 17.6
     }
    ],
-   "poster": "iphone/en/plan.publishBlocks.webp?v=0489faaf4f98"
+   "poster": "iphone/en/plan.publishBlocks.webp?v=0489faaf4f98",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.ghost",
@@ -1623,7 +1653,8 @@
      "t": 29.5
     }
    ],
-   "poster": "iphone/en/plan.ghost.webp?v=ab0b00b4a167"
+   "poster": "iphone/en/plan.ghost.webp?v=ab0b00b4a167",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.timer",
@@ -1666,7 +1697,8 @@
      "t": 21.2
     }
    ],
-   "poster": "iphone/en/plan.timer.webp?v=ccc37f6f272c"
+   "poster": "iphone/en/plan.timer.webp?v=ccc37f6f272c",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.focus",
@@ -1709,7 +1741,8 @@
      "t": 18.7
     }
    ],
-   "poster": "iphone/en/plan.focus.webp?v=49826c0ee422"
+   "poster": "iphone/en/plan.focus.webp?v=49826c0ee422",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.replan",
@@ -1762,7 +1795,8 @@
      "t": 26.4
     }
    ],
-   "poster": "iphone/en/plan.replan.webp?v=ca861fdd466b"
+   "poster": "iphone/en/plan.replan.webp?v=ca861fdd466b",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.briefing",
@@ -1795,7 +1829,8 @@
      "t": 10.7
     }
    ],
-   "poster": "iphone/en/plan.briefing.webp?v=e343c3b494e7"
+   "poster": "iphone/en/plan.briefing.webp?v=e343c3b494e7",
+   "published": "2026-11-17"
   },
   {
    "id": "views.portfolio",
@@ -1843,7 +1878,8 @@
      "t": 18.3
     }
    ],
-   "poster": "iphone/en/views.portfolio.webp?v=9baa3b1b69d4"
+   "poster": "iphone/en/views.portfolio.webp?v=9baa3b1b69d4",
+   "published": "2026-11-17"
   },
   {
    "id": "views.kanban",
@@ -1896,7 +1932,8 @@
      "t": 25.4
     }
    ],
-   "poster": "iphone/en/views.kanban.webp?v=ed8da74dbedc"
+   "poster": "iphone/en/views.kanban.webp?v=ed8da74dbedc",
+   "published": "2026-11-17"
   },
   {
    "id": "views.gantt",
@@ -1939,7 +1976,8 @@
      "t": 22.9
     }
    ],
-   "poster": "iphone/en/views.gantt.webp?v=0af355855b09"
+   "poster": "iphone/en/views.gantt.webp?v=0af355855b09",
+   "published": "2026-11-17"
   },
   {
    "id": "views.plan",
@@ -1987,7 +2025,8 @@
      "t": 23.0
     }
    ],
-   "poster": "iphone/en/views.plan.webp?v=c11aa3731308"
+   "poster": "iphone/en/views.plan.webp?v=c11aa3731308",
+   "published": "2026-11-17"
   },
   {
    "id": "views.roadmap",
@@ -2025,7 +2064,8 @@
      "t": 15.4
     }
    ],
-   "poster": "iphone/en/views.roadmap.webp?v=94be37adc4fc"
+   "poster": "iphone/en/views.roadmap.webp?v=94be37adc4fc",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.new",
@@ -2043,7 +2083,6 @@
     "Tap New Canvas under a project",
     "Blank, From Text, Live Notes or a template",
     "Blank: an empty board",
-    "Name it",
     "Your canvas — add anything from the bar"
    ],
    "src": "iphone/en/canvas.new.mp4?v=10f215f415a1",
@@ -2073,7 +2112,8 @@
      "t": 30.3
     }
    ],
-   "poster": "iphone/en/canvas.new.webp?v=10f215f415a1"
+   "poster": "iphone/en/canvas.new.webp?v=10f215f415a1",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.add",
@@ -2126,7 +2166,8 @@
      "t": 51.8
     }
    ],
-   "poster": "iphone/en/canvas.add.webp?v=b94e8cb43f84"
+   "poster": "iphone/en/canvas.add.webp?v=b94e8cb43f84",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.present",
@@ -2169,7 +2210,8 @@
      "t": 21.9
     }
    ],
-   "poster": "iphone/en/canvas.present.webp?v=aef7b43a1a30"
+   "poster": "iphone/en/canvas.present.webp?v=aef7b43a1a30",
+   "published": "2026-11-17"
   },
   {
    "id": "start.standalone",
@@ -2221,7 +2263,8 @@
      "t": 28.4
     }
    ],
-   "poster": "iphone/en/start.standalone.webp?v=be49aa16a9c8"
+   "poster": "iphone/en/start.standalone.webp?v=be49aa16a9c8",
+   "published": "2026-11-17"
   },
   {
    "id": "start.language",
@@ -2244,26 +2287,27 @@
      "t": 4.6
     }
    ],
-   "poster": "iphone/en/start.language.webp?v=b304c108171a"
+   "poster": "iphone/en/start.language.webp?v=b304c108171a",
+   "published": "2026-11-17"
   },
   {
    "id": "start.welcome",
    "device": "iphone",
    "title": "See the welcome screens again",
    "area": "Getting Started",
-   "duration": 28.3,
-   "summary": "The welcome pages show what CommandHQ is for, ask what brings you here to suggest where to start, and turn on iCloud Sync for your other devices.",
+   "duration": 29.2,
+   "summary": "The welcome pages show what CommandHQ can do, turn on iCloud Sync for your other devices, and offer the guided tour or a playbook to start from.",
    "scenarios": [
     "You clicked through the welcome too fast and want to read it.",
-    "You'd like the app to suggest where to start again."
+    "You'd like a quick overview of what the app can do."
    ],
    "steps": [
     "Open Settings",
     "Down to Welcome to CommandHQ…",
     "Tap Welcome to CommandHQ…",
-    "Continue — next it asks what brings you here"
+    "Continue — next, see what may slip"
    ],
-   "src": "iphone/en/start.welcome.mp4?v=eaba0aea73ce",
+   "src": "iphone/en/start.welcome.mp4?v=3248b7743f11",
    "moments": [
     {
      "text": "Open Settings",
@@ -2275,14 +2319,15 @@
     },
     {
      "text": "Tap Welcome to CommandHQ…",
-     "t": 13.9
+     "t": 14.9
     },
     {
-     "text": "Continue — next it asks what brings you here",
-     "t": 17.4
+     "text": "Continue — next, see what may slip",
+     "t": 18.5
     }
    ],
-   "poster": "iphone/en/start.welcome.webp?v=eaba0aea73ce"
+   "poster": "iphone/en/start.welcome.webp?v=3248b7743f11",
+   "published": "2026-12-23"
   },
   {
    "id": "projects.alias",
@@ -2344,7 +2389,8 @@
      "t": 34.5
     }
    ],
-   "poster": "iphone/en/projects.alias.webp?v=db3cb115a964"
+   "poster": "iphone/en/projects.alias.webp?v=db3cb115a964",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.goals",
@@ -2407,15 +2453,16 @@
      "t": 32.3
     }
    ],
-   "poster": "iphone/en/projects.goals.webp?v=b978bd83a568"
+   "poster": "iphone/en/projects.goals.webp?v=b978bd83a568",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.health",
    "device": "iphone",
    "title": "Understand a project's health and forecast",
    "area": "Projects",
-   "duration": 28.0,
-   "summary": "Each project card shows its health (On Track, Watch, At Risk, Critical), its pace in tasks per week and a projected finish.",
+   "duration": 28.3,
+   "summary": "Each project card shows its health (On Track, Watch, At Risk, Critical), its finish rate in tasks per week and a projected finish.",
    "scenarios": [
     "You run several projects and want to know which one needs you today.",
     "Someone asks when it will be done — you want an answer from your real pace."
@@ -2428,7 +2475,7 @@
     "And the project below it…",
     "…is on track. Now you know which one needs you today"
    ],
-   "src": "iphone/en/projects.health.mp4?v=a845cbff9ef7",
+   "src": "iphone/en/projects.health.mp4?v=39bc25ed5b53",
    "moments": [
     {
      "text": "Each card says how the project is doing",
@@ -2452,10 +2499,11 @@
     },
     {
      "text": "…is on track. Now you know which one needs you today",
-     "t": 18.5
+     "t": 18.8
     }
    ],
-   "poster": "iphone/en/projects.health.webp?v=a845cbff9ef7"
+   "poster": "iphone/en/projects.health.webp?v=39bc25ed5b53",
+   "published": "2026-12-23"
   },
   {
    "id": "projects.import",
@@ -2523,14 +2571,15 @@
      "t": 35.2
     }
    ],
-   "poster": "iphone/en/projects.import.webp?v=6771ecd59dcb"
+   "poster": "iphone/en/projects.import.webp?v=6771ecd59dcb",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.report",
    "device": "iphone",
    "title": "Share a status report, a retro or an AI-drafted update",
    "area": "Projects",
-   "duration": 50.2,
+   "duration": 50.5,
    "summary": "A status report and a retrospective come straight from the project's tasks, milestones and tracked time. AI can also draft a stakeholder update from the same report; you edit it before sending.",
    "scenarios": [
     "A client asks where the project stands.",
@@ -2551,7 +2600,7 @@
     "It writes from the live status report",
     "Clear about what is late and what is next — edit it, then Copy"
    ],
-   "src": "iphone/en/projects.report.mp4?v=59d5b9241451",
+   "src": "iphone/en/projects.report.mp4?v=5f8b6da434bd",
    "moments": [
     {
      "text": "Open the project",
@@ -2563,46 +2612,47 @@
     },
     {
      "text": "Status Report — one page to send: health, forecast, milestones",
-     "t": 12.1
+     "t": 12.0
     },
     {
      "text": "Retrospective… — what the project says about itself",
-     "t": 14.6
+     "t": 14.5
     },
     {
      "text": "Estimates against the time you tracked",
-     "t": 18.2
+     "t": 18.4
     },
     {
      "text": "Where the hours went",
-     "t": 20.7
+     "t": 20.9
     },
     {
      "text": "…and when the work really happened",
-     "t": 23.2
+     "t": 23.4
     },
     {
      "text": "Done",
-     "t": 25.7
+     "t": 25.9
     },
     {
      "text": "And for the people waiting on news…",
-     "t": 29.2
+     "t": 29.4
     },
     {
      "text": "Stakeholder Update Draft… — AI writes the email",
-     "t": 32.2
+     "t": 32.5
     },
     {
      "text": "It writes from the live status report",
-     "t": 35.9
+     "t": 36.1
     },
     {
      "text": "Clear about what is late and what is next — edit it, then Copy",
-     "t": 38.4
+     "t": 38.6
     }
    ],
-   "poster": "iphone/en/projects.report.webp?v=59d5b9241451"
+   "poster": "iphone/en/projects.report.webp?v=5f8b6da434bd",
+   "published": "2026-12-23"
   },
   {
    "id": "projects.duplicate",
@@ -2644,7 +2694,8 @@
      "t": 18.3
     }
    ],
-   "poster": "iphone/en/projects.duplicate.webp?v=ed92e3884409"
+   "poster": "iphone/en/projects.duplicate.webp?v=ed92e3884409",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.inbox",
@@ -2702,7 +2753,8 @@
      "t": 28.2
     }
    ],
-   "poster": "iphone/en/tasks.inbox.webp?v=67de2194dfbb"
+   "poster": "iphone/en/tasks.inbox.webp?v=67de2194dfbb",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.someday",
@@ -2760,7 +2812,8 @@
      "t": 31.7
     }
    ],
-   "poster": "iphone/en/tasks.someday.webp?v=d641f66f6236"
+   "poster": "iphone/en/tasks.someday.webp?v=d641f66f6236",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.status",
@@ -2780,6 +2833,7 @@
     "Or open a task…",
     "…tap Edit…",
     "…pick a priority…",
+    "More Details shows the rest of the form",
     "…and a status",
     "Blocked, say",
     "Save",
@@ -2863,7 +2917,8 @@
      "t": 66.0
     }
    ],
-   "poster": "iphone/en/tasks.status.webp?v=b2e80fd685a8"
+   "poster": "iphone/en/tasks.status.webp?v=b2e80fd685a8",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.planDay",
@@ -2916,7 +2971,8 @@
      "t": 29.5
     }
    ],
-   "poster": "iphone/en/plan.planDay.webp?v=39390ac56c82"
+   "poster": "iphone/en/plan.planDay.webp?v=39390ac56c82",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.weekly",
@@ -2954,7 +3010,8 @@
      "t": 15.1
     }
    ],
-   "poster": "iphone/en/plan.weekly.webp?v=5b38b1280a22"
+   "poster": "iphone/en/plan.weekly.webp?v=5b38b1280a22",
+   "published": "2026-11-17"
   },
   {
    "id": "views.milestones",
@@ -3017,7 +3074,8 @@
      "t": 36.0
     }
    ],
-   "poster": "iphone/en/views.milestones.webp?v=9dab5fcbc7e1"
+   "poster": "iphone/en/views.milestones.webp?v=9dab5fcbc7e1",
+   "published": "2026-11-17"
   },
   {
    "id": "views.displayFilter",
@@ -3055,7 +3113,8 @@
      "t": 15.7
     }
    ],
-   "poster": "iphone/en/views.displayFilter.webp?v=6744af57688b"
+   "poster": "iphone/en/views.displayFilter.webp?v=6744af57688b",
+   "published": "2026-11-17"
   },
   {
    "id": "views.portfolioTasks",
@@ -3098,7 +3157,8 @@
      "t": 23.0
     }
    ],
-   "poster": "iphone/en/views.portfolioTasks.webp?v=05693b096964"
+   "poster": "iphone/en/views.portfolioTasks.webp?v=05693b096964",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.templates",
@@ -3146,7 +3206,8 @@
      "t": 33.3
     }
    ],
-   "poster": "iphone/en/canvas.templates.webp?v=911109666513"
+   "poster": "iphone/en/canvas.templates.webp?v=911109666513",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.mindmap",
@@ -3189,7 +3250,8 @@
      "t": 49.0
     }
    ],
-   "poster": "iphone/en/canvas.mindmap.webp?v=15546169cd24"
+   "poster": "iphone/en/canvas.mindmap.webp?v=15546169cd24",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.background",
@@ -3227,7 +3289,8 @@
      "t": 15.6
     }
    ],
-   "poster": "iphone/en/canvas.background.webp?v=ebc420142a94"
+   "poster": "iphone/en/canvas.background.webp?v=ebc420142a94",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.colors",
@@ -3280,7 +3343,8 @@
      "t": 33.3
     }
    ],
-   "poster": "iphone/en/canvas.colors.webp?v=73179126b23d"
+   "poster": "iphone/en/canvas.colors.webp?v=73179126b23d",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.manage",
@@ -3313,7 +3377,8 @@
      "t": 22.2
     }
    ],
-   "poster": "iphone/en/canvas.manage.webp?v=71bfd965d709"
+   "poster": "iphone/en/canvas.manage.webp?v=71bfd965d709",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.navigate",
@@ -3351,14 +3416,15 @@
      "t": 28.6
     }
    ],
-   "poster": "iphone/en/canvas.navigate.webp?v=a4c2d162abdb"
+   "poster": "iphone/en/canvas.navigate.webp?v=a4c2d162abdb",
+   "published": "2026-11-17"
   },
   {
    "id": "start.tour",
    "device": "ipad",
    "title": "Take the guided tour",
    "area": "Getting Started",
-   "duration": 37.4,
+   "duration": 36.9,
    "summary": "A six-step tour points at the main places: the Portfolio, the Calendar, the Canvas, Live Notes, the Library and where to ask.",
    "scenarios": [
     "You're new and want a quick look at where everything lives.",
@@ -3372,7 +3438,7 @@
     "Each step points at one place — tap to move on",
     "A step can take you there — here, the Calendar"
    ],
-   "src": "ipad/en/start.tour.mp4?v=dba17ea32999",
+   "src": "ipad/en/start.tour.mp4?v=61199c64cd13",
    "moments": [
     {
      "text": "Open the sidebar",
@@ -3380,11 +3446,11 @@
     },
     {
      "text": "Open Settings",
-     "t": 8.2
+     "t": 8.1
     },
     {
      "text": "Down to Restart Guided Tour",
-     "t": 11.7
+     "t": 11.6
     },
     {
      "text": "Tap Restart Guided Tour",
@@ -3392,14 +3458,15 @@
     },
     {
      "text": "Each step points at one place — tap to move on",
-     "t": 23.0
+     "t": 22.6
     },
     {
      "text": "A step can take you there — here, the Calendar",
-     "t": 26.6
+     "t": 26.1
     }
    ],
-   "poster": "ipad/en/start.tour.webp?v=dba17ea32999"
+   "poster": "ipad/en/start.tour.webp?v=61199c64cd13",
+   "published": "2026-12-23"
   },
   {
    "id": "start.sample",
@@ -3437,7 +3504,8 @@
      "t": 18.1
     }
    ],
-   "poster": "ipad/en/start.sample.webp?v=bdc6ff0a0917"
+   "poster": "ipad/en/start.sample.webp?v=bdc6ff0a0917",
+   "published": "2026-11-17"
   },
   {
    "id": "start.sync",
@@ -3475,7 +3543,8 @@
      "t": 18.0
     }
    ],
-   "poster": "ipad/en/start.sync.webp?v=87543ec6cd0a"
+   "poster": "ipad/en/start.sync.webp?v=87543ec6cd0a",
+   "published": "2026-11-17"
   },
   {
    "id": "start.appearance",
@@ -3513,7 +3582,8 @@
      "t": 15.1
     }
    ],
-   "poster": "ipad/en/start.appearance.webp?v=797126aa88e5"
+   "poster": "ipad/en/start.appearance.webp?v=797126aa88e5",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.new",
@@ -3576,7 +3646,8 @@
      "t": 36.4
     }
    ],
-   "poster": "ipad/en/projects.new.webp?v=7cfeef22cb7f"
+   "poster": "ipad/en/projects.new.webp?v=7cfeef22cb7f",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.templates",
@@ -3664,7 +3735,8 @@
      "t": 56.5
     }
    ],
-   "poster": "ipad/en/projects.templates.webp?v=546bc9afeb61"
+   "poster": "ipad/en/projects.templates.webp?v=546bc9afeb61",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.views",
@@ -3716,7 +3788,8 @@
      "t": 26.4
     }
    ],
-   "poster": "ipad/en/projects.views.webp?v=1c3ddeeda16d"
+   "poster": "ipad/en/projects.views.webp?v=1c3ddeeda16d",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.archive",
@@ -3779,7 +3852,8 @@
      "t": 32.8
     }
    ],
-   "poster": "ipad/en/projects.archive.webp?v=c95bd5cb8ba3"
+   "poster": "ipad/en/projects.archive.webp?v=c95bd5cb8ba3",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.export",
@@ -3787,7 +3861,7 @@
    "title": "Export a project as a report or a spreadsheet",
    "area": "Projects",
    "duration": 30.8,
-   "summary": "Export a project as a PDF report or a CSV of its tasks; write a status report or a retro with AI.",
+   "summary": "Export a project as a PDF report or a CSV of its tasks.",
    "scenarios": [
     "A client asks where the project stands.",
     "You want the whole task list in a spreadsheet."
@@ -3827,7 +3901,8 @@
      "t": 21.3
     }
    ],
-   "poster": "ipad/en/projects.export.webp?v=a860b3d47af2"
+   "poster": "ipad/en/projects.export.webp?v=a860b3d47af2",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.add",
@@ -3879,7 +3954,8 @@
      "t": 30.7
     }
    ],
-   "poster": "ipad/en/tasks.add.webp?v=51c76b1f41af"
+   "poster": "ipad/en/tasks.add.webp?v=51c76b1f41af",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.quickAdd",
@@ -3936,7 +4012,8 @@
      "t": 32.8
     }
    ],
-   "poster": "ipad/en/tasks.quickAdd.webp?v=a0635c0bccbd"
+   "poster": "ipad/en/tasks.quickAdd.webp?v=a0635c0bccbd",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.due",
@@ -3959,6 +4036,7 @@
     "The date is read as you type",
     "Return sets it",
     "Due time, if the hour matters",
+    "More Details shows the rest of the form",
     "Start date: the day you plan to begin",
     "Save",
     "It starts today, so it moves to the top of the list",
@@ -4023,7 +4101,8 @@
      "t": 51.2
     }
    ],
-   "poster": "ipad/en/tasks.due.webp?v=d00303ac2879"
+   "poster": "ipad/en/tasks.due.webp?v=d00303ac2879",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.subtasks",
@@ -4086,7 +4165,8 @@
      "t": 38.5
     }
    ],
-   "poster": "ipad/en/tasks.subtasks.webp?v=6f546575ae27"
+   "poster": "ipad/en/tasks.subtasks.webp?v=6f546575ae27",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.depend",
@@ -4103,6 +4183,7 @@
     "In a project, go down to its tasks",
     "Open the task that has to wait",
     "Tap Edit",
+    "More Details shows the rest of the form",
     "Pull the form up to Depends On",
     "Under Depends On, tap Add",
     "Tick the task it waits for",
@@ -4164,7 +4245,8 @@
      "t": 48.5
     }
    ],
-   "poster": "ipad/en/tasks.depend.webp?v=e362273852ee"
+   "poster": "ipad/en/tasks.depend.webp?v=e362273852ee",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.recurring",
@@ -4237,7 +4319,8 @@
      "t": 46.3
     }
    ],
-   "poster": "ipad/en/tasks.recurring.webp?v=346b496e6b30"
+   "poster": "ipad/en/tasks.recurring.webp?v=346b496e6b30",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.attach",
@@ -4305,7 +4388,8 @@
      "t": 41.4
     }
    ],
-   "poster": "ipad/en/tasks.attach.webp?v=983c136a108e"
+   "poster": "ipad/en/tasks.attach.webp?v=983c136a108e",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.bulk",
@@ -4373,7 +4457,8 @@
      "t": 34.1
     }
    ],
-   "poster": "ipad/en/tasks.bulk.webp?v=cbcae6c1c493"
+   "poster": "ipad/en/tasks.bulk.webp?v=cbcae6c1c493",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.move",
@@ -4420,7 +4505,8 @@
      "t": 21.3
     }
    ],
-   "poster": "ipad/en/tasks.move.webp?v=38205d49a1df"
+   "poster": "ipad/en/tasks.move.webp?v=38205d49a1df",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.today",
@@ -4463,7 +4549,8 @@
      "t": 16.6
     }
    ],
-   "poster": "ipad/en/tasks.today.webp?v=6f4ecdf0ab5a"
+   "poster": "ipad/en/tasks.today.webp?v=6f4ecdf0ab5a",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.filters",
@@ -4536,7 +4623,8 @@
      "t": 39.9
     }
    ],
-   "poster": "ipad/en/tasks.filters.webp?v=9f03504ebcf8"
+   "poster": "ipad/en/tasks.filters.webp?v=9f03504ebcf8",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.calendar",
@@ -4589,7 +4677,8 @@
      "t": 29.0
     }
    ],
-   "poster": "ipad/en/plan.calendar.webp?v=f6f46dc57674"
+   "poster": "ipad/en/plan.calendar.webp?v=f6f46dc57674",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.calendarViews",
@@ -4652,7 +4741,8 @@
      "t": 53.7
     }
    ],
-   "poster": "ipad/en/plan.calendarViews.webp?v=de6241993d18"
+   "poster": "ipad/en/plan.calendarViews.webp?v=de6241993d18",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.calendarTimer",
@@ -4695,7 +4785,8 @@
      "t": 17.7
     }
    ],
-   "poster": "ipad/en/plan.calendarTimer.webp?v=7e5ed4d370a7"
+   "poster": "ipad/en/plan.calendarTimer.webp?v=7e5ed4d370a7",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.moveBlock",
@@ -4748,7 +4839,8 @@
      "t": 26.6
     }
    ],
-   "poster": "ipad/en/plan.moveBlock.webp?v=4a181b745cd9"
+   "poster": "ipad/en/plan.moveBlock.webp?v=4a181b745cd9",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.planWeek",
@@ -4805,7 +4897,8 @@
      "t": 30.4
     }
    ],
-   "poster": "ipad/en/plan.planWeek.webp?v=f5ab131c4626"
+   "poster": "ipad/en/plan.planWeek.webp?v=f5ab131c4626",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.agenda",
@@ -4858,7 +4951,8 @@
      "t": 26.2
     }
    ],
-   "poster": "ipad/en/plan.agenda.webp?v=de2d55b59c15"
+   "poster": "ipad/en/plan.agenda.webp?v=de2d55b59c15",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.dueChip",
@@ -4891,7 +4985,8 @@
      "t": 13.2
     }
    ],
-   "poster": "ipad/en/plan.dueChip.webp?v=dbaff8aa8e95"
+   "poster": "ipad/en/plan.dueChip.webp?v=dbaff8aa8e95",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.eventReminder",
@@ -4934,7 +5029,8 @@
      "t": 18.7
     }
    ],
-   "poster": "ipad/en/plan.eventReminder.webp?v=7ca3418312fb"
+   "poster": "ipad/en/plan.eventReminder.webp?v=7ca3418312fb",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.publishBlocks",
@@ -4972,7 +5068,8 @@
      "t": 20.9
     }
    ],
-   "poster": "ipad/en/plan.publishBlocks.webp?v=5690b0f99e68"
+   "poster": "ipad/en/plan.publishBlocks.webp?v=5690b0f99e68",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.ghost",
@@ -5025,7 +5122,8 @@
      "t": 25.7
     }
    ],
-   "poster": "ipad/en/plan.ghost.webp?v=8bca2664e4f6"
+   "poster": "ipad/en/plan.ghost.webp?v=8bca2664e4f6",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.timer",
@@ -5068,7 +5166,8 @@
      "t": 19.5
     }
    ],
-   "poster": "ipad/en/plan.timer.webp?v=3fa534596c82"
+   "poster": "ipad/en/plan.timer.webp?v=3fa534596c82",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.focus",
@@ -5111,7 +5210,8 @@
      "t": 17.7
     }
    ],
-   "poster": "ipad/en/plan.focus.webp?v=3930b740d9f5"
+   "poster": "ipad/en/plan.focus.webp?v=3930b740d9f5",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.timesheet",
@@ -5149,7 +5249,8 @@
      "t": 17.7
     }
    ],
-   "poster": "ipad/en/plan.timesheet.webp?v=809e30604442"
+   "poster": "ipad/en/plan.timesheet.webp?v=809e30604442",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.replan",
@@ -5202,7 +5303,8 @@
      "t": 26.5
     }
    ],
-   "poster": "ipad/en/plan.replan.webp?v=baac3d688c91"
+   "poster": "ipad/en/plan.replan.webp?v=baac3d688c91",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.briefing",
@@ -5235,7 +5337,8 @@
      "t": 10.6
     }
    ],
-   "poster": "ipad/en/plan.briefing.webp?v=49d22d2e7532"
+   "poster": "ipad/en/plan.briefing.webp?v=49d22d2e7532",
+   "published": "2026-11-17"
   },
   {
    "id": "views.portfolio",
@@ -5283,7 +5386,8 @@
      "t": 18.1
     }
    ],
-   "poster": "ipad/en/views.portfolio.webp?v=9e25e9bb2f0e"
+   "poster": "ipad/en/views.portfolio.webp?v=9e25e9bb2f0e",
+   "published": "2026-11-17"
   },
   {
    "id": "views.kanban",
@@ -5331,7 +5435,8 @@
      "t": 21.4
     }
    ],
-   "poster": "ipad/en/views.kanban.webp?v=f7f78f3c4e4b"
+   "poster": "ipad/en/views.kanban.webp?v=f7f78f3c4e4b",
+   "published": "2026-11-17"
   },
   {
    "id": "views.gantt",
@@ -5374,7 +5479,8 @@
      "t": 21.5
     }
    ],
-   "poster": "ipad/en/views.gantt.webp?v=ce7452a9307c"
+   "poster": "ipad/en/views.gantt.webp?v=ce7452a9307c",
+   "published": "2026-11-17"
   },
   {
    "id": "views.plan",
@@ -5422,7 +5528,8 @@
      "t": 22.7
     }
    ],
-   "poster": "ipad/en/views.plan.webp?v=840ffa0817fd"
+   "poster": "ipad/en/views.plan.webp?v=840ffa0817fd",
+   "published": "2026-11-17"
   },
   {
    "id": "views.roadmap",
@@ -5460,7 +5567,8 @@
      "t": 15.1
     }
    ],
-   "poster": "ipad/en/views.roadmap.webp?v=e83d0ee58721"
+   "poster": "ipad/en/views.roadmap.webp?v=e83d0ee58721",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.new",
@@ -5478,7 +5586,6 @@
     "Tap New Canvas under a project",
     "Blank, From Text, Live Notes or a template",
     "Blank: an empty board",
-    "Name it",
     "Your canvas — add anything from the bar"
    ],
    "src": "ipad/en/canvas.new.mp4?v=27a2f758030e",
@@ -5508,7 +5615,8 @@
      "t": 27.4
     }
    ],
-   "poster": "ipad/en/canvas.new.webp?v=27a2f758030e"
+   "poster": "ipad/en/canvas.new.webp?v=27a2f758030e",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.add",
@@ -5561,7 +5669,8 @@
      "t": 40.9
     }
    ],
-   "poster": "ipad/en/canvas.add.webp?v=ea7c379cbd1d"
+   "poster": "ipad/en/canvas.add.webp?v=ea7c379cbd1d",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.present",
@@ -5604,7 +5713,8 @@
      "t": 22.1
     }
    ],
-   "poster": "ipad/en/canvas.present.webp?v=1588d1f53d08"
+   "poster": "ipad/en/canvas.present.webp?v=1588d1f53d08",
+   "published": "2026-11-17"
   },
   {
    "id": "start.standalone",
@@ -5656,7 +5766,8 @@
      "t": 25.6
     }
    ],
-   "poster": "ipad/en/start.standalone.webp?v=36213ca3ca85"
+   "poster": "ipad/en/start.standalone.webp?v=36213ca3ca85",
+   "published": "2026-11-17"
   },
   {
    "id": "start.language",
@@ -5679,27 +5790,28 @@
      "t": 4.6
     }
    ],
-   "poster": "ipad/en/start.language.webp?v=e4093bafe439"
+   "poster": "ipad/en/start.language.webp?v=e4093bafe439",
+   "published": "2026-11-17"
   },
   {
    "id": "start.welcome",
    "device": "ipad",
    "title": "See the welcome screens again",
    "area": "Getting Started",
-   "duration": 32.5,
-   "summary": "The welcome pages show what CommandHQ is for, ask what brings you here to suggest where to start, and turn on iCloud Sync for your other devices.",
+   "duration": 32.6,
+   "summary": "The welcome pages show what CommandHQ can do, turn on iCloud Sync for your other devices, and offer the guided tour or a playbook to start from.",
    "scenarios": [
     "You clicked through the welcome too fast and want to read it.",
-    "You'd like the app to suggest where to start again."
+    "You'd like a quick overview of what the app can do."
    ],
    "steps": [
     "Open the sidebar",
     "Open Settings",
     "Down to Welcome to CommandHQ…",
     "Tap Welcome to CommandHQ…",
-    "Continue — next it asks what brings you here"
+    "Continue — next, see what may slip"
    ],
-   "src": "ipad/en/start.welcome.mp4?v=8d7aa4b54793",
+   "src": "ipad/en/start.welcome.mp4?v=f1bf4ba4d5ce",
    "moments": [
     {
      "text": "Open the sidebar",
@@ -5707,7 +5819,7 @@
     },
     {
      "text": "Open Settings",
-     "t": 8.1
+     "t": 8.2
     },
     {
      "text": "Down to Welcome to CommandHQ…",
@@ -5715,14 +5827,15 @@
     },
     {
      "text": "Tap Welcome to CommandHQ…",
-     "t": 18.3
+     "t": 18.4
     },
     {
-     "text": "Continue — next it asks what brings you here",
-     "t": 21.8
+     "text": "Continue — next, see what may slip",
+     "t": 21.9
     }
    ],
-   "poster": "ipad/en/start.welcome.webp?v=8d7aa4b54793"
+   "poster": "ipad/en/start.welcome.webp?v=f1bf4ba4d5ce",
+   "published": "2026-12-23"
   },
   {
    "id": "projects.alias",
@@ -5774,7 +5887,8 @@
      "t": 24.6
     }
    ],
-   "poster": "ipad/en/projects.alias.webp?v=ae16636af8c1"
+   "poster": "ipad/en/projects.alias.webp?v=ae16636af8c1",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.goals",
@@ -5837,7 +5951,8 @@
      "t": 34.1
     }
    ],
-   "poster": "ipad/en/projects.goals.webp?v=844d1e17e37b"
+   "poster": "ipad/en/projects.goals.webp?v=844d1e17e37b",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.health",
@@ -5845,7 +5960,7 @@
    "title": "Understand a project's health and forecast",
    "area": "Projects",
    "duration": 29.1,
-   "summary": "Each project card shows its health (On Track, Watch, At Risk, Critical), its pace in tasks per week and a projected finish.",
+   "summary": "Each project card shows its health (On Track, Watch, At Risk, Critical), its finish rate in tasks per week and a projected finish.",
    "scenarios": [
     "You run several projects and want to know which one needs you today.",
     "Someone asks when it will be done — you want an answer from your real pace."
@@ -5857,7 +5972,7 @@
     "Tasks per week, and whether you are speeding up",
     "The project beside it is on track — now you know which one needs you today"
    ],
-   "src": "ipad/en/projects.health.mp4?v=2c1f671863bc",
+   "src": "ipad/en/projects.health.mp4?v=39830980af11",
    "moments": [
     {
      "text": "Each card says how the project is doing",
@@ -5880,7 +5995,8 @@
      "t": 18.6
     }
    ],
-   "poster": "ipad/en/projects.health.webp?v=2c1f671863bc"
+   "poster": "ipad/en/projects.health.webp?v=39830980af11",
+   "published": "2026-12-23"
   },
   {
    "id": "projects.import",
@@ -5948,14 +6064,15 @@
      "t": 35.1
     }
    ],
-   "poster": "ipad/en/projects.import.webp?v=1abda2792662"
+   "poster": "ipad/en/projects.import.webp?v=1abda2792662",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.report",
    "device": "ipad",
    "title": "Share a status report, a retro or an AI-drafted update",
    "area": "Projects",
-   "duration": 57.9,
+   "duration": 57.8,
    "summary": "A status report and a retrospective come straight from the project's tasks, milestones and tracked time. AI can also draft a stakeholder update from the same report; you edit it before sending.",
    "scenarios": [
     "A client asks where the project stands.",
@@ -5977,7 +6094,7 @@
     "It writes from the live status report",
     "Clear about what is late and what is next — edit it, then Copy"
    ],
-   "src": "ipad/en/projects.report.mp4?v=9046bba8a6a7",
+   "src": "ipad/en/projects.report.mp4?v=2181db33afe6",
    "moments": [
     {
      "text": "Open the project",
@@ -5993,50 +6110,51 @@
     },
     {
      "text": "Status Report — one page to send: health, forecast, milestones",
-     "t": 16.3
+     "t": 16.2
     },
     {
      "text": "Retrospective… — what the project says about itself",
-     "t": 18.8
+     "t": 18.7
     },
     {
      "text": "Estimates against the time you tracked",
-     "t": 22.6
+     "t": 22.5
     },
     {
      "text": "Where the hours went",
-     "t": 25.1
+     "t": 25.0
     },
     {
      "text": "…and when the work really happened",
-     "t": 27.6
+     "t": 27.5
     },
     {
      "text": "Done",
-     "t": 30.1
+     "t": 30.0
     },
     {
      "text": "The rest of the bar is under More",
-     "t": 33.6
+     "t": 33.5
     },
     {
      "text": "And for the people waiting on news…",
-     "t": 37.3
+     "t": 37.1
     },
     {
      "text": "Stakeholder Update Draft… — AI writes the email",
-     "t": 40.8
+     "t": 40.7
     },
     {
      "text": "It writes from the live status report",
-     "t": 44.6
+     "t": 44.4
     },
     {
      "text": "Clear about what is late and what is next — edit it, then Copy",
-     "t": 47.1
+     "t": 46.9
     }
    ],
-   "poster": "ipad/en/projects.report.webp?v=9046bba8a6a7"
+   "poster": "ipad/en/projects.report.webp?v=2181db33afe6",
+   "published": "2026-12-23"
   },
   {
    "id": "projects.duplicate",
@@ -6073,7 +6191,8 @@
      "t": 14.3
     }
    ],
-   "poster": "ipad/en/projects.duplicate.webp?v=c24380d399d8"
+   "poster": "ipad/en/projects.duplicate.webp?v=c24380d399d8",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.inbox",
@@ -6126,7 +6245,8 @@
      "t": 24.8
     }
    ],
-   "poster": "ipad/en/tasks.inbox.webp?v=4a87576a9b7a"
+   "poster": "ipad/en/tasks.inbox.webp?v=4a87576a9b7a",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.someday",
@@ -6184,7 +6304,8 @@
      "t": 33.9
     }
    ],
-   "poster": "ipad/en/tasks.someday.webp?v=fcdf4911fa0f"
+   "poster": "ipad/en/tasks.someday.webp?v=fcdf4911fa0f",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.status",
@@ -6204,6 +6325,7 @@
     "Or open a task…",
     "…tap Edit…",
     "…pick a priority…",
+    "More Details shows the rest of the form",
     "…and a status",
     "Blocked, say",
     "Save",
@@ -6287,7 +6409,8 @@
      "t": 60.9
     }
    ],
-   "poster": "ipad/en/tasks.status.webp?v=bcdb60118cca"
+   "poster": "ipad/en/tasks.status.webp?v=bcdb60118cca",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.planDay",
@@ -6340,7 +6463,8 @@
      "t": 29.6
     }
    ],
-   "poster": "ipad/en/plan.planDay.webp?v=1fd7e748438d"
+   "poster": "ipad/en/plan.planDay.webp?v=1fd7e748438d",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.weekly",
@@ -6373,7 +6497,8 @@
      "t": 11.7
     }
    ],
-   "poster": "ipad/en/plan.weekly.webp?v=514dd2f3bbf7"
+   "poster": "ipad/en/plan.weekly.webp?v=514dd2f3bbf7",
+   "published": "2026-11-17"
   },
   {
    "id": "views.milestones",
@@ -6426,7 +6551,8 @@
      "t": 26.9
     }
    ],
-   "poster": "ipad/en/views.milestones.webp?v=ead4ac7a4015"
+   "poster": "ipad/en/views.milestones.webp?v=ead4ac7a4015",
+   "published": "2026-11-17"
   },
   {
    "id": "views.displayFilter",
@@ -6464,7 +6590,8 @@
      "t": 15.3
     }
    ],
-   "poster": "ipad/en/views.displayFilter.webp?v=364cad850d36"
+   "poster": "ipad/en/views.displayFilter.webp?v=364cad850d36",
+   "published": "2026-11-17"
   },
   {
    "id": "views.portfolioTasks",
@@ -6502,7 +6629,8 @@
      "t": 15.6
     }
    ],
-   "poster": "ipad/en/views.portfolioTasks.webp?v=d17abbf85eb7"
+   "poster": "ipad/en/views.portfolioTasks.webp?v=d17abbf85eb7",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.templates",
@@ -6550,7 +6678,8 @@
      "t": 27.4
     }
    ],
-   "poster": "ipad/en/canvas.templates.webp?v=16d2f77bcc41"
+   "poster": "ipad/en/canvas.templates.webp?v=16d2f77bcc41",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.mindmap",
@@ -6593,7 +6722,8 @@
      "t": 50.9
     }
    ],
-   "poster": "ipad/en/canvas.mindmap.webp?v=ffec7636eb7e"
+   "poster": "ipad/en/canvas.mindmap.webp?v=ffec7636eb7e",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.background",
@@ -6631,7 +6761,8 @@
      "t": 15.4
     }
    ],
-   "poster": "ipad/en/canvas.background.webp?v=31f04cf8ed8e"
+   "poster": "ipad/en/canvas.background.webp?v=31f04cf8ed8e",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.colors",
@@ -6684,7 +6815,8 @@
      "t": 32.7
     }
    ],
-   "poster": "ipad/en/canvas.colors.webp?v=a56f33a511a0"
+   "poster": "ipad/en/canvas.colors.webp?v=a56f33a511a0",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.manage",
@@ -6717,7 +6849,8 @@
      "t": 19.3
     }
    ],
-   "poster": "ipad/en/canvas.manage.webp?v=6c20ee087910"
+   "poster": "ipad/en/canvas.manage.webp?v=6c20ee087910",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.navigate",
@@ -6755,7 +6888,8 @@
      "t": 28.6
     }
    ],
-   "poster": "ipad/en/canvas.navigate.webp?v=424602a23888"
+   "poster": "ipad/en/canvas.navigate.webp?v=424602a23888",
+   "published": "2026-11-17"
   },
   {
    "id": "start.tour",
@@ -6788,7 +6922,8 @@
      "t": 15.5
     }
    ],
-   "poster": "mac/en/start.tour.webp?v=783b61365fd9"
+   "poster": "mac/en/start.tour.webp?v=783b61365fd9",
+   "published": "2026-11-17"
   },
   {
    "id": "start.sample",
@@ -6821,7 +6956,8 @@
      "t": 15.5
     }
    ],
-   "poster": "mac/en/start.sample.webp?v=83e71a490fb0"
+   "poster": "mac/en/start.sample.webp?v=83e71a490fb0",
+   "published": "2026-11-17"
   },
   {
    "id": "start.sync",
@@ -6859,7 +6995,8 @@
      "t": 16.1
     }
    ],
-   "poster": "mac/en/start.sync.webp?v=450728d26375"
+   "poster": "mac/en/start.sync.webp?v=450728d26375",
+   "published": "2026-11-17"
   },
   {
    "id": "start.appearance",
@@ -6892,7 +7029,8 @@
      "t": 14.2
     }
    ],
-   "poster": "mac/en/start.appearance.webp?v=23747daa508d"
+   "poster": "mac/en/start.appearance.webp?v=23747daa508d",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.views",
@@ -6935,7 +7073,8 @@
      "t": 19.6
     }
    ],
-   "poster": "mac/en/projects.views.webp?v=785432a35b8c"
+   "poster": "mac/en/projects.views.webp?v=785432a35b8c",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.add",
@@ -6982,7 +7121,8 @@
      "t": 24.4
     }
    ],
-   "poster": "mac/en/tasks.add.webp?v=17caf010b14d"
+   "poster": "mac/en/tasks.add.webp?v=17caf010b14d",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.quickAdd",
@@ -7034,7 +7174,8 @@
      "t": 26.0
     }
    ],
-   "poster": "mac/en/tasks.quickAdd.webp?v=95224b7e03f1"
+   "poster": "mac/en/tasks.quickAdd.webp?v=95224b7e03f1",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.due",
@@ -7052,6 +7193,7 @@
     "Edit Task…",
     "Down to Dates",
     "Turn on Due date",
+    "More Details shows the rest of the form",
     "…and a Start date, for the day you begin",
     "Save",
     "The row shows its dates"
@@ -7091,7 +7233,8 @@
      "t": 27.9
     }
    ],
-   "poster": "mac/en/tasks.due.webp?v=898b25113a77"
+   "poster": "mac/en/tasks.due.webp?v=898b25113a77",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.subtasks",
@@ -7159,7 +7302,8 @@
      "t": 39.3
     }
    ],
-   "poster": "mac/en/tasks.subtasks.webp?v=8122c59ad992"
+   "poster": "mac/en/tasks.subtasks.webp?v=8122c59ad992",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.depend",
@@ -7176,6 +7320,7 @@
     "In a project, go down to its tasks",
     "Right-click the task",
     "Edit Task…",
+    "More Details shows the rest of the form",
     "Down to Depends On",
     "Under Depends On, click Add",
     "Pick the task it waits for",
@@ -7227,7 +7372,8 @@
      "t": 36.3
     }
    ],
-   "poster": "mac/en/tasks.depend.webp?v=b3d3e6d5c9c9"
+   "poster": "mac/en/tasks.depend.webp?v=b3d3e6d5c9c9",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.bulk",
@@ -7285,7 +7431,8 @@
      "t": 26.0
     }
    ],
-   "poster": "mac/en/tasks.bulk.webp?v=a97c86504bbc"
+   "poster": "mac/en/tasks.bulk.webp?v=a97c86504bbc",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.move",
@@ -7332,7 +7479,8 @@
      "t": 23.2
     }
    ],
-   "poster": "mac/en/tasks.move.webp?v=96534a6291d4"
+   "poster": "mac/en/tasks.move.webp?v=96534a6291d4",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.today",
@@ -7370,7 +7518,8 @@
      "t": 13.2
     }
    ],
-   "poster": "mac/en/tasks.today.webp?v=dc338a650463"
+   "poster": "mac/en/tasks.today.webp?v=dc338a650463",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.filters",
@@ -7443,7 +7592,8 @@
      "t": 41.4
     }
    ],
-   "poster": "mac/en/tasks.filters.webp?v=bb464d4c8508"
+   "poster": "mac/en/tasks.filters.webp?v=bb464d4c8508",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.calendar",
@@ -7491,7 +7641,8 @@
      "t": 21.5
     }
    ],
-   "poster": "mac/en/plan.calendar.webp?v=c428790a56b4"
+   "poster": "mac/en/plan.calendar.webp?v=c428790a56b4",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.calendarViews",
@@ -7534,7 +7685,8 @@
      "t": 21.8
     }
    ],
-   "poster": "mac/en/plan.calendarViews.webp?v=a13c9bbbaca7"
+   "poster": "mac/en/plan.calendarViews.webp?v=a13c9bbbaca7",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.calendarTimer",
@@ -7577,7 +7729,8 @@
      "t": 17.4
     }
    ],
-   "poster": "mac/en/plan.calendarTimer.webp?v=3e3501b12eda"
+   "poster": "mac/en/plan.calendarTimer.webp?v=3e3501b12eda",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.moveBlock",
@@ -7635,7 +7788,8 @@
      "t": 28.1
     }
    ],
-   "poster": "mac/en/plan.moveBlock.webp?v=700e52108ce2"
+   "poster": "mac/en/plan.moveBlock.webp?v=700e52108ce2",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.planWeek",
@@ -7683,7 +7837,8 @@
      "t": 21.7
     }
    ],
-   "poster": "mac/en/plan.planWeek.webp?v=2996b79d4550"
+   "poster": "mac/en/plan.planWeek.webp?v=2996b79d4550",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.agenda",
@@ -7731,7 +7886,8 @@
      "t": 21.8
     }
    ],
-   "poster": "mac/en/plan.agenda.webp?v=9c699e6217b8"
+   "poster": "mac/en/plan.agenda.webp?v=9c699e6217b8",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.dueChip",
@@ -7764,7 +7920,8 @@
      "t": 11.8
     }
    ],
-   "poster": "mac/en/plan.dueChip.webp?v=d72171e930db"
+   "poster": "mac/en/plan.dueChip.webp?v=d72171e930db",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.eventReminder",
@@ -7812,7 +7969,8 @@
      "t": 22.9
     }
    ],
-   "poster": "mac/en/plan.eventReminder.webp?v=8a48c3d3f354"
+   "poster": "mac/en/plan.eventReminder.webp?v=8a48c3d3f354",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.publishBlocks",
@@ -7850,7 +8008,8 @@
      "t": 18.3
     }
    ],
-   "poster": "mac/en/plan.publishBlocks.webp?v=5c96b0dd3c8b"
+   "poster": "mac/en/plan.publishBlocks.webp?v=5c96b0dd3c8b",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.ghost",
@@ -7898,7 +8057,8 @@
      "t": 21.7
     }
    ],
-   "poster": "mac/en/plan.ghost.webp?v=194f053fa9d3"
+   "poster": "mac/en/plan.ghost.webp?v=194f053fa9d3",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.timer",
@@ -7936,7 +8096,8 @@
      "t": 15.6
     }
    ],
-   "poster": "mac/en/plan.timer.webp?v=2d413ec76885"
+   "poster": "mac/en/plan.timer.webp?v=2d413ec76885",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.focus",
@@ -7974,7 +8135,8 @@
      "t": 14.3
     }
    ],
-   "poster": "mac/en/plan.focus.webp?v=2c094d4e733c"
+   "poster": "mac/en/plan.focus.webp?v=2c094d4e733c",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.replan",
@@ -8027,7 +8189,8 @@
      "t": 25.5
     }
    ],
-   "poster": "mac/en/plan.replan.webp?v=6eedbd67d785"
+   "poster": "mac/en/plan.replan.webp?v=6eedbd67d785",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.briefing",
@@ -8070,7 +8233,8 @@
      "t": 22.4
     }
    ],
-   "poster": "mac/en/plan.briefing.webp?v=91070372536b"
+   "poster": "mac/en/plan.briefing.webp?v=91070372536b",
+   "published": "2026-11-17"
   },
   {
    "id": "views.portfolio",
@@ -8113,7 +8277,8 @@
      "t": 18.4
     }
    ],
-   "poster": "mac/en/views.portfolio.webp?v=ba9553f5a2c2"
+   "poster": "mac/en/views.portfolio.webp?v=ba9553f5a2c2",
+   "published": "2026-11-17"
   },
   {
    "id": "views.kanban",
@@ -8171,7 +8336,8 @@
      "t": 29.6
     }
    ],
-   "poster": "mac/en/views.kanban.webp?v=2ab8583b6770"
+   "poster": "mac/en/views.kanban.webp?v=2ab8583b6770",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.new",
@@ -8189,7 +8355,6 @@
     "Click New Canvas",
     "Blank, From Text, Live Notes or a template",
     "Blank: an empty board",
-    "Name it",
     "Your canvas — add anything from the bar"
    ],
    "src": "mac/en/canvas.new.mp4?v=fda799de8ffb",
@@ -8219,7 +8384,8 @@
      "t": 26.2
     }
    ],
-   "poster": "mac/en/canvas.new.webp?v=fda799de8ffb"
+   "poster": "mac/en/canvas.new.webp?v=fda799de8ffb",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.add",
@@ -8267,7 +8433,8 @@
      "t": 46.5
     }
    ],
-   "poster": "mac/en/canvas.add.webp?v=7d5f21573e20"
+   "poster": "mac/en/canvas.add.webp?v=7d5f21573e20",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.present",
@@ -8310,7 +8477,8 @@
      "t": 22.8
     }
    ],
-   "poster": "mac/en/canvas.present.webp?v=17542e90a148"
+   "poster": "mac/en/canvas.present.webp?v=17542e90a148",
+   "published": "2026-11-17"
   },
   {
    "id": "live.meeting",
@@ -8374,7 +8542,8 @@
      "t": 42.5
     }
    ],
-   "poster": "mac/en/live.meeting.webp?v=27dc196ff594"
+   "poster": "mac/en/live.meeting.webp?v=27dc196ff594",
+   "published": "2026-11-17"
   },
   {
    "id": "library.read",
@@ -8452,7 +8621,8 @@
      "t": 51.2
     }
    ],
-   "poster": "mac/en/library.read.webp?v=ef29916b73a8"
+   "poster": "mac/en/library.read.webp?v=ef29916b73a8",
+   "published": "2026-11-17"
   },
   {
    "id": "start.standalone",
@@ -8499,7 +8669,8 @@
      "t": 21.5
     }
    ],
-   "poster": "mac/en/start.standalone.webp?v=a53fbea23955"
+   "poster": "mac/en/start.standalone.webp?v=a53fbea23955",
+   "published": "2026-11-17"
   },
   {
    "id": "start.language",
@@ -8522,7 +8693,8 @@
      "t": 4.6
     }
    ],
-   "poster": "mac/en/start.language.webp?v=807655ac9ffa"
+   "poster": "mac/en/start.language.webp?v=807655ac9ffa",
+   "published": "2026-11-17"
   },
   {
    "id": "start.welcome",
@@ -8530,14 +8702,14 @@
    "title": "See the welcome screens again",
    "area": "Getting Started",
    "duration": 22.4,
-   "summary": "The welcome pages show what CommandHQ is for, ask what brings you here to suggest where to start, and turn on iCloud Sync for your other devices.",
+   "summary": "The welcome pages show what CommandHQ can do, turn on iCloud Sync for your other devices, and offer the guided tour or a playbook to start from.",
    "scenarios": [
     "You clicked through the welcome too fast and want to read it.",
-    "You'd like the app to suggest where to start again."
+    "You'd like a quick overview of what the app can do."
    ],
    "steps": [
     "Help › Welcome to CommandHQ…",
-    "Continue — next it asks what brings you here"
+    "Continue — next, see what may slip"
    ],
    "src": "mac/en/start.welcome.mp4?v=4c7be1c8a405",
    "moments": [
@@ -8550,7 +8722,8 @@
      "t": 11.7
     }
    ],
-   "poster": "mac/en/start.welcome.webp?v=4c7be1c8a405"
+   "poster": "mac/en/start.welcome.webp?v=4c7be1c8a405",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.alias",
@@ -8597,7 +8770,8 @@
      "t": 21.6
     }
    ],
-   "poster": "mac/en/projects.alias.webp?v=b6ac1e069f89"
+   "poster": "mac/en/projects.alias.webp?v=b6ac1e069f89",
+   "published": "2026-11-17"
   },
   {
    "id": "projects.duplicate",
@@ -8634,7 +8808,8 @@
      "t": 13.2
     }
    ],
-   "poster": "mac/en/projects.duplicate.webp?v=09279588539b"
+   "poster": "mac/en/projects.duplicate.webp?v=09279588539b",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.inbox",
@@ -8682,7 +8857,8 @@
      "t": 22.4
     }
    ],
-   "poster": "mac/en/tasks.inbox.webp?v=d60c588ea587"
+   "poster": "mac/en/tasks.inbox.webp?v=d60c588ea587",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.someday",
@@ -8735,7 +8911,8 @@
      "t": 26.8
     }
    ],
-   "poster": "mac/en/tasks.someday.webp?v=985f152b3388"
+   "poster": "mac/en/tasks.someday.webp?v=985f152b3388",
+   "published": "2026-11-17"
   },
   {
    "id": "tasks.status",
@@ -8753,6 +8930,7 @@
     "Right-click the task",
     "Edit Task…",
     "Pick a priority…",
+    "More Details shows the rest of the form",
     "…and a status",
     "Blocked, say",
     "Save",
@@ -8823,7 +9001,8 @@
      "t": 54.5
     }
    ],
-   "poster": "mac/en/tasks.status.webp?v=089b2c62500b"
+   "poster": "mac/en/tasks.status.webp?v=089b2c62500b",
+   "published": "2026-11-17"
   },
   {
    "id": "plan.weekly",
@@ -8856,7 +9035,8 @@
      "t": 10.8
     }
    ],
-   "poster": "mac/en/plan.weekly.webp?v=ccd3f36cc56b"
+   "poster": "mac/en/plan.weekly.webp?v=ccd3f36cc56b",
+   "published": "2026-11-17"
   },
   {
    "id": "views.displayFilter",
@@ -8894,7 +9074,8 @@
      "t": 16.4
     }
    ],
-   "poster": "mac/en/views.displayFilter.webp?v=5f37b58ae03a"
+   "poster": "mac/en/views.displayFilter.webp?v=5f37b58ae03a",
+   "published": "2026-11-17"
   },
   {
    "id": "views.portfolioTasks",
@@ -8932,7 +9113,8 @@
      "t": 15.2
     }
    ],
-   "poster": "mac/en/views.portfolioTasks.webp?v=951ed7aa4ca8"
+   "poster": "mac/en/views.portfolioTasks.webp?v=951ed7aa4ca8",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.templates",
@@ -8975,7 +9157,8 @@
      "t": 21.9
     }
    ],
-   "poster": "mac/en/canvas.templates.webp?v=28b60ad378ad"
+   "poster": "mac/en/canvas.templates.webp?v=28b60ad378ad",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.mindmap",
@@ -9018,7 +9201,8 @@
      "t": 52.0
     }
    ],
-   "poster": "mac/en/canvas.mindmap.webp?v=7de161cae70b"
+   "poster": "mac/en/canvas.mindmap.webp?v=7de161cae70b",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.background",
@@ -9056,7 +9240,8 @@
      "t": 19.0
     }
    ],
-   "poster": "mac/en/canvas.background.webp?v=66894977e123"
+   "poster": "mac/en/canvas.background.webp?v=66894977e123",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.colors",
@@ -9109,7 +9294,8 @@
      "t": 32.1
     }
    ],
-   "poster": "mac/en/canvas.colors.webp?v=49d15e9a8d0f"
+   "poster": "mac/en/canvas.colors.webp?v=49d15e9a8d0f",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.manage",
@@ -9142,7 +9328,8 @@
      "t": 19.9
     }
    ],
-   "poster": "mac/en/canvas.manage.webp?v=20ccb86d1047"
+   "poster": "mac/en/canvas.manage.webp?v=20ccb86d1047",
+   "published": "2026-11-17"
   },
   {
    "id": "canvas.navigate",
@@ -9180,7 +9367,8 @@
      "t": 26.7
     }
    ],
-   "poster": "mac/en/canvas.navigate.webp?v=e33d60605ef1"
+   "poster": "mac/en/canvas.navigate.webp?v=e33d60605ef1",
+   "published": "2026-11-17"
   }
  ]
 }
