@@ -2742,6 +2742,13 @@
    "press/index.html"
   ]
  },
+ "83138732a526": {
+  "en": "Free: one project, milestone forecasts, Dashboard, Kanban, Calendar, Today and Roadmap views, the Library, project export to PDF and CSV, and Ask CommandHQ (the built-in guide); canvases can be viewed, presented and exported. Pro adds unlimited projects, Replan, Gantt, time reports, canvas editing with Live Notes, AI features, the PDF reader with highlights and citations, templates and playbooks, and status reports.",
+  "kind": "text",
+  "pages": [
+   "press/index.html"
+  ]
+ },
  "84aff1e2996e": {
   "en": "Krida LLC is an independent app studio in Golden, Colorado, founded in 2022. Krida makes apps for Apple Vision Pro, iPhone, iPad, Android and Mac. CommandHQ began as the tool built to run Krida’s own projects, and the studio still uses it every day.",
   "kind": "text",
@@ -2980,13 +2987,6 @@
    "press/index.html"
   ]
  },
- "fe1529bceb80": {
-  "en": "Free: one project, milestone forecasts, Dashboard, Kanban, Calendar, Today and Roadmap views, the Library, and Ask CommandHQ (the built-in guide); canvases can be viewed, presented and exported. Pro adds unlimited projects, Replan, Gantt, time reports, canvas editing with Live Notes, AI features, the PDF reader with highlights and citations, templates and playbooks, and status reports.",
-  "kind": "text",
-  "pages": [
-   "press/index.html"
-  ]
- },
  "ff253118165c": {
   "en": "Device lineup<br /><small>WebP · 1528 px</small>",
   "kind": "text",
@@ -3022,6 +3022,13 @@
    "pricing/index.html"
   ]
  },
+ "1c0ed6785f50": {
+  "en": "Free gives you the Inbox plus one project with unlimited tasks, List, Kanban and calendar views, deadline forecasts, the Library, reminders, iCloud sync, widgets, the Apple Watch app and project export to PDF and CSV; canvases can be viewed, presented and exported. Pro adds unlimited projects, Gantt and saved plans, one-click Replan, time reports and timesheets, canvas editing, the PDF reader, sources and citations, templates, status reports and AI.",
+  "kind": "text",
+  "pages": [
+   "pricing/index.html"
+  ]
+ },
  "20b6739f1050": {
   "en": "Is it for teams?",
   "kind": "text",
@@ -3039,6 +3046,13 @@
  "2b85a8db07df": {
   "en": "CommandHQ is free with one project. Pro is $5.99/month or $39.99/year with a 14-day free trial, or a one-time Lifetime purchase with no subscription.",
   "kind": "attr:content",
+  "pages": [
+   "pricing/index.html"
+  ]
+ },
+ "30e0184fffe0": {
+  "en": "Time reports, timesheets and billing totals",
+  "kind": "text",
   "pages": [
    "pricing/index.html"
   ]
@@ -3086,13 +3100,6 @@
    "pricing/index.html"
   ]
  },
- "46b86a2c7ffd": {
-  "en": "Free gives you the Inbox plus one project with unlimited tasks, List, Kanban and calendar views, deadline forecasts, the Library, reminders, iCloud sync, widgets and the Apple Watch app; canvases can be viewed, presented and exported. Pro adds unlimited projects, Gantt and saved plans, one-click Replan, time reports and timesheets, canvas editing, the PDF reader, sources and citations, templates, status reports, PDF export and AI.",
-  "kind": "text",
-  "pages": [
-   "pricing/index.html"
-  ]
- },
  "46cafdeee20b": {
   "en": "$39.99<small>/year</small>",
   "kind": "text",
@@ -3109,13 +3116,6 @@
  },
  "48d143d4ef96": {
   "en": "Launch offer",
-  "kind": "text",
-  "pages": [
-   "pricing/index.html"
-  ]
- },
- "4a63264c0cb3": {
-  "en": "Time reports, timesheets and billable rates",
   "kind": "text",
   "pages": [
    "pricing/index.html"
@@ -3172,6 +3172,13 @@
  },
  "706bc64c2bba": {
   "en": "Questions about buying",
+  "kind": "text",
+  "pages": [
+   "pricing/index.html"
+  ]
+ },
+ "75d32c338bbc": {
+  "en": "Project export to PDF and CSV",
   "kind": "text",
   "pages": [
    "pricing/index.html"
@@ -3268,13 +3275,6 @@
    "pricing/index.html"
   ]
  },
- "bcfe66679070": {
-  "en": "Status reports, PDF export and AI",
-  "kind": "text",
-  "pages": [
-   "pricing/index.html"
-  ]
- },
  "bf30dd3d24bb": {
   "en": "Is Lifetime a one-time purchase?",
   "kind": "text",
@@ -3295,6 +3295,13 @@
   "pages": [
    "pricing/index.html",
    "support/index.html"
+  ]
+ },
+ "cd5faac7c5b9": {
+  "en": "Status reports and AI",
+  "kind": "text",
+  "pages": [
+   "pricing/index.html"
   ]
  },
  "d1ceee6572a6": {
@@ -4220,13 +4227,6 @@
    "privacy/index.html"
   ]
  },
- "719fd43c78a7": {
-  "en": "Always. Projects are plain, readable files, and you can export CSV (free), PDF and HTML reports, timesheets and canvases as PNG or PDF.",
-  "kind": "text",
-  "pages": [
-   "support/index.html"
-  ]
- },
  "76e7a3a3f9c2": {
   "en": "Getting started",
   "kind": "text",
@@ -4271,6 +4271,13 @@
  },
  "825dd16ce487": {
   "en": "⌘1 to ⌘5: Dashboard, Kanban, Gantt, Time, Canvas",
+  "kind": "text",
+  "pages": [
+   "support/index.html"
+  ]
+ },
+ "8457669662f1": {
+  "en": "Always. Projects are plain, readable files, and you can export any project as CSV or PDF (free), status reports as PDF or HTML and timesheets (Pro), and canvases as PNG or PDF.",
   "kind": "text",
   "pages": [
    "support/index.html"
