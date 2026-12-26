@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="apple-itunes-app" content="app-id=6783602363" />
   <title>Press Kit — CommandHQ</title>
-  <meta name="description" content="CommandHQ press kit: fact sheet, descriptions, studio bio, app icon, device lineup, screenshots and videos. Review codes on request." />
+  <meta name="description" content="CommandHQ press kit: fact sheet, descriptions, privacy position, features, app icon, screenshots by device, a short video and press contact. Review codes on request." />
   <link rel="canonical" href="https://kridallc.com/commandhq/press/" />
   <link rel="icon" type="image/png" href="/commandhq/media/icon-180.png" />
   <meta property="og:title" content="CommandHQ Press Kit" />
@@ -23,6 +23,12 @@
     .asset span { display: block; padding: 0.6rem 0.8rem; }
     .asset small { color: var(--muted); }
     blockquote { border-left: 3px solid var(--amber); padding: 0.4rem 0 0.4rem 1rem; color: var(--muted); font-size: 0.95rem; margin: 0.8rem 0 1.2rem; }
+    .press-jump { margin-top: 0.9rem; font-size: 0.86rem; color: var(--muted); }
+    .press-jump a { text-decoration: none; }
+    .press-features li { margin-bottom: 0.45rem; }
+    .pro { display: inline-block; font: 600 0.66rem/1 var(--sans); letter-spacing: 0.04em; text-transform: uppercase; color: var(--on-amber); background: var(--btn-amber); border-radius: 999px; padding: 0.22rem 0.5rem; vertical-align: 0.08em; white-space: nowrap; }
+    .content .media-frame { margin: 1rem 0 0.9rem; box-shadow: none; }
+    h2[id] { scroll-margin-top: 76px; }
     @media (max-width: 700px) { .facts { grid-template-columns: 1fr; } .assets { grid-template-columns: 1fr 1fr; } }
   </style>
   <!-- i18n:alternates --><!-- /i18n:alternates -->
@@ -45,69 +51,115 @@
     </ul>
   </nav>
   <main class="doc">
+    <!-- ============================================================
+         PRESS PAGE STRUCTURE (reusable for the next app launch)
+         Each block below is marked press:<name>. To make a press page
+         for another app: copy this file, keep the block order, replace
+         the text inside each block, and put that app's files in
+         /<app>/media/press/ with the same file naming:
+           <app>-icon-1024.png, <app>-<device>-screenshots.zip,
+           <app>-overview-<seconds>s.mp4, <app>-overview-poster.jpg
+         Blocks: intro, one-paragraph, three-paragraph, facts, privacy,
+         features, downloads, video, studio, contact.
+         ============================================================ -->
+    <!-- press:intro -->
     <div class="page-hero">
       <div class="eyebrow">Press kit</div>
       <h1>CommandHQ for press</h1>
-      <p class="meta">Product facts, review codes and press assets for CommandHQ. For a Lifetime review code, email <a href="mailto:support_commandhq@kridallc.com?subject=Press%20%E2%80%94%20CommandHQ">support_commandhq@kridallc.com</a> with “Press” in the subject.</p>
+      <p class="meta">Facts, descriptions, screenshots and a short video for CommandHQ. For a free Lifetime review code, email <a href="mailto:support_commandhq@kridallc.com?subject=Press%20%E2%80%94%20CommandHQ">support_commandhq@kridallc.com</a> with “Press” in the subject.</p>
+      <p class="press-jump"><a href="#facts">Fact sheet</a> · <a href="#privacy">Privacy</a> · <a href="#features">Features</a> · <a href="#downloads">Downloads</a> · <a href="#video">Video</a> · <a href="#contact">Contact</a></p>
     </div>
     <div class="content">
-      <h2>Fact sheet</h2>
+      <!-- press:one-paragraph -->
+      <h2 id="about">In one paragraph</h2>
+      <p>CommandHQ is a private project planner for iPhone, iPad, Mac and Apple Watch. It keeps tasks, milestones, calendar time, notes, files and time tracking for all your projects in one app, and it estimates which upcoming milestones are likely to slip from the pace of the work you actually finish. It needs no account and works offline; projects are stored as files on your own devices, with optional iCloud sync. It is made for one person running several projects, not for teams.</p>
+
+      <!-- press:three-paragraph -->
+      <h2>In three paragraphs</h2>
+      <p>CommandHQ is a project planner for people who run several projects themselves: freelancers, consultants, founders, project leads keeping track of a portfolio, researchers and students. It runs on iPhone, iPad, Mac and Apple Watch with one purchase. The iPhone, iPad and Mac apps each work on their own; the Apple Watch app shows today’s tasks, runs timers, adds tasks and warns about milestones likely to run late.</p>
+      <p>Most planners record the dates you typed. CommandHQ also checks them. For each milestone it estimates a likely finish range, with a confidence level, from your recent pace and the rate at which new work arrives, and it flags the deadlines likely to slip while there is still time to act. Replan (Pro) then proposes new dates as a list you can preview, approve and undo. The forecasts were tested against 30,000+ finished milestones from more than a million tasks. They are estimates, not guarantees, and they are free on every plan.</p>
+      <p>The rest of the work lives in the same app: Kanban, Calendar, Roadmap, Portfolio and Gantt views; Plan My Day and Plan My Week; timers and timesheets; canvases and mind maps; Live Notes that record and transcribe meetings on the device; and a Library for PDFs, files, links and notes. There is no account, no advertising and no in-app analytics, and the App Store privacy label is “Data Not Collected”. AI is optional and uses the provider you choose: Apple’s on-device AI on newer devices, a local model through Ollama on the Mac, or your own Anthropic or OpenAI key.</p>
+
+      <!-- press:facts -->
+      <h2 id="facts">Fact sheet</h2>
       <dl class="facts">
-        <dt>App</dt><dd>CommandHQ</dd>
-        <dt>Current version</dt><dd>7.0</dd>
+        <dt>App</dt><dd>CommandHQ (App Store name: “CommandHQ: Gantt &amp; Deadlines”)</dd>
+        <dt>Platforms</dt><dd>iPhone, iPad, Mac and Apple Watch, including iPhone Duo. One purchase covers all of them.</dd>
+        <dt>Version</dt><dd>7.2, released December 21, 2026</dd>
+        <dt>First release</dt><dd>November 24, 2026 · App Store worldwide, except mainland China</dd>
+        <dt>Price</dt><dd>Free with one project (plus the Inbox), no time limit. CommandHQ Pro: $5.99/month or $39.99/year with one 14-day free trial, or $99.99 once for Lifetime. US prices; Family Sharing on Yearly and Lifetime.</dd>
+        <dt>Requirements</dt><dd>iOS or iPadOS 18 or later, macOS 15 or later, watchOS 11 or later. Live transcription while recording and Apple’s on-device AI need macOS 26 or later; on-device AI also needs a device that supports Apple Intelligence, with it turned on.</dd>
+        <dt>Languages</dt><dd>12, in the app and on the App Store: English, German, French, Spanish, Italian, Dutch, Polish, Portuguese (Brazil), Japanese, Korean, Chinese (Simplified and Traditional)</dd>
+        <dt>Category</dt><dd>Productivity · rated 4+ · 43.9 MB on the App Store listing</dd>
+        <dt>Audience</dt><dd>Individuals running several projects at once: freelancers, consultants, founders, project leads tracking several projects, researchers and students. Not built for teams: there are no shared workspaces, comments or assignees.</dd>
+        <dt>Free vs Pro</dt><dd>Free: the Inbox and one project with unlimited tasks, deadline forecasts, list, Kanban, Calendar, Roadmap and Portfolio views, the Library, timers, reminders, widgets, iCloud sync, the Apple Watch app and project export to PDF and CSV; canvases can be viewed, presented and exported. Pro adds unlimited projects, Gantt and saved plans, Replan, time reports and timesheets, canvas editing with Live Notes, templates, the PDF reader with highlights and citations, status reports and AI.</dd>
+        <dt>AI</dt><dd>Optional, part of Pro. Three choices: Apple’s on-device AI on newer devices, a local model through Ollama on the Mac, or your own Anthropic or OpenAI API key. Krida runs no AI service, and CommandHQ asks before anything is sent to a cloud model.</dd>
         <dt>Developer</dt><dd>Krida LLC, an independent app studio in Golden, Colorado</dd>
-        <dt>Release</dt><dd>November 24, 2026 · App Store worldwide (except mainland China)</dd>
         <dt>App Store</dt><dd><a href="https://apps.apple.com/app/id6783602363">apps.apple.com/app/id6783602363</a></dd>
-        <dt>Platforms</dt><dd>Mac (macOS 15+, Apple silicon and Intel), iPhone and iPad (iOS / iPadOS 18+, including iPhone Duo), Apple Watch (watchOS 11+). The Mac, iPhone and iPad apps each work on their own, with a few platform-specific features. The Apple Watch app shows today’s tasks, timers and milestones likely to run late this week. Universal purchase.</dd>
-        <dt>Requirements</dt><dd>Live transcription while recording and Apple’s on-device AI need macOS 26 or later; on-device AI also needs Apple silicon with Apple Intelligence turned on.</dd>
-        <dt>Price</dt><dd>Free with one project. CommandHQ Pro: $5.99/month or $39.99/year (14-day free trial), or $99.99 Lifetime<span data-offer> (launch price $69.99 until December 15)</span>. One purchase unlocks Pro on Mac, iPhone, iPad and Apple Watch.</dd>
-        <dt>Free vs Pro</dt><dd>Free: one project, milestone forecasts, Dashboard, Kanban, Calendar, Today and Roadmap views, the Library, project export to PDF and CSV, and Ask CommandHQ (the built-in guide); canvases can be viewed, presented and exported. Pro adds unlimited projects, Replan, Gantt, time reports, canvas editing with Live Notes, AI features, the PDF reader with highlights and citations, templates and playbooks, and status reports.</dd>
-        <dt>Languages</dt><dd>12: English, German, French, Spanish, Italian, Dutch, Polish, Portuguese (Brazil), Japanese, Korean, Chinese (Simplified and Traditional)</dd>
-        <dt>Audience</dt><dd>Individuals running several projects at once, such as freelancers, consultants, founders, team leads planning their own work, researchers and students.</dd>
-        <dt>Forecasts</dt><dd>Free on every plan. Estimated from your recent pace; forecasts are estimates, not guarantees, and update as you work.</dd>
-        <dt>Privacy</dt><dd>App Store label “Data Not Collected”. No account and no in-app analytics. Projects are stored as files on your devices, with optional iCloud sync. Krida runs no server that receives your data.</dd>
-        <dt>AI</dt><dd>Optional. Choose Apple’s on-device AI, Ollama on your Mac, or your own Anthropic or OpenAI API key. CommandHQ asks before anything is sent to a cloud model.</dd>
         <dt>Website</dt><dd><a href="https://kridallc.com/commandhq/">kridallc.com/commandhq</a></dd>
         <dt>Social</dt><dd>@commandhqapp on <a href="https://x.com/commandhqapp" rel="noopener">X</a>, <a href="https://bsky.app/profile/commandhqapp.bsky.social" rel="noopener">Bluesky</a>, <a href="https://www.youtube.com/@commandhqapp" rel="noopener">YouTube</a>, <a href="https://www.facebook.com/commandhqapp" rel="noopener">Facebook</a>, <a href="https://www.linkedin.com/showcase/commandhqapp/" rel="noopener">LinkedIn</a>, <a href="https://www.tiktok.com/@commandhqapp" rel="noopener">TikTok</a></dd>
       </dl>
 
-      <h2>One line</h2>
-      <p><strong>CommandHQ is a native project manager for individuals on Mac, iPhone and iPad that estimates milestone finish dates from recent progress and lets you preview and approve revised schedules.</strong></p>
-
-      <h2>Short description</h2>
-      <p>CommandHQ connects tasks, milestones, calendar time, time tracking and canvases for people managing several projects at once. It estimates when each milestone is likely to finish from your recent pace and highlights deadlines likely to slip. Forecasts are free on every plan; with Replan (Pro), you can preview new dates that match your pace and approve them.</p>
-      <p>Views include Dashboard, Kanban, Calendar, Today, Roadmap and Gantt (Pro), with task dependencies, time blocking, timers and timesheets. It also has mind-map canvases, Live Notes for recording and transcribing meetings on your device (with participants’ consent), a Library for PDFs, files, links and notes, and optional AI. The Mac, iPhone and iPad apps each work on their own, store projects as files on your devices, and sync through iCloud if you turn it on.</p>
-
-      <h2>What makes it different</h2>
+      <!-- press:privacy -->
+      <h2 id="privacy">Privacy, in plain words</h2>
       <ul>
-        <li><strong>Forecasts, and replans you approve.</strong> Milestone dates are estimated from the work you actually finish, so you see which deadlines are likely to slip. Replan (Pro) proposes new dates; nothing changes until you approve it.</li>
-        <li><strong>Planned vs actual time.</strong> Compares scheduled time with recorded time, from calendar blocks, timers and an optional Autolog on the Mac.</li>
-        <li><strong>Local-first and private.</strong> Projects are files on your devices with optional iCloud sync, no account, and the “Data Not Collected” label. AI runs only when you ask or switch it on, with the provider you choose.</li>
-        <li><strong>Standalone on Mac, iPhone and iPad.</strong> You can create and run projects on an iPhone or iPad without a Mac. A few extras, such as Autolog and the menu-bar timer, are Mac-only. On iPhone Duo the layout adapts to the unfolded display.</li>
-        <li><strong>Apple platform integration.</strong> Liquid Glass design, menu bar, Quick Entry, Shortcuts, widgets, Live Activities, Watch complications and Apple Pencil. Supports VoiceOver and Voice Control.</li>
+        <li><strong>No account.</strong> You never sign up or sign in to use CommandHQ.</li>
+        <li><strong>Your projects are files on your devices.</strong> Krida runs no server that receives them. We cannot see your projects, notes, recordings or files.</li>
+        <li><strong>Sync is your choice.</strong> iCloud Sync is off until you turn it on. When it is on, your data goes to your own iCloud, not to us.</li>
+        <li><strong>No ads and no in-app analytics.</strong> The App Store privacy label is “Data Not Collected”.</li>
+        <li><strong>It works offline.</strong> Planning, forecasts, timers, notes and the Library need no connection. Forecasts are calculated on your device.</li>
+        <li><strong>Recordings stay with you.</strong> Live Notes transcribes on the device, and recordings never reach Krida. The one exception is a voice note you choose to send to OpenAI for transcription, which you approve first. CommandHQ reminds you to tell everyone on a call and get their consent before recording.</li>
+        <li><strong>AI only when you ask or switch it on.</strong> You pick the provider. With Apple’s on-device AI, or a model running in Ollama on your own Mac, the request is handled on your device. With your own Anthropic or OpenAI key, CommandHQ shows what will be sent and asks first.</li>
+        <li><strong>If you stop paying, nothing is deleted.</strong> Your Inbox and one project stay editable; everything else stays readable, searchable and exportable.</li>
       </ul>
+      <p>The full policy is at <a href="/commandhq/privacy/">kridallc.com/commandhq/privacy</a>.</p>
 
-      <h2>About the developer</h2>
+      <!-- press:features -->
+      <h2 id="features">Features</h2>
+      <ul class="press-features">
+        <li><strong>Deadline forecasts.</strong> A likely finish range and confidence level for each milestone, health per project, and early warnings for deadlines likely to slip. Estimates, free on every plan.</li>
+        <li><strong>Replan</strong> <span class="pro">Pro</span> Proposes new dates that fit your pace, for a milestone or for your week. You preview each change, and one tap or click undoes it.</li>
+        <li><strong>Views of the same plan.</strong> List, Kanban, Calendar (day, week, month, agenda), Roadmap and Portfolio, plus Gantt with dependencies and saved plans <span class="pro">Pro</span>.</li>
+        <li><strong>Plan My Day and Plan My Week.</strong> Fit tasks into the hours you have, around your meetings. Syncs with Apple Calendar.</li>
+        <li><strong>Daily Briefing and Weekly Digest.</strong> What is due, what is overdue and what is at risk.</li>
+        <li><strong>Time.</strong> Timers, Focus Mode and time blocks are free; time reports, timesheets and billing totals are <span class="pro">Pro</span>.</li>
+        <li><strong>Canvases and mind maps</strong> <span class="pro">Pro to edit</span> Infinite canvases, sticky notes that become tasks, tables and equations, Apple Pencil on iPad. Viewing, presenting and exporting are free.</li>
+        <li><strong>Live Notes</strong> <span class="pro">Pro</span> Record a meeting or lecture and get a transcript on the device; with AI, also a summary, key terms and tasks.</li>
+        <li><strong>Library.</strong> PDFs, pictures, recordings, links and notes by project. Pro adds the PDF reader with highlights, citations, search inside files and import from Zotero, EndNote, BibTeX and RIS.</li>
+        <li><strong>Capture.</strong> Quick Entry, the share sheet, Siri and Shortcuts, widgets, Spotlight and ⌘K search.</li>
+        <li><strong>Apple Watch.</strong> Today’s tasks, timers, adding a task, complications, and a warning when a milestone is likely to run late.</li>
+        <li><strong>Reports and export.</strong> Projects export to PDF and CSV on the free plan; status reports as PDF or HTML and scheduled reports are <span class="pro">Pro</span>.</li>
+        <li><strong>AI</strong> <span class="pro">Pro</span> Optional: Apple’s on-device AI, Ollama on the Mac, or your own Anthropic or OpenAI key.</li>
+        <li><strong>Also.</strong> Dark mode, 12 languages, VoiceOver and Voice Control, import from CSV, TaskPaper and Apple Reminders, automatic snapshots and backups to a folder you choose.</li>
+      </ul>
+      <p>The complete list is on the <a href="/commandhq/features/">features page</a>; the free and Pro plans are compared on the <a href="/commandhq/pricing/">pricing page</a>.</p>
+
+      <!-- press:downloads -->
+      <h2 id="downloads">Icon and screenshots</h2>
+      <p>Free to use in coverage of CommandHQ. Please don’t alter the icon. Screenshots show the real app with sample data, in light and dark; any forecast shown is an estimate from that project’s recent pace.</p>
+      <div class="assets">
+        <a class="asset" href="/commandhq/media/press/commandhq-icon-1024.png" download><img src="/commandhq/media/press/commandhq-icon-1024.png" alt="CommandHQ app icon" style="object-fit:contain;padding:1rem" loading="lazy" /><span>App icon<br /><small>PNG · 1024 px, transparent corners · 1.4 MB</small></span></a>
+        <a class="asset" href="/commandhq/media/press/commandhq-mac-screenshots.zip" download><img src="/commandhq/media/mac-portfolio-dark.webp" alt="Portfolio on Mac" loading="lazy" /><span>Mac screenshots<br /><small>17 PNG · 3024 px · zip, 19 MB</small></span></a>
+        <a class="asset" href="/commandhq/media/press/commandhq-ipad-screenshots.zip" download><img src="/commandhq/media/f/ipad-mindmap-light.webp" alt="Mind map on iPad" loading="lazy" style="object-fit:contain" /><span>iPad screenshots<br /><small>14 PNG · zip, 9 MB</small></span></a>
+        <a class="asset" href="/commandhq/media/press/commandhq-iphone-screenshots.zip" download><img src="/commandhq/media/f/iphone-roadmap-light.webp" alt="Roadmap on iPhone" loading="lazy" style="object-fit:contain" /><span>iPhone and iPhone Duo screenshots<br /><small>20 PNG · zip, 11 MB</small></span></a>
+        <a class="asset" href="/commandhq/media/press/commandhq-watch-screenshots.zip" download><img src="/commandhq/media/f/watch-plan-light.webp" alt="Today on Apple Watch" loading="lazy" style="object-fit:contain" /><span>Apple Watch screenshots<br /><small>3 PNG · zip, 0.2 MB</small></span></a>
+        <a class="asset" href="/commandhq/media/hero.webp" download><img src="/commandhq/media/hero-960.webp" alt="CommandHQ on Mac, iPad, iPhone and Apple Watch" loading="lazy" /><span>Device lineup<br /><small>WebP · 1528 px</small></span></a>
+      </div>
+      <p>Short on time? <a href="/commandhq/media/commandhq-press-kit.zip" download>The quick kit</a> has the icon, the lineup and seven screenshots (zip, 4 MB). The App Store page shows the current store screenshots in all 12 languages.</p>
+
+      <!-- press:video -->
+      <h2 id="video">Video</h2>
+      <div class="media-frame still" data-video="/commandhq/media/press/commandhq-overview-22s.mp4"><img src="/commandhq/media/press/commandhq-overview-poster.jpg" alt="CommandHQ on the Mac: the Portfolio with each project’s projected finish" loading="lazy" width="1280" height="720" /><button type="button" class="play-btn"><span aria-hidden="true">▶</span> Play, 22 seconds</button></div>
+      <p>Forecasts and Replan on the Mac, 22 seconds. <a href="/commandhq/media/press/commandhq-overview-22s.mp4" download>Download the MP4</a> (1280×720, 1 MB). More clips, by feature and device, are in the <a href="/commandhq/videos/">video guides</a>; full-resolution files are available on request.</p>
+
+      <!-- press:studio -->
+      <h2 id="studio">About Krida</h2>
       <p>Krida LLC is an independent app studio in Golden, Colorado, founded in 2022. Krida makes apps for Apple Vision Pro, iPhone, iPad, Android and Mac. CommandHQ began as the tool built to run Krida’s own projects, and the studio still uses it every day.</p>
 
-      <h2>Assets</h2>
-      <p><a href="/commandhq/media/commandhq-press-kit.zip" download><strong>Download all as PNG (zip, 4 MB)</strong></a></p>
-      <p>Free to use in coverage of CommandHQ. Please don’t alter the icon. Screenshots show the real app; any forecast shown is an estimate from that project’s recent pace.</p>
-      <div class="assets">
-        <a class="asset" href="/commandhq/media/app-icon-1024.png" download><img src="/commandhq/media/app-icon-1024.png" alt="App icon" style="object-fit:contain;padding:1rem" /><span>App icon<br /><small>PNG · 1024 px, transparent corners</small></span></a>
-        <a class="asset" href="/commandhq/media/hero.webp" download><img src="/commandhq/media/hero-960.webp" alt="Device lineup" /><span>Device lineup<br /><small>WebP · 1528 px</small></span></a>
-        <a class="asset" href="/commandhq/media/f/mac-dashboard-light.webp" download><img src="/commandhq/media/f/mac-dashboard-light.webp" alt="Dashboard on Mac, light mode" loading="lazy" /><span>Mac · Dashboard (light)<br /><small>WebP · 1600 px</small></span></a>
-        <a class="asset" href="/commandhq/media/mac-portfolio-dark.webp" download><img src="/commandhq/media/mac-portfolio-dark.webp" alt="Portfolio on Mac" loading="lazy" /><span>Mac · Portfolio<br /><small>WebP · 1600 px</small></span></a>
-        <a class="asset" href="/commandhq/media/mac-gantt-dark.webp" download><img src="/commandhq/media/mac-gantt-dark.webp" alt="Gantt on Mac" loading="lazy" /><span>Mac · Gantt<br /><small>WebP · 1600 px</small></span></a>
-        <a class="asset" href="/commandhq/media/mac-mindmap-dark.webp" download><img src="/commandhq/media/mac-mindmap-dark.webp" alt="Canvas mind map on Mac" loading="lazy" /><span>Mac · Canvas<br /><small>WebP · 1600 px</small></span></a>
-        <a class="asset" href="/commandhq/media/f/iphone-roadmap-light.webp" download><img src="/commandhq/media/f/iphone-roadmap-light.webp" alt="Roadmap on iPhone" loading="lazy" style="object-fit:contain" /><span>iPhone · Roadmap<br /><small>WebP · 520 px</small></span></a>
-        <a class="asset" href="/commandhq/media/f/ipad-mindmap-light.webp" download><img src="/commandhq/media/f/ipad-mindmap-light.webp" alt="Mind map on iPad" loading="lazy" style="object-fit:contain" /><span>iPad · Mind map<br /><small>WebP · 1000 px</small></span></a>
-        <a class="asset" href="/commandhq/media/f/watch-plan-light.webp" download><img src="/commandhq/media/f/watch-plan-light.webp" alt="Today on Apple Watch" loading="lazy" style="object-fit:contain" /><span>Apple Watch · Today<br /><small>WebP · 416 px</small></span></a>
-      </div>
-      <p>Need App Store screenshots or the feature videos? Email us and we’ll get back to you as soon as we can. The App Store page also shows the current screenshots.</p>
-
-      <h2>Contact</h2>
+      <!-- press:contact -->
+      <h2 id="contact">Press contact</h2>
       <p>Krida LLC · <a href="mailto:support_commandhq@kridallc.com?subject=Press%20%E2%80%94%20CommandHQ">support_commandhq@kridallc.com</a> · <a href="https://kridallc.com">kridallc.com</a></p>
+      <p>We usually reply within one business day. Review codes unlock Lifetime on iPhone, iPad, Mac and Apple Watch.</p>
     </div>
   </main>
   <footer class="ftr">

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "app": "CommandHQ",
  "videoBase": "https://videos.kridallc.com/",
  "videos": [
@@ -2170,6 +2170,79 @@
    "published": "2026-11-17"
   },
   {
+   "id": "canvas.ink",
+   "device": "iphone",
+   "title": "Write by hand and turn it into text",
+   "area": "Canvas",
+   "duration": 27.9,
+   "summary": "Write with Apple Pencil or your finger; the Ink to Text pen turns handwriting into typed text as you write, or later with Convert to Text.",
+   "scenarios": [
+    "You jotted a note by hand during a call and need it as text.",
+    "Handwriting is quick, but typed words can be searched and copied."
+   ],
+   "steps": [
+    "A note written with a finger",
+    "Ink already on the page? Touch and hold › Select All",
+    "Convert to Text",
+    "Typed words, right where the ink was"
+   ],
+   "src": "iphone/en/canvas.ink.mp4?v=5a202f924dd4",
+   "moments": [
+    {
+     "text": "A note written with a finger",
+     "t": 4.6
+    },
+    {
+     "text": "Ink already on the page? Touch and hold › Select All",
+     "t": 8.1
+    },
+    {
+     "text": "Convert to Text",
+     "t": 13.5
+    },
+    {
+     "text": "Typed words, right where the ink was",
+     "t": 17.4
+    }
+   ],
+   "poster": "iphone/en/canvas.ink.webp?v=5a202f924dd4",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "canvas.noteBlock",
+   "device": "iphone",
+   "title": "Take notes in a note block",
+   "area": "Canvas",
+   "duration": 29.7,
+   "summary": "A note block is a page on the board: type or write, tick checkboxes, pick ruled or Cornell paper.",
+   "scenarios": [
+    "Meeting notes belong next to the plan they change.",
+    "You want a page you can type in, not a scatter of stickies."
+   ],
+   "steps": [
+    "Note Block — a page on the board",
+    "Type — checkboxes, lists, a heading",
+    "A page of notes on the board"
+   ],
+   "src": "iphone/en/canvas.noteBlock.mp4?v=dc8828179fc8",
+   "moments": [
+    {
+     "text": "Note Block — a page on the board",
+     "t": 4.6
+    },
+    {
+     "text": "Type — checkboxes, lists, a heading",
+     "t": 9.5
+    },
+    {
+     "text": "A page of notes on the board",
+     "t": 17.4
+    }
+   ],
+   "poster": "iphone/en/canvas.noteBlock.webp?v=dc8828179fc8",
+   "published": "2026-12-25"
+  },
+  {
    "id": "canvas.present",
    "device": "iphone",
    "title": "Present or export a canvas",
@@ -2212,6 +2285,339 @@
    ],
    "poster": "iphone/en/canvas.present.webp?v=aef7b43a1a30",
    "published": "2026-11-17"
+  },
+  {
+   "id": "live.meeting",
+   "device": "iphone",
+   "title": "Record a meeting or lecture and get its transcript",
+   "area": "Live Notes",
+   "duration": 43.7,
+   "summary": "Live Notes records on this device and writes the transcript as people speak, with your notes beside it; each note keeps its moment so ▶ plays from there.",
+   "scenarios": [
+    "You're in a meeting and want every word kept while you take notes.",
+    "A lecture moves fast — you'd rather listen than transcribe.",
+    "Afterwards you need the action items as tasks, not a recording to replay."
+   ],
+   "steps": [
+    "Open the Canvas tab",
+    "Tap New Canvas",
+    "Choose Live Notes › Lecture / Meeting",
+    "Start Recording when the meeting begins",
+    "The transcript appears as people speak — on this device",
+    "Take notes beside the transcript — each note keeps its moment",
+    "Stop when the meeting ends"
+   ],
+   "src": "iphone/en/live.meeting.mp4?v=99ba84ca9068",
+   "moments": [
+    {
+     "text": "Open the Canvas tab",
+     "t": 5.5
+    },
+    {
+     "text": "Tap New Canvas",
+     "t": 9.0
+    },
+    {
+     "text": "Choose Live Notes › Lecture / Meeting",
+     "t": 12.6
+    },
+    {
+     "text": "Start Recording when the meeting begins",
+     "t": 16.3
+    },
+    {
+     "text": "The transcript appears as people speak — on this device",
+     "t": 19.3
+    },
+    {
+     "text": "Take notes beside the transcript — each note keeps its moment",
+     "t": 26.5
+    },
+    {
+     "text": "Stop when the meeting ends",
+     "t": 30.6
+    }
+   ],
+   "poster": "iphone/en/live.meeting.webp?v=99ba84ca9068",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.after",
+   "device": "iphone",
+   "title": "Summarize a recording, list its key terms or make tasks",
+   "area": "Live Notes",
+   "duration": 48.9,
+   "summary": "After a recording, ✨ After the Session writes a Summary, Key Terms, a Mind Map, or Action Items → Tasks from its words.",
+   "scenarios": [
+    "The meeting's over and you need what was decided, not the whole recording.",
+    "Action items from a call should become tasks right away."
+   ],
+   "steps": [
+    "Open a recorded meeting",
+    "✨ After the Session",
+    "Action Items → Tasks",
+    "Who does what, by when — proposed as tasks",
+    "Add them to the project",
+    "Summary — a few sentences on the whole meeting",
+    "…written under the transcript"
+   ],
+   "src": "iphone/en/live.after.mp4?v=76ec351afab1",
+   "moments": [
+    {
+     "text": "Open a recorded meeting",
+     "t": 4.6
+    },
+    {
+     "text": "✨ After the Session",
+     "t": 10.3
+    },
+    {
+     "text": "Action Items → Tasks",
+     "t": 13.9
+    },
+    {
+     "text": "Who does what, by when — proposed as tasks",
+     "t": 17.8
+    },
+    {
+     "text": "Add them to the project",
+     "t": 20.3
+    },
+    {
+     "text": "✨ After the Session",
+     "t": 23.9
+    },
+    {
+     "text": "Summary — a few sentences on the whole meeting",
+     "t": 27.5
+    },
+    {
+     "text": "…written under the transcript",
+     "t": 33.6
+    }
+   ],
+   "poster": "iphone/en/live.after.webp?v=76ec351afab1",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.trim",
+   "device": "iphone",
+   "title": "Cut long silences out of a recording",
+   "area": "Live Notes",
+   "duration": 31.6,
+   "summary": "Trim Silence finds long stretches with nobody talking and cuts them; Undo Trim puts them back for 30 days.",
+   "scenarios": [
+    "The recorder kept running long after everyone left the call.",
+    "Minutes of silence make a recording slow to listen back to."
+   ],
+   "steps": [
+    "Open a recording with the mic left running",
+    "✨ After the Session › Trim Silence…",
+    "It finds the long silence…",
+    "…Trim cuts it — Undo Trim puts it back"
+   ],
+   "src": "iphone/en/live.trim.mp4?v=480caaacdc42",
+   "moments": [
+    {
+     "text": "Open a recording with the mic left running",
+     "t": 2.8
+    },
+    {
+     "text": "✨ After the Session › Trim Silence…",
+     "t": 8.6
+    },
+    {
+     "text": "It finds the long silence…",
+     "t": 15.7
+    },
+    {
+     "text": "…Trim cuts it — Undo Trim puts it back",
+     "t": 18.2
+    }
+   ],
+   "poster": "iphone/en/live.trim.webp?v=480caaacdc42",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.fromRecording",
+   "device": "iphone",
+   "title": "Take notes on a recording or video I already have",
+   "area": "Live Notes",
+   "duration": 28.9,
+   "summary": "From a Recording puts a recording or video from the Library beside a note page; notes keep the player's moment.",
+   "scenarios": [
+    "You recorded a lecture and want notes tied to it.",
+    "A recording in the Library deserves its own page."
+   ],
+   "steps": [
+    "Open the Canvas tab",
+    "Tap New Canvas",
+    "Live Notes › From a Recording",
+    "Choose a recording from the Library",
+    "Its transcript beside a page for your notes"
+   ],
+   "src": "iphone/en/live.fromRecording.mp4?v=774f18be63a1",
+   "moments": [
+    {
+     "text": "Open the Canvas tab",
+     "t": 4.6
+    },
+    {
+     "text": "Tap New Canvas",
+     "t": 8.1
+    },
+    {
+     "text": "Live Notes › From a Recording",
+     "t": 11.8
+    },
+    {
+     "text": "Choose a recording from the Library",
+     "t": 15.6
+    },
+    {
+     "text": "Its transcript beside a page for your notes",
+     "t": 19.4
+    }
+   ],
+   "poster": "iphone/en/live.fromRecording.webp?v=774f18be63a1",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.add",
+   "device": "iphone",
+   "title": "Add files, links and pictures to the Library",
+   "area": "Library",
+   "duration": 29.9,
+   "summary": "The Library keeps every file, picture, recording, video, link, note and list in one place, pinned to projects.",
+   "scenarios": [
+    "Links, files and pictures for a project end up scattered across apps.",
+    "You found a page you'll need again next week."
+   ],
+   "steps": [
+    "Open the Library tab",
+    "Tap + — photos, files, scans, links or a note",
+    "Add Link…",
+    "Paste or type the address — Return adds it",
+    "It's in the Library with everything else"
+   ],
+   "src": "iphone/en/library.add.mp4?v=933307295b5a",
+   "moments": [
+    {
+     "text": "Open the Library tab",
+     "t": 4.6
+    },
+    {
+     "text": "Tap + — photos, files, scans, links or a note",
+     "t": 8.4
+    },
+    {
+     "text": "Add Link…",
+     "t": 11.9
+    },
+    {
+     "text": "Paste or type the address — Return adds it",
+     "t": 15.5
+    },
+    {
+     "text": "It's in the Library with everything else",
+     "t": 20.4
+    }
+   ],
+   "poster": "iphone/en/library.add.webp?v=933307295b5a",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.read",
+   "device": "iphone",
+   "title": "Read and highlight a PDF",
+   "area": "Library",
+   "duration": 25.2,
+   "summary": "The reader highlights, underlines and adds notes; Highlights and Notes lists them; Export with Highlights shares a marked copy.",
+   "scenarios": [
+    "You're reading papers for your thesis and want every highlight in one place.",
+    "You need a quote, with its page, for a report."
+   ],
+   "steps": [
+    "Double-tap a paper — it opens where you left off",
+    "Touch and hold the text",
+    "Highlight",
+    "Highlights and Notes: every mark in one place"
+   ],
+   "src": "iphone/en/library.read.mp4?v=ca1c3b2b1e86",
+   "moments": [
+    {
+     "text": "Double-tap a paper — it opens where you left off",
+     "t": 4.6
+    },
+    {
+     "text": "Touch and hold the text",
+     "t": 8.4
+    },
+    {
+     "text": "Highlight",
+     "t": 11.8
+    },
+    {
+     "text": "Highlights and Notes: every mark in one place",
+     "t": 14.8
+    }
+   ],
+   "poster": "iphone/en/library.read.webp?v=ca1c3b2b1e86",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "ai.scaffold",
+   "device": "iphone",
+   "title": "Draft a project with AI",
+   "area": "AI",
+   "duration": 46.9,
+   "summary": "Describe a project in a sentence; AI drafts its tasks and milestones for you to edit before creating.",
+   "scenarios": [
+    "You know what the project is, but not yet its steps.",
+    "A blank project is slow to fill in by hand."
+   ],
+   "steps": [
+    "New Project › Describe with AI",
+    "Say what it is, in your own words",
+    "Generate Plan — AI drafts it",
+    "A draft to review — milestones first",
+    "…then the tasks, each with a priority and a date",
+    "Create Project — nothing is added before you say so",
+    "The project, with its milestones and tasks"
+   ],
+   "src": "iphone/en/ai.scaffold.mp4?v=0b7d45c26dbf",
+   "moments": [
+    {
+     "text": "New Project › Describe with AI",
+     "t": 4.6
+    },
+    {
+     "text": "Say what it is, in your own words",
+     "t": 13.5
+    },
+    {
+     "text": "Generate Plan — AI drafts it",
+     "t": 20.4
+    },
+    {
+     "text": "A draft to review — milestones first",
+     "t": 24.3
+    },
+    {
+     "text": "…then the tasks, each with a priority and a date",
+     "t": 27.8
+    },
+    {
+     "text": "Create Project — nothing is added before you say so",
+     "t": 31.8
+    },
+    {
+     "text": "The project, with its milestones and tasks",
+     "t": 35.4
+    }
+   ],
+   "poster": "iphone/en/ai.scaffold.webp?v=0b7d45c26dbf",
+   "published": "2026-12-25"
   },
   {
    "id": "start.standalone",
@@ -2455,6 +2861,50 @@
    ],
    "poster": "iphone/en/projects.goals.webp?v=b978bd83a568",
    "published": "2026-11-17"
+  },
+  {
+   "id": "plan.year",
+   "device": "iphone",
+   "title": "Plan your year",
+   "area": "Projects",
+   "duration": 48.6,
+   "summary": "Write up to three goals for the year and the dates you already know. The goals go to Goals, each date becomes a milestone, and the Roadmap shows the whole year.",
+   "scenarios": [
+    "A new year starts and you want its goals and key dates in one place.",
+    "You know a few dates already and want to see the year around them."
+   ],
+   "steps": [
+    "Portfolio › Goals",
+    "Plan Your Year",
+    "Up to three goals for the year",
+    "Dates you already know — each becomes a milestone",
+    "Create — the Roadmap shows your year"
+   ],
+   "src": "iphone/en/plan.year.mp4?v=73465715590c",
+   "moments": [
+    {
+     "text": "Portfolio › Goals",
+     "t": 4.6
+    },
+    {
+     "text": "Plan Your Year",
+     "t": 11.7
+    },
+    {
+     "text": "Up to three goals for the year",
+     "t": 15.2
+    },
+    {
+     "text": "Dates you already know — each becomes a milestone",
+     "t": 29.4
+    },
+    {
+     "text": "Create — the Roadmap shows your year",
+     "t": 35.1
+    }
+   ],
+   "poster": "iphone/en/plan.year.webp?v=73465715590c",
+   "published": "2026-12-25"
   },
   {
    "id": "projects.health",
@@ -2921,6 +3371,50 @@
    "published": "2026-11-17"
   },
   {
+   "id": "tasks.complete",
+   "device": "iphone",
+   "title": "Complete a task, and undo it",
+   "area": "Tasks",
+   "duration": 32.0,
+   "summary": "Tap the circle to complete a task; Undo (⌘Z on the Mac, shake or the toast on iOS) brings it back.",
+   "scenarios": [
+    "A task is done — tick it off and see the list get shorter.",
+    "You ticked the wrong one and want it back."
+   ],
+   "steps": [
+    "In a project, go down to its tasks",
+    "Tap the circle — In Progress",
+    "Tap again — Done",
+    "Wrong one? Undo in the banner",
+    "Back, as it was"
+   ],
+   "src": "iphone/en/tasks.complete.mp4?v=69640836b124",
+   "moments": [
+    {
+     "text": "In a project, go down to its tasks",
+     "t": 4.6
+    },
+    {
+     "text": "Tap the circle — In Progress",
+     "t": 10.3
+    },
+    {
+     "text": "Tap again — Done",
+     "t": 13.8
+    },
+    {
+     "text": "Wrong one? Undo in the banner",
+     "t": 18.0
+    },
+    {
+     "text": "Back, as it was",
+     "t": 21.5
+    }
+   ],
+   "poster": "iphone/en/tasks.complete.webp?v=69640836b124",
+   "published": "2026-12-25"
+  },
+  {
    "id": "plan.planDay",
    "device": "iphone",
    "title": "Plan my day",
@@ -3254,6 +3748,84 @@
    "published": "2026-11-17"
   },
   {
+   "id": "canvas.fromText",
+   "device": "iphone",
+   "title": "Turn text into a mind map",
+   "area": "Canvas",
+   "duration": 33.9,
+   "summary": "Paste an outline or notes; AI (or the outline itself) turns them into a mind map.",
+   "scenarios": [
+    "Your plan is a bulleted list in a note, and you want to see its shape.",
+    "An agenda turns into a map you can rearrange."
+   ],
+   "steps": [
+    "New Canvas › From Text",
+    "Paste notes or an agenda — a list is laid out as written",
+    "Create Mind Map",
+    "Each line becomes a branch"
+   ],
+   "src": "iphone/en/canvas.fromText.mp4?v=71dd6de23c6a",
+   "moments": [
+    {
+     "text": "New Canvas › From Text",
+     "t": 4.6
+    },
+    {
+     "text": "Paste notes or an agenda — a list is laid out as written",
+     "t": 16.5
+    },
+    {
+     "text": "Create Mind Map",
+     "t": 20.7
+    },
+    {
+     "text": "Each line becomes a branch",
+     "t": 24.4
+    }
+   ],
+   "poster": "iphone/en/canvas.fromText.webp?v=71dd6de23c6a",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "canvas.summarizeNotes",
+   "device": "iphone",
+   "title": "Summarize a note block",
+   "area": "Canvas",
+   "duration": 29.3,
+   "summary": "A note block's ✨ Summarize Notes writes a short summary beside it.",
+   "scenarios": [
+    "A page of call notes, and five minutes before the next meeting.",
+    "You want the gist of a long note block at a glance."
+   ],
+   "steps": [
+    "Touch and hold the note block",
+    "✨ Summarize Notes",
+    "A few sentences on what the block says…",
+    "…in a block beside it"
+   ],
+   "src": "iphone/en/canvas.summarizeNotes.mp4?v=29c50e1b5d73",
+   "moments": [
+    {
+     "text": "Touch and hold the note block",
+     "t": 4.6
+    },
+    {
+     "text": "✨ Summarize Notes",
+     "t": 8.5
+    },
+    {
+     "text": "A few sentences on what the block says…",
+     "t": 12.4
+    },
+    {
+     "text": "…in a block beside it",
+     "t": 14.9
+    }
+   ],
+   "poster": "iphone/en/canvas.summarizeNotes.webp?v=29c50e1b5d73",
+   "published": "2026-12-25"
+  },
+  {
    "id": "canvas.background",
    "device": "iphone",
    "title": "Change a canvas's background",
@@ -3347,6 +3919,50 @@
    "published": "2026-11-17"
   },
   {
+   "id": "canvas.media",
+   "device": "iphone",
+   "title": "Add photos, files, links and video to a canvas",
+   "area": "Canvas",
+   "duration": 31.5,
+   "summary": "Add pictures, videos, files and links from your device, the Photos library or the Library.",
+   "scenarios": [
+    "A screenshot, a PDF and a link belong next to the ideas they support.",
+    "The picture is already in your Library — no need to find the file again."
+   ],
+   "steps": [
+    "🖼+ — a photo, a file, a link…",
+    "…or something already in the Library",
+    "Pick a picture",
+    "Add",
+    "On the board — the Library keeps the one copy"
+   ],
+   "src": "iphone/en/canvas.media.mp4?v=96261b0a3f2a",
+   "moments": [
+    {
+     "text": "🖼+ — a photo, a file, a link…",
+     "t": 4.6
+    },
+    {
+     "text": "…or something already in the Library",
+     "t": 10.4
+    },
+    {
+     "text": "Pick a picture",
+     "t": 14.4
+    },
+    {
+     "text": "Add",
+     "t": 18.2
+    },
+    {
+     "text": "On the board — the Library keeps the one copy",
+     "t": 22.0
+    }
+   ],
+   "poster": "iphone/en/canvas.media.webp?v=96261b0a3f2a",
+   "published": "2026-12-25"
+  },
+  {
    "id": "canvas.manage",
    "device": "iphone",
    "title": "Rename, duplicate, move or delete a canvas",
@@ -3418,6 +4034,912 @@
    ],
    "poster": "iphone/en/canvas.navigate.webp?v=a4c2d162abdb",
    "published": "2026-11-17"
+  },
+  {
+   "id": "live.card",
+   "device": "iphone",
+   "title": "Add a Live Transcript card to any canvas",
+   "area": "Live Notes",
+   "duration": 27.9,
+   "summary": "A Live Transcript card records and transcribes on any canvas, next to whatever is already there.",
+   "scenarios": [
+    "A conversation starts while you're working on a board.",
+    "You want the transcript right next to the ideas it's about."
+   ],
+   "steps": [
+    "Open a canvas",
+    "More Tools",
+    "Add Live Transcript",
+    "A transcript card on the board — Start Recording when it begins"
+   ],
+   "src": "iphone/en/live.card.mp4?v=e4618c5b44fd",
+   "moments": [
+    {
+     "text": "Open a canvas",
+     "t": 4.6
+    },
+    {
+     "text": "More Tools",
+     "t": 10.0
+    },
+    {
+     "text": "Add Live Transcript",
+     "t": 13.5
+    },
+    {
+     "text": "A transcript card on the board — Start Recording when it begins",
+     "t": 17.4
+    }
+   ],
+   "poster": "iphone/en/live.card.webp?v=e4618c5b44fd",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.language",
+   "device": "iphone",
+   "title": "Transcribe another language",
+   "area": "Live Notes",
+   "duration": 22.2,
+   "summary": "Each transcript card has its own language; the device downloads that language's speech model on first use.",
+   "scenarios": [
+    "The meeting is in Dutch, but your device is in English.",
+    "You switch languages between lectures."
+   ],
+   "steps": [
+    "Language: pick the one being spoken",
+    "Pick the one being spoken",
+    "Set before you start — per card"
+   ],
+   "src": "iphone/en/live.language.mp4?v=04b1058e01b5",
+   "moments": [
+    {
+     "text": "Language: pick the one being spoken",
+     "t": 4.6
+    },
+    {
+     "text": "Pick the one being spoken",
+     "t": 8.2
+    },
+    {
+     "text": "Set before you start — per card",
+     "t": 11.7
+    }
+   ],
+   "poster": "iphone/en/live.language.webp?v=04b1058e01b5",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.moments",
+   "device": "iphone",
+   "title": "Jump to the moment a note was written",
+   "area": "Live Notes",
+   "duration": 23.3,
+   "summary": "Notes, ink and items made while recording keep their moment; ▶ beside them plays the recording from there.",
+   "scenarios": [
+    "You want to hear exactly what was said at one point.",
+    "A note you took mid-meeting needs its context."
+   ],
+   "steps": [
+    "Open a recorded meeting",
+    "▶ plays the recording from that line"
+   ],
+   "src": "iphone/en/live.moments.mp4?v=380e0007ab26",
+   "moments": [
+    {
+     "text": "Open a recorded meeting",
+     "t": 4.6
+    },
+    {
+     "text": "▶ plays the recording from that line",
+     "t": 10.3
+    }
+   ],
+   "poster": "iphone/en/live.moments.webp?v=380e0007ab26",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.privacy",
+   "device": "iphone",
+   "title": "Where my recordings go",
+   "area": "Live Notes",
+   "duration": 18.6,
+   "summary": "Recording and transcription happen on this device. With file sync on, the recording syncs to your devices like other Library files.",
+   "scenarios": [
+    "You're about to record a meeting and want to know where the audio goes.",
+    "Someone asks whether the recording leaves your device."
+   ],
+   "steps": [
+    "Where the audio goes — said under Start Recording",
+    "Recording other people? Ask them first"
+   ],
+   "src": "iphone/en/live.privacy.mp4?v=c2b9e98d45af",
+   "moments": [
+    {
+     "text": "Where the audio goes — said under Start Recording",
+     "t": 4.6
+    },
+    {
+     "text": "Recording other people? Ask them first",
+     "t": 8.1
+    }
+   ],
+   "poster": "iphone/en/live.privacy.webp?v=c2b9e98d45af",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.find",
+   "device": "iphone",
+   "title": "Find things in the Library",
+   "area": "Library",
+   "duration": 27.4,
+   "summary": "Kind chips, projects, tags, smart views (Unused, Recently Added/Opened, Favorites, Duplicates), sort and group, and search — inside files too with Pro.",
+   "scenarios": [
+    "The Library has grown and you need one file, fast.",
+    "You remember what a document said, not what it was called."
+   ],
+   "steps": [
+    "Open the Library",
+    "Tap a kind — only the pictures",
+    "…or everything again",
+    "Search by name — or by words inside the files"
+   ],
+   "src": "iphone/en/library.find.mp4?v=a2bafe54fceb",
+   "moments": [
+    {
+     "text": "Open the Library",
+     "t": 4.6
+    },
+    {
+     "text": "Tap a kind — only the pictures",
+     "t": 8.4
+    },
+    {
+     "text": "…or everything again",
+     "t": 12.2
+    },
+    {
+     "text": "Search by name — or by words inside the files",
+     "t": 14.2
+    }
+   ],
+   "poster": "iphone/en/library.find.webp?v=a2bafe54fceb",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.pin",
+   "device": "iphone",
+   "title": "Pin a Library item to a project",
+   "area": "Library",
+   "duration": 29.1,
+   "summary": "Pinning shows an item on the project's page; Used in lists where it appears.",
+   "scenarios": [
+    "A file belongs to a project, and you want it on that project's page.",
+    "The same picture is needed by two projects."
+   ],
+   "steps": [
+    "Touch and hold an item",
+    "Pin to Project",
+    "Pick the project",
+    "Its details list the project — one copy, used by both"
+   ],
+   "src": "iphone/en/library.pin.mp4?v=9b671b9a590c",
+   "moments": [
+    {
+     "text": "Touch and hold an item",
+     "t": 4.6
+    },
+    {
+     "text": "Pin to Project",
+     "t": 7.3
+    },
+    {
+     "text": "Pick the project",
+     "t": 10.8
+    },
+    {
+     "text": "Its details list the project — one copy, used by both",
+     "t": 14.3
+    }
+   ],
+   "poster": "iphone/en/library.pin.webp?v=9b671b9a590c",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.select",
+   "device": "iphone",
+   "title": "Tag, favorite or sync several items at once",
+   "area": "Library",
+   "duration": 28.4,
+   "summary": "Select several items to pin, tag, favorite, sync or delete them together.",
+   "scenarios": [
+    "Several files need the same tag or project.",
+    "You want to clear out a batch of old files at once."
+   ],
+   "steps": [
+    "Tap Select",
+    "Tap the items you want",
+    "The bar acts on all of them",
+    "Add to Favorites — both at once",
+    "Done"
+   ],
+   "src": "iphone/en/library.select.mp4?v=264443cf43b3",
+   "moments": [
+    {
+     "text": "Tap Select",
+     "t": 4.6
+    },
+    {
+     "text": "Tap the items you want",
+     "t": 7.1
+    },
+    {
+     "text": "The bar acts on all of them",
+     "t": 10.6
+    },
+    {
+     "text": "Add to Favorites — both at once",
+     "t": 14.1
+    },
+    {
+     "text": "Done",
+     "t": 17.8
+    }
+   ],
+   "poster": "iphone/en/library.select.webp?v=264443cf43b3",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.duplicates",
+   "device": "iphone",
+   "title": "Merge duplicate files",
+   "area": "Library",
+   "duration": 28.4,
+   "summary": "The Duplicates view finds the same file added more than once; Merge keeps one (Undo for 8 seconds).",
+   "scenarios": [
+    "The same file came in twice — once from Mail, once from Files.",
+    "You want one copy, without losing what was added to either."
+   ],
+   "steps": [
+    "Open the Projects menu",
+    "Duplicates: the same file added twice",
+    "Merge keeps one of each…",
+    "…with every project, tag and note the copies had",
+    "One copy left — tasks and canvases use it"
+   ],
+   "src": "iphone/en/library.duplicates.mp4?v=6f23346f677e",
+   "moments": [
+    {
+     "text": "Open the Projects menu",
+     "t": 4.6
+    },
+    {
+     "text": "Duplicates: the same file added twice",
+     "t": 7.8
+    },
+    {
+     "text": "Merge keeps one of each…",
+     "t": 11.4
+    },
+    {
+     "text": "…with every project, tag and note the copies had",
+     "t": 15.0
+    },
+    {
+     "text": "One copy left — tasks and canvases use it",
+     "t": 18.9
+    }
+   ],
+   "poster": "iphone/en/library.duplicates.webp?v=6f23346f677e",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.sources",
+   "device": "iphone",
+   "title": "Cite a paper or a book",
+   "area": "Library",
+   "duration": 26.6,
+   "summary": "Mark an item as a Source; Copy Citation in APA, MLA, Chicago, Harvard, IEEE, Vancouver or Nature; export or import BibTeX, RIS, Zotero RDF, EndNote XML.",
+   "scenarios": [
+    "You're writing a paper and need citations in a set style.",
+    "You keep losing track of which article a quote came from."
+   ],
+   "steps": [
+    "A paper marked as a source",
+    "Authors, journal, pages and DOI — filled in by Look Up Details",
+    "Copy Citation — APA, MLA, Chicago, IEEE and more"
+   ],
+   "src": "iphone/en/library.sources.mp4?v=9f6024c91269",
+   "moments": [
+    {
+     "text": "A paper marked as a source",
+     "t": 4.6
+    },
+    {
+     "text": "Authors, journal, pages and DOI — filled in by Look Up Details",
+     "t": 8.1
+    },
+    {
+     "text": "Copy Citation — APA, MLA, Chicago, IEEE and more",
+     "t": 16.1
+    }
+   ],
+   "poster": "iphone/en/library.sources.webp?v=9f6024c91269",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.readingPlan",
+   "device": "iphone",
+   "title": "Plan time to read or listen",
+   "area": "Library",
+   "duration": 33.6,
+   "summary": "Add to Reading Plan makes tasks from your reading pace; Listening Plan does it for recordings.",
+   "scenarios": [
+    "A long paper keeps sliding to \"later\".",
+    "You want reading time on the calendar like any other task."
+   ],
+   "steps": [
+    "Open a paper's details",
+    "Add to Reading Plan…",
+    "Pages × your reading pace = the time it takes",
+    "Add — a reading task in the project, ready to plan"
+   ],
+   "src": "iphone/en/library.readingPlan.mp4?v=a04070a42268",
+   "moments": [
+    {
+     "text": "Open a paper's details",
+     "t": 4.6
+    },
+    {
+     "text": "Add to Reading Plan…",
+     "t": 16.1
+    },
+    {
+     "text": "Pages × your reading pace = the time it takes",
+     "t": 19.6
+    },
+    {
+     "text": "Add — a reading task in the project, ready to plan",
+     "t": 23.1
+    }
+   ],
+   "poster": "iphone/en/library.readingPlan.webp?v=a04070a42268",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.pictures",
+   "device": "iphone",
+   "title": "Mark up a picture",
+   "area": "Library",
+   "duration": 29.2,
+   "summary": "Markup draws shapes, arrows, text and pen on a picture, crops and rotates; Export with Markup shares it.",
+   "scenarios": [
+    "A screenshot needs an arrow before you send it on.",
+    "You want to mark up a photo without changing the original."
+   ],
+   "steps": [
+    "Open the picture",
+    "Markup",
+    "Pick a tool — an arrow",
+    "Draw it where it matters",
+    "The marks sit on top — the picture itself is unchanged"
+   ],
+   "src": "iphone/en/library.pictures.mp4?v=1906f8393f1e",
+   "moments": [
+    {
+     "text": "Open the picture",
+     "t": 4.6
+    },
+    {
+     "text": "Markup",
+     "t": 8.1
+    },
+    {
+     "text": "Pick a tool — an arrow",
+     "t": 11.6
+    },
+    {
+     "text": "Draw it where it matters",
+     "t": 15.2
+    },
+    {
+     "text": "The marks sit on top — the picture itself is unchanged",
+     "t": 18.7
+    }
+   ],
+   "poster": "iphone/en/library.pictures.webp?v=1906f8393f1e",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.media",
+   "device": "iphone",
+   "title": "Listen faster, skip silence, or watch in Picture in Picture",
+   "area": "Library",
+   "duration": 28.1,
+   "summary": "Recordings and videos have speed, Skip Silence, chapters, Picture in Picture and Capture Frame.",
+   "scenarios": [
+    "You recorded a call and need one thing that was said.",
+    "You'd rather skim a recording than play it end to end."
+   ],
+   "steps": [
+    "Open a recording — its transcript beside the player",
+    "Change the speed",
+    "Tap a line — the player jumps there",
+    "…and plays from that moment"
+   ],
+   "src": "iphone/en/library.media.mp4?v=65433997c10d",
+   "moments": [
+    {
+     "text": "Open a recording — its transcript beside the player",
+     "t": 4.6
+    },
+    {
+     "text": "Change the speed",
+     "t": 8.3
+    },
+    {
+     "text": "Tap a line — the player jumps there",
+     "t": 13.8
+    },
+    {
+     "text": "…and plays from that moment",
+     "t": 17.6
+    }
+   ],
+   "poster": "iphone/en/library.media.webp?v=65433997c10d",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.notes",
+   "device": "iphone",
+   "title": "Write notes in the Library",
+   "area": "Library",
+   "duration": 44.2,
+   "summary": "Notes are Markdown, edited as they read: headings, lists, checkboxes (Toggle Done), links.",
+   "scenarios": [
+    "You need a quick checklist next to the files it's about.",
+    "Meeting notes should live with the project, not in another app."
+   ],
+   "steps": [
+    "+ › New Note",
+    "The first line is its title",
+    "A checklist from the bar",
+    "Return adds the next box",
+    "Done — it's in the Library, searchable"
+   ],
+   "src": "iphone/en/library.notes.mp4?v=b1bffedf7797",
+   "moments": [
+    {
+     "text": "+ › New Note",
+     "t": 4.6
+    },
+    {
+     "text": "The first line is its title",
+     "t": 12.7
+    },
+    {
+     "text": "A checklist from the bar",
+     "t": 18.2
+    },
+    {
+     "text": "Return adds the next box",
+     "t": 24.4
+    },
+    {
+     "text": "Done — it's in the Library, searchable",
+     "t": 31.1
+    }
+   ],
+   "poster": "iphone/en/library.notes.webp?v=b1bffedf7797",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "library.code",
+   "device": "iphone",
+   "title": "Read and edit code files",
+   "area": "Library",
+   "duration": 28.1,
+   "summary": "Code files open in an editor with highlighting, an outline, Go to Line, find & replace, tasks from TODOs and AI help.",
+   "scenarios": [
+    "A script or config file belongs with the project it runs.",
+    "You want the TODOs in a file as real tasks."
+   ],
+   "steps": [
+    "Open a code file — colored by language",
+    "The outline jumps to a function",
+    "Find, Go to Line — and its to-dos",
+    "Every TODO can become a task"
+   ],
+   "src": "iphone/en/library.code.mp4?v=c66625c85d29",
+   "moments": [
+    {
+     "text": "Open a code file — colored by language",
+     "t": 4.6
+    },
+    {
+     "text": "The outline jumps to a function",
+     "t": 8.2
+    },
+    {
+     "text": "Find, Go to Line — and its to-dos",
+     "t": 13.8
+    },
+    {
+     "text": "Every TODO can become a task",
+     "t": 17.3
+    }
+   ],
+   "poster": "iphone/en/library.code.webp?v=c66625c85d29",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.office",
+   "device": "iphone",
+   "title": "Open Word, PowerPoint and Excel files",
+   "area": "Library",
+   "duration": 21.0,
+   "summary": "Office and iWork files show previews and their words are searchable; Open With picks the app.",
+   "scenarios": [
+    "A colleague sends a Word document, and you only need to read it.",
+    "The plan, the budget and the deck sit in three different apps."
+   ],
+   "steps": [
+    "Double-tap a Word, Excel or PowerPoint file — Quick Look shows it"
+   ],
+   "src": "iphone/en/library.office.mp4?v=380de3461744",
+   "moments": [
+    {
+     "text": "Double-tap a Word, Excel or PowerPoint file — Quick Look shows it",
+     "t": 4.6
+    }
+   ],
+   "poster": "iphone/en/library.office.webp?v=380de3461744",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "library.links",
+   "device": "iphone",
+   "title": "Save a web page to read offline",
+   "area": "Library",
+   "duration": 26.8,
+   "summary": "Links show a preview; Save Reading Copy keeps the text to read offline, search and ask the AI about.",
+   "scenarios": [
+    "An article you saved might change or disappear.",
+    "You want to read a page later, offline."
+   ],
+   "steps": [
+    "A saved link",
+    "Save Reading Copy keeps the article's text",
+    "Saved — searchable, and readable offline",
+    "Read it without the page's clutter"
+   ],
+   "src": "iphone/en/library.links.mp4?v=f2872dccdcc3",
+   "moments": [
+    {
+     "text": "A saved link",
+     "t": 4.6
+    },
+    {
+     "text": "Save Reading Copy keeps the article's text",
+     "t": 8.2
+    },
+    {
+     "text": "Saved — searchable, and readable offline",
+     "t": 11.9
+    },
+    {
+     "text": "Read it without the page's clutter",
+     "t": 16.1
+    }
+   ],
+   "poster": "iphone/en/library.links.webp?v=f2872dccdcc3",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.lists",
+   "device": "iphone",
+   "title": "Keep shopping, packing and other lists",
+   "area": "Library",
+   "duration": 31.5,
+   "summary": "Lists with starters (Packing, Supplies Run…), categories, places (@store), due dates, Regulars, and Send to Reminders.",
+   "scenarios": [
+    "You're getting ready for an event and the list keeps growing.",
+    "Shopping for a project means a list sorted by aisle."
+   ],
+   "steps": [
+    "+ › New List",
+    "Start from a starter — its sections ready",
+    "Type items in one line — they sort themselves",
+    "Tick them off as you go"
+   ],
+   "src": "iphone/en/library.lists.mp4?v=c97588bf0ba3",
+   "moments": [
+    {
+     "text": "+ › New List",
+     "t": 4.6
+    },
+    {
+     "text": "Start from a starter — its sections ready",
+     "t": 9.9
+    },
+    {
+     "text": "Type items in one line — they sort themselves",
+     "t": 13.7
+    },
+    {
+     "text": "Tick them off as you go",
+     "t": 19.3
+    }
+   ],
+   "poster": "iphone/en/library.lists.webp?v=c97588bf0ba3",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.ai",
+   "device": "iphone",
+   "title": "Summarize or ask about a document",
+   "area": "Library",
+   "duration": 26.6,
+   "summary": "AI reads a document in parts and answers with page references; Explain a passage from the reader.",
+   "scenarios": [
+    "A 15-page paper, and you need the gist before a meeting.",
+    "You want answers that say which page they came from."
+   ],
+   "steps": [
+    "Open the paper",
+    "✨ — a summary, with the pages it came from",
+    "Ask a question — the answer cites its pages",
+    "Tap a page — the paper opens there"
+   ],
+   "src": "iphone/en/library.ai.mp4?v=251c7e99f8ae",
+   "moments": [
+    {
+     "text": "Open the paper",
+     "t": 4.6
+    },
+    {
+     "text": "✨ — a summary, with the pages it came from",
+     "t": 8.4
+    },
+    {
+     "text": "Ask a question — the answer cites its pages",
+     "t": 12.7
+    },
+    {
+     "text": "Tap a page — the paper opens there",
+     "t": 16.1
+    }
+   ],
+   "poster": "iphone/en/library.ai.webp?v=251c7e99f8ae",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.continue",
+   "device": "iphone",
+   "title": "Pick up where I left off reading",
+   "area": "Library",
+   "duration": 24.5,
+   "summary": "Continue Reading on Today and the Briefing reopens what you were reading or listening to, at the same place.",
+   "scenarios": [
+    "You stopped reading halfway through yesterday.",
+    "You switch devices and want to pick up where you were."
+   ],
+   "steps": [
+    "Open the Briefing",
+    "Continue Reading: where you left off",
+    "Tap it — the paper opens on that page"
+   ],
+   "src": "iphone/en/library.continue.mp4?v=9059aca77c60",
+   "moments": [
+    {
+     "text": "Open the Briefing",
+     "t": 4.6
+    },
+    {
+     "text": "Continue Reading: where you left off",
+     "t": 8.2
+    },
+    {
+     "text": "Tap it — the paper opens on that page",
+     "t": 10.7
+    }
+   ],
+   "poster": "iphone/en/library.continue.webp?v=9059aca77c60",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "ai.providers",
+   "device": "iphone",
+   "title": "Choose which AI answers",
+   "area": "AI",
+   "duration": 30.6,
+   "summary": "Apple Intelligence runs on this device; Ollama on your own computer; OpenAI or Anthropic with your key — CommandHQ asks your permission first, then the question leaves the device.",
+   "scenarios": [
+    "You want to know where your questions go before you ask one.",
+    "You'd rather use your own Claude or ChatGPT key."
+   ],
+   "steps": [
+    "Open Settings",
+    "Settings › AI Assistant",
+    "Apple Intelligence, Claude or OpenAI",
+    "An outside AI asks your permission first"
+   ],
+   "src": "iphone/en/ai.providers.mp4?v=0c97dfc67eab",
+   "moments": [
+    {
+     "text": "Open Settings",
+     "t": 4.6
+    },
+    {
+     "text": "Settings › AI Assistant",
+     "t": 8.1
+    },
+    {
+     "text": "Apple Intelligence, Claude or OpenAI",
+     "t": 17.6
+    },
+    {
+     "text": "An outside AI asks your permission first",
+     "t": 21.1
+    }
+   ],
+   "poster": "iphone/en/ai.providers.webp?v=0c97dfc67eab",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "ai.briefingParagraph",
+   "device": "iphone",
+   "title": "Have AI write the Briefing paragraph",
+   "area": "AI",
+   "duration": 36.1,
+   "summary": "CommandHQ writes the Daily Briefing's paragraph itself. With this switch on, the AI you chose rewords it sentence by sentence; CommandHQ checks each sentence against your data and keeps its own where one fails. With an AI outside this device, the Briefing's facts leave the device — CommandHQ asks you first. Needs CommandHQ Pro.",
+   "scenarios": [
+    "You'd like the Briefing to read like a person wrote it.",
+    "You want to know what leaves your device before you switch it on."
+   ],
+   "steps": [
+    "Open Settings",
+    "Settings › AI Assistant",
+    "Daily Briefing",
+    "Briefing paragraph with AI — off until you turn it on",
+    "Each sentence is checked against your data"
+   ],
+   "src": "iphone/en/ai.briefingParagraph.mp4?v=576f8d7fdd64",
+   "moments": [
+    {
+     "text": "Open Settings",
+     "t": 4.6
+    },
+    {
+     "text": "Settings › AI Assistant",
+     "t": 8.2
+    },
+    {
+     "text": "Daily Briefing",
+     "t": 17.8
+    },
+    {
+     "text": "Briefing paragraph with AI — off until you turn it on",
+     "t": 22.1
+    },
+    {
+     "text": "Each sentence is checked against your data",
+     "t": 25.6
+    }
+   ],
+   "poster": "iphone/en/ai.briefingParagraph.webp?v=576f8d7fdd64",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "ai.conversations",
+   "device": "iphone",
+   "title": "Find, rename or sync my AI conversations",
+   "area": "AI",
+   "duration": 18.6,
+   "summary": "Conversations are kept on this device; turn on AI on Your Devices to sync them.",
+   "scenarios": [
+    "You asked the AI something last week and want the answer again.",
+    "Old chats pile up and need a tidy-up."
+   ],
+   "steps": [
+    "Conversations — every chat, newest first",
+    "Search, rename or delete — kept on this device"
+   ],
+   "src": "iphone/en/ai.conversations.mp4?v=5b46fe4cdbd0",
+   "moments": [
+    {
+     "text": "Conversations — every chat, newest first",
+     "t": 4.6
+    },
+    {
+     "text": "Search, rename or delete — kept on this device",
+     "t": 8.1
+    }
+   ],
+   "poster": "iphone/en/ai.conversations.webp?v=5b46fe4cdbd0",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "ai.guide",
+   "device": "iphone",
+   "title": "Ask how to do something in the app",
+   "area": "AI",
+   "duration": 39.4,
+   "summary": "Ask how to do anything right in the AI chat — typed or spoken. The answer shows this device's steps and buttons that take you there; The Guide lists every entry. It works on every plan, even without an AI.",
+   "scenarios": [
+    "You know the app can do something, but not where it lives.",
+    "You'd rather ask than hunt through menus."
+   ],
+   "steps": [
+    "Settings › Ask CommandHQ…",
+    "Ask how to do something",
+    "The steps for this device — and buttons that take you there",
+    "📖 The Guide: every entry, area by area"
+   ],
+   "src": "iphone/en/ai.guide.mp4?v=39952a1c603b",
+   "moments": [
+    {
+     "text": "Settings › Ask CommandHQ…",
+     "t": 4.6
+    },
+    {
+     "text": "Ask how to do something",
+     "t": 7.5
+    },
+    {
+     "text": "The steps for this device — and buttons that take you there",
+     "t": 17.1
+    },
+    {
+     "text": "📖 The Guide: every entry, area by area",
+     "t": 20.6
+    }
+   ],
+   "poster": "iphone/en/ai.guide.webp?v=39952a1c603b",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "data.syncNow",
+   "device": "iphone",
+   "title": "Sync right now",
+   "area": "Data, Sync and Safety",
+   "duration": 30.3,
+   "summary": "Sync is automatic; Sync Now pulls changes this moment.",
+   "scenarios": [
+    "You changed a plan on your iPhone and want it on the Mac now.",
+    "You'd like to know sync actually ran."
+   ],
+   "steps": [
+    "Settings › Sync Now",
+    "Down to iCloud Sync",
+    "Turn on the iCloud Sync switch",
+    "Sync Now",
+    "It says what it did"
+   ],
+   "src": "iphone/en/data.syncNow.mp4?v=00b6e602aed3",
+   "moments": [
+    {
+     "text": "Settings › Sync Now",
+     "t": 4.6
+    },
+    {
+     "text": "Down to iCloud Sync",
+     "t": 8.1
+    },
+    {
+     "text": "Turn on the iCloud Sync switch",
+     "t": 14.6
+    },
+    {
+     "text": "Sync Now",
+     "t": 18.1
+    },
+    {
+     "text": "It says what it did",
+     "t": 20.8
+    }
+   ],
+   "poster": "iphone/en/data.syncNow.webp?v=00b6e602aed3",
+   "published": "2026-12-25"
   },
   {
    "id": "start.tour",
@@ -5673,6 +7195,79 @@
    "published": "2026-11-17"
   },
   {
+   "id": "canvas.ink",
+   "device": "ipad",
+   "title": "Write by hand and turn it into text",
+   "area": "Canvas",
+   "duration": 28.0,
+   "summary": "Write with Apple Pencil or your finger; the Ink to Text pen turns handwriting into typed text as you write, or later with Convert to Text.",
+   "scenarios": [
+    "You jotted a note by hand during a call and need it as text.",
+    "Handwriting is quick, but typed words can be searched and copied."
+   ],
+   "steps": [
+    "Ink to Text types as you write — or convert ink later",
+    "Ink already on the page? Touch and hold › Select All",
+    "Convert to Text",
+    "Typed words, right where the ink was"
+   ],
+   "src": "ipad/en/canvas.ink.mp4?v=53fe352e6e6c",
+   "moments": [
+    {
+     "text": "Ink to Text types as you write — or convert ink later",
+     "t": 4.6
+    },
+    {
+     "text": "Ink already on the page? Touch and hold › Select All",
+     "t": 8.1
+    },
+    {
+     "text": "Convert to Text",
+     "t": 13.4
+    },
+    {
+     "text": "Typed words, right where the ink was",
+     "t": 17.5
+    }
+   ],
+   "poster": "ipad/en/canvas.ink.webp?v=53fe352e6e6c",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "canvas.noteBlock",
+   "device": "ipad",
+   "title": "Take notes in a note block",
+   "area": "Canvas",
+   "duration": 28.4,
+   "summary": "A note block is a page on the board: type or write, tick checkboxes, pick ruled or Cornell paper.",
+   "scenarios": [
+    "Meeting notes belong next to the plan they change.",
+    "You want a page you can type in, not a scatter of stickies."
+   ],
+   "steps": [
+    "Note Block — a page on the board",
+    "Type — checkboxes, lists, a heading",
+    "A page of notes on the board"
+   ],
+   "src": "ipad/en/canvas.noteBlock.mp4?v=7ac71877cfab",
+   "moments": [
+    {
+     "text": "Note Block — a page on the board",
+     "t": 4.6
+    },
+    {
+     "text": "Type — checkboxes, lists, a heading",
+     "t": 8.2
+    },
+    {
+     "text": "A page of notes on the board",
+     "t": 16.0
+    }
+   ],
+   "poster": "ipad/en/canvas.noteBlock.webp?v=7ac71877cfab",
+   "published": "2026-12-25"
+  },
+  {
    "id": "canvas.present",
    "device": "ipad",
    "title": "Present or export a canvas",
@@ -5715,6 +7310,339 @@
    ],
    "poster": "ipad/en/canvas.present.webp?v=1588d1f53d08",
    "published": "2026-11-17"
+  },
+  {
+   "id": "live.meeting",
+   "device": "ipad",
+   "title": "Record a meeting or lecture and get its transcript",
+   "area": "Live Notes",
+   "duration": 45.8,
+   "summary": "Live Notes records on this device and writes the transcript as people speak, with your notes beside it; each note keeps its moment so ▶ plays from there.",
+   "scenarios": [
+    "You're in a meeting and want every word kept while you take notes.",
+    "A lecture moves fast — you'd rather listen than transcribe.",
+    "Afterwards you need the action items as tasks, not a recording to replay."
+   ],
+   "steps": [
+    "Open the Canvas tab",
+    "Tap New Canvas",
+    "Choose Live Notes › Lecture / Meeting",
+    "Start Recording when the meeting begins",
+    "The transcript appears as people speak — on this device",
+    "Take notes beside the transcript — each note keeps its moment",
+    "Stop when the meeting ends"
+   ],
+   "src": "ipad/en/live.meeting.mp4?v=5363908521c8",
+   "moments": [
+    {
+     "text": "Open the Canvas tab",
+     "t": 5.5
+    },
+    {
+     "text": "Tap New Canvas",
+     "t": 9.0
+    },
+    {
+     "text": "Choose Live Notes › Lecture / Meeting",
+     "t": 12.7
+    },
+    {
+     "text": "Start Recording when the meeting begins",
+     "t": 16.4
+    },
+    {
+     "text": "The transcript appears as people speak — on this device",
+     "t": 19.1
+    },
+    {
+     "text": "Take notes beside the transcript — each note keeps its moment",
+     "t": 28.3
+    },
+    {
+     "text": "Stop when the meeting ends",
+     "t": 32.5
+    }
+   ],
+   "poster": "ipad/en/live.meeting.webp?v=5363908521c8",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "live.after",
+   "device": "ipad",
+   "title": "Summarize a recording, list its key terms or make tasks",
+   "area": "Live Notes",
+   "duration": 47.7,
+   "summary": "After a recording, ✨ After the Session writes a Summary, Key Terms, a Mind Map, or Action Items → Tasks from its words.",
+   "scenarios": [
+    "The meeting's over and you need what was decided, not the whole recording.",
+    "Action items from a call should become tasks right away."
+   ],
+   "steps": [
+    "Open a recorded meeting",
+    "✨ After the Session",
+    "Action Items → Tasks",
+    "Who does what, by when — proposed as tasks",
+    "Add them to the project",
+    "Summary — a few sentences on the whole meeting",
+    "…written under the transcript"
+   ],
+   "src": "ipad/en/live.after.mp4?v=aa092df62c4e",
+   "moments": [
+    {
+     "text": "Open a recorded meeting",
+     "t": 4.6
+    },
+    {
+     "text": "✨ After the Session",
+     "t": 10.4
+    },
+    {
+     "text": "Action Items → Tasks",
+     "t": 13.9
+    },
+    {
+     "text": "Who does what, by when — proposed as tasks",
+     "t": 17.4
+    },
+    {
+     "text": "Add them to the project",
+     "t": 19.9
+    },
+    {
+     "text": "✨ After the Session",
+     "t": 23.4
+    },
+    {
+     "text": "Summary — a few sentences on the whole meeting",
+     "t": 26.9
+    },
+    {
+     "text": "…written under the transcript",
+     "t": 32.3
+    }
+   ],
+   "poster": "ipad/en/live.after.webp?v=aa092df62c4e",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.trim",
+   "device": "ipad",
+   "title": "Cut long silences out of a recording",
+   "area": "Live Notes",
+   "duration": 33.1,
+   "summary": "Trim Silence finds long stretches with nobody talking and cuts them; Undo Trim puts them back for 30 days.",
+   "scenarios": [
+    "The recorder kept running long after everyone left the call.",
+    "Minutes of silence make a recording slow to listen back to."
+   ],
+   "steps": [
+    "Open a recording with the mic left running",
+    "✨ After the Session › Trim Silence…",
+    "It finds the long silence…",
+    "…Trim cuts it — Undo Trim puts it back"
+   ],
+   "src": "ipad/en/live.trim.mp4?v=daebe12ce754",
+   "moments": [
+    {
+     "text": "Open a recording with the mic left running",
+     "t": 4.6
+    },
+    {
+     "text": "✨ After the Session › Trim Silence…",
+     "t": 10.5
+    },
+    {
+     "text": "It finds the long silence…",
+     "t": 17.5
+    },
+    {
+     "text": "…Trim cuts it — Undo Trim puts it back",
+     "t": 20.0
+    }
+   ],
+   "poster": "ipad/en/live.trim.webp?v=daebe12ce754",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "live.fromRecording",
+   "device": "ipad",
+   "title": "Take notes on a recording or video I already have",
+   "area": "Live Notes",
+   "duration": 28.8,
+   "summary": "From a Recording puts a recording or video from the Library beside a note page; notes keep the player's moment.",
+   "scenarios": [
+    "You recorded a lecture and want notes tied to it.",
+    "A recording in the Library deserves its own page."
+   ],
+   "steps": [
+    "Open the Canvas tab",
+    "Tap New Canvas",
+    "Live Notes › From a Recording",
+    "Choose a recording from the Library",
+    "Its transcript beside a page for your notes"
+   ],
+   "src": "ipad/en/live.fromRecording.mp4?v=64814dbfcd44",
+   "moments": [
+    {
+     "text": "Open the Canvas tab",
+     "t": 4.6
+    },
+    {
+     "text": "Tap New Canvas",
+     "t": 8.1
+    },
+    {
+     "text": "Live Notes › From a Recording",
+     "t": 11.8
+    },
+    {
+     "text": "Choose a recording from the Library",
+     "t": 15.5
+    },
+    {
+     "text": "Its transcript beside a page for your notes",
+     "t": 19.3
+    }
+   ],
+   "poster": "ipad/en/live.fromRecording.webp?v=64814dbfcd44",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.add",
+   "device": "ipad",
+   "title": "Add files, links and pictures to the Library",
+   "area": "Library",
+   "duration": 29.0,
+   "summary": "The Library keeps every file, picture, recording, video, link, note and list in one place, pinned to projects.",
+   "scenarios": [
+    "Links, files and pictures for a project end up scattered across apps.",
+    "You found a page you'll need again next week."
+   ],
+   "steps": [
+    "Open the Library tab",
+    "Tap + — photos, files, scans, links or a note",
+    "Add Link…",
+    "Paste or type the address — Return adds it",
+    "It's in the Library with everything else"
+   ],
+   "src": "ipad/en/library.add.mp4?v=35d66ec3e8ec",
+   "moments": [
+    {
+     "text": "Open the Library tab",
+     "t": 4.6
+    },
+    {
+     "text": "Tap + — photos, files, scans, links or a note",
+     "t": 8.7
+    },
+    {
+     "text": "Add Link…",
+     "t": 12.2
+    },
+    {
+     "text": "Paste or type the address — Return adds it",
+     "t": 15.7
+    },
+    {
+     "text": "It's in the Library with everything else",
+     "t": 19.5
+    }
+   ],
+   "poster": "ipad/en/library.add.webp?v=35d66ec3e8ec",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.read",
+   "device": "ipad",
+   "title": "Read and highlight a PDF",
+   "area": "Library",
+   "duration": 25.6,
+   "summary": "The reader highlights, underlines and adds notes; Highlights and Notes lists them; Export with Highlights shares a marked copy.",
+   "scenarios": [
+    "You're reading papers for your thesis and want every highlight in one place.",
+    "You need a quote, with its page, for a report."
+   ],
+   "steps": [
+    "Double-tap a paper — it opens where you left off",
+    "Touch and hold the text",
+    "Highlight",
+    "Highlights and Notes: every mark in one place"
+   ],
+   "src": "ipad/en/library.read.mp4?v=a8503043db95",
+   "moments": [
+    {
+     "text": "Double-tap a paper — it opens where you left off",
+     "t": 4.6
+    },
+    {
+     "text": "Touch and hold the text",
+     "t": 8.4
+    },
+    {
+     "text": "Highlight",
+     "t": 11.9
+    },
+    {
+     "text": "Highlights and Notes: every mark in one place",
+     "t": 15.1
+    }
+   ],
+   "poster": "ipad/en/library.read.webp?v=a8503043db95",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "ai.scaffold",
+   "device": "ipad",
+   "title": "Draft a project with AI",
+   "area": "AI",
+   "duration": 45.7,
+   "summary": "Describe a project in a sentence; AI drafts its tasks and milestones for you to edit before creating.",
+   "scenarios": [
+    "You know what the project is, but not yet its steps.",
+    "A blank project is slow to fill in by hand."
+   ],
+   "steps": [
+    "New Project › Describe with AI",
+    "Say what it is, in your own words",
+    "Generate Plan — AI drafts it",
+    "A draft to review — milestones first",
+    "…then the tasks, each with a priority and a date",
+    "Create Project — nothing is added before you say so",
+    "The project, with its milestones and tasks"
+   ],
+   "src": "ipad/en/ai.scaffold.mp4?v=90fb01c44b0a",
+   "moments": [
+    {
+     "text": "New Project › Describe with AI",
+     "t": 4.6
+    },
+    {
+     "text": "Say what it is, in your own words",
+     "t": 13.4
+    },
+    {
+     "text": "Generate Plan — AI drafts it",
+     "t": 19.0
+    },
+    {
+     "text": "A draft to review — milestones first",
+     "t": 23.0
+    },
+    {
+     "text": "…then the tasks, each with a priority and a date",
+     "t": 26.5
+    },
+    {
+     "text": "Create Project — nothing is added before you say so",
+     "t": 30.6
+    },
+    {
+     "text": "The project, with its milestones and tasks",
+     "t": 34.3
+    }
+   ],
+   "poster": "ipad/en/ai.scaffold.webp?v=90fb01c44b0a",
+   "published": "2026-12-25"
   },
   {
    "id": "start.standalone",
@@ -5953,6 +7881,50 @@
    ],
    "poster": "ipad/en/projects.goals.webp?v=844d1e17e37b",
    "published": "2026-11-17"
+  },
+  {
+   "id": "plan.year",
+   "device": "ipad",
+   "title": "Plan your year",
+   "area": "Projects",
+   "duration": 45.0,
+   "summary": "Write up to three goals for the year and the dates you already know. The goals go to Goals, each date becomes a milestone, and the Roadmap shows the whole year.",
+   "scenarios": [
+    "A new year starts and you want its goals and key dates in one place.",
+    "You know a few dates already and want to see the year around them."
+   ],
+   "steps": [
+    "Portfolio › Goals",
+    "Plan Your Year",
+    "Up to three goals for the year",
+    "Dates you already know — each becomes a milestone",
+    "Create — the Roadmap shows your year"
+   ],
+   "src": "ipad/en/plan.year.mp4?v=467f0c5eb18c",
+   "moments": [
+    {
+     "text": "Portfolio › Goals",
+     "t": 4.6
+    },
+    {
+     "text": "Plan Your Year",
+     "t": 11.6
+    },
+    {
+     "text": "Up to three goals for the year",
+     "t": 15.1
+    },
+    {
+     "text": "Dates you already know — each becomes a milestone",
+     "t": 27.6
+    },
+    {
+     "text": "Create — the Roadmap shows your year",
+     "t": 31.4
+    }
+   ],
+   "poster": "ipad/en/plan.year.webp?v=467f0c5eb18c",
+   "published": "2026-12-25"
   },
   {
    "id": "projects.health",
@@ -6413,6 +8385,50 @@
    "published": "2026-11-17"
   },
   {
+   "id": "tasks.complete",
+   "device": "ipad",
+   "title": "Complete a task, and undo it",
+   "area": "Tasks",
+   "duration": 31.6,
+   "summary": "Tap the circle to complete a task; Undo (⌘Z on the Mac, shake or the toast on iOS) brings it back.",
+   "scenarios": [
+    "A task is done — tick it off and see the list get shorter.",
+    "You ticked the wrong one and want it back."
+   ],
+   "steps": [
+    "In a project, go down to its tasks",
+    "Tap the circle — In Progress",
+    "Tap again — Done",
+    "Wrong one? Undo in the banner",
+    "Back, as it was"
+   ],
+   "src": "ipad/en/tasks.complete.mp4?v=d70d22e76922",
+   "moments": [
+    {
+     "text": "In a project, go down to its tasks",
+     "t": 4.6
+    },
+    {
+     "text": "Tap the circle — In Progress",
+     "t": 10.0
+    },
+    {
+     "text": "Tap again — Done",
+     "t": 13.5
+    },
+    {
+     "text": "Wrong one? Undo in the banner",
+     "t": 17.5
+    },
+    {
+     "text": "Back, as it was",
+     "t": 21.1
+    }
+   ],
+   "poster": "ipad/en/tasks.complete.webp?v=d70d22e76922",
+   "published": "2026-12-25"
+  },
+  {
    "id": "plan.planDay",
    "device": "ipad",
    "title": "Plan my day",
@@ -6726,6 +8742,84 @@
    "published": "2026-11-17"
   },
   {
+   "id": "canvas.fromText",
+   "device": "ipad",
+   "title": "Turn text into a mind map",
+   "area": "Canvas",
+   "duration": 31.6,
+   "summary": "Paste an outline or notes; AI (or the outline itself) turns them into a mind map.",
+   "scenarios": [
+    "Your plan is a bulleted list in a note, and you want to see its shape.",
+    "An agenda turns into a map you can rearrange."
+   ],
+   "steps": [
+    "New Canvas › From Text",
+    "Paste notes or an agenda — a list is laid out as written",
+    "Create Mind Map",
+    "Each line becomes a branch"
+   ],
+   "src": "ipad/en/canvas.fromText.mp4?v=f32804ba1b74",
+   "moments": [
+    {
+     "text": "New Canvas › From Text",
+     "t": 4.6
+    },
+    {
+     "text": "Paste notes or an agenda — a list is laid out as written",
+     "t": 14.7
+    },
+    {
+     "text": "Create Mind Map",
+     "t": 18.2
+    },
+    {
+     "text": "Each line becomes a branch",
+     "t": 22.1
+    }
+   ],
+   "poster": "ipad/en/canvas.fromText.webp?v=f32804ba1b74",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "canvas.summarizeNotes",
+   "device": "ipad",
+   "title": "Summarize a note block",
+   "area": "Canvas",
+   "duration": 25.8,
+   "summary": "A note block's ✨ Summarize Notes writes a short summary beside it.",
+   "scenarios": [
+    "A page of call notes, and five minutes before the next meeting.",
+    "You want the gist of a long note block at a glance."
+   ],
+   "steps": [
+    "Touch and hold the note block",
+    "✨ Summarize Notes",
+    "A few sentences on what the block says…",
+    "…in a block beside it"
+   ],
+   "src": "ipad/en/canvas.summarizeNotes.mp4?v=e236c9b898de",
+   "moments": [
+    {
+     "text": "Touch and hold the note block",
+     "t": 4.6
+    },
+    {
+     "text": "✨ Summarize Notes",
+     "t": 8.1
+    },
+    {
+     "text": "A few sentences on what the block says…",
+     "t": 10.8
+    },
+    {
+     "text": "…in a block beside it",
+     "t": 13.3
+    }
+   ],
+   "poster": "ipad/en/canvas.summarizeNotes.webp?v=e236c9b898de",
+   "published": "2026-12-25"
+  },
+  {
    "id": "canvas.background",
    "device": "ipad",
    "title": "Change a canvas's background",
@@ -6819,6 +8913,50 @@
    "published": "2026-11-17"
   },
   {
+   "id": "canvas.media",
+   "device": "ipad",
+   "title": "Add photos, files, links and video to a canvas",
+   "area": "Canvas",
+   "duration": 29.0,
+   "summary": "Add pictures, videos, files and links from your device, the Photos library or the Library.",
+   "scenarios": [
+    "A screenshot, a PDF and a link belong next to the ideas they support.",
+    "The picture is already in your Library — no need to find the file again."
+   ],
+   "steps": [
+    "🖼+ — a photo, a file, a link…",
+    "…or something already in the Library",
+    "Pick a picture",
+    "Add",
+    "On the board — the Library keeps the one copy"
+   ],
+   "src": "ipad/en/canvas.media.mp4?v=bc8ad5973d68",
+   "moments": [
+    {
+     "text": "🖼+ — a photo, a file, a link…",
+     "t": 4.6
+    },
+    {
+     "text": "…or something already in the Library",
+     "t": 8.2
+    },
+    {
+     "text": "Pick a picture",
+     "t": 11.8
+    },
+    {
+     "text": "Add",
+     "t": 15.6
+    },
+    {
+     "text": "On the board — the Library keeps the one copy",
+     "t": 19.5
+    }
+   ],
+   "poster": "ipad/en/canvas.media.webp?v=bc8ad5973d68",
+   "published": "2026-12-25"
+  },
+  {
    "id": "canvas.manage",
    "device": "ipad",
    "title": "Rename, duplicate, move or delete a canvas",
@@ -6892,11 +9030,863 @@
    "published": "2026-11-17"
   },
   {
+   "id": "live.card",
+   "device": "ipad",
+   "title": "Add a Live Transcript card to any canvas",
+   "area": "Live Notes",
+   "duration": 24.8,
+   "summary": "A Live Transcript card records and transcribes on any canvas, next to whatever is already there.",
+   "scenarios": [
+    "A conversation starts while you're working on a board.",
+    "You want the transcript right next to the ideas it's about."
+   ],
+   "steps": [
+    "Open a canvas",
+    "Live Transcript in the tool rail",
+    "A transcript card on the board — Start Recording when it begins"
+   ],
+   "src": "ipad/en/live.card.mp4?v=8e09f6f003bc",
+   "moments": [
+    {
+     "text": "Open a canvas",
+     "t": 4.6
+    },
+    {
+     "text": "Live Transcript in the tool rail",
+     "t": 10.4
+    },
+    {
+     "text": "A transcript card on the board — Start Recording when it begins",
+     "t": 14.3
+    }
+   ],
+   "poster": "ipad/en/live.card.webp?v=8e09f6f003bc",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.language",
+   "device": "ipad",
+   "title": "Transcribe another language",
+   "area": "Live Notes",
+   "duration": 23.1,
+   "summary": "Each transcript card has its own language; the device downloads that language's speech model on first use.",
+   "scenarios": [
+    "The meeting is in Dutch, but your device is in English.",
+    "You switch languages between lectures."
+   ],
+   "steps": [
+    "Language: pick the one being spoken",
+    "Pick the one being spoken",
+    "Set before you start — per card"
+   ],
+   "src": "ipad/en/live.language.mp4?v=a9f41c63c857",
+   "moments": [
+    {
+     "text": "Language: pick the one being spoken",
+     "t": 4.6
+    },
+    {
+     "text": "Pick the one being spoken",
+     "t": 9.1
+    },
+    {
+     "text": "Set before you start — per card",
+     "t": 12.6
+    }
+   ],
+   "poster": "ipad/en/live.language.webp?v=a9f41c63c857",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.moments",
+   "device": "ipad",
+   "title": "Jump to the moment a note was written",
+   "area": "Live Notes",
+   "duration": 23.4,
+   "summary": "Notes, ink and items made while recording keep their moment; ▶ beside them plays the recording from there.",
+   "scenarios": [
+    "You want to hear exactly what was said at one point.",
+    "A note you took mid-meeting needs its context."
+   ],
+   "steps": [
+    "Open a recorded meeting",
+    "▶ plays the recording from that line"
+   ],
+   "src": "ipad/en/live.moments.mp4?v=4d1aefedbb78",
+   "moments": [
+    {
+     "text": "Open a recorded meeting",
+     "t": 4.6
+    },
+    {
+     "text": "▶ plays the recording from that line",
+     "t": 10.4
+    }
+   ],
+   "poster": "ipad/en/live.moments.webp?v=4d1aefedbb78",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.privacy",
+   "device": "ipad",
+   "title": "Where my recordings go",
+   "area": "Live Notes",
+   "duration": 18.6,
+   "summary": "Recording and transcription happen on this device. With file sync on, the recording syncs to your devices like other Library files.",
+   "scenarios": [
+    "You're about to record a meeting and want to know where the audio goes.",
+    "Someone asks whether the recording leaves your device."
+   ],
+   "steps": [
+    "Where the audio goes — said under Start Recording",
+    "Recording other people? Ask them first"
+   ],
+   "src": "ipad/en/live.privacy.mp4?v=00dd9dcbc3c1",
+   "moments": [
+    {
+     "text": "Where the audio goes — said under Start Recording",
+     "t": 4.6
+    },
+    {
+     "text": "Recording other people? Ask them first",
+     "t": 8.1
+    }
+   ],
+   "poster": "ipad/en/live.privacy.webp?v=00dd9dcbc3c1",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.find",
+   "device": "ipad",
+   "title": "Find things in the Library",
+   "area": "Library",
+   "duration": 30.8,
+   "summary": "Kind chips, projects, tags, smart views (Unused, Recently Added/Opened, Favorites, Duplicates), sort and group, and search — inside files too with Pro.",
+   "scenarios": [
+    "The Library has grown and you need one file, fast.",
+    "You remember what a document said, not what it was called."
+   ],
+   "steps": [
+    "Open the Library",
+    "Tap a kind — only the pictures",
+    "…or everything again",
+    "Search by name — or by words inside the files"
+   ],
+   "src": "ipad/en/library.find.mp4?v=fee4550c40bc",
+   "moments": [
+    {
+     "text": "Open the Library",
+     "t": 4.6
+    },
+    {
+     "text": "Tap a kind — only the pictures",
+     "t": 8.7
+    },
+    {
+     "text": "…or everything again",
+     "t": 12.5
+    },
+    {
+     "text": "Search by name — or by words inside the files",
+     "t": 14.6
+    }
+   ],
+   "poster": "ipad/en/library.find.webp?v=fee4550c40bc",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.pin",
+   "device": "ipad",
+   "title": "Pin a Library item to a project",
+   "area": "Library",
+   "duration": 29.3,
+   "summary": "Pinning shows an item on the project's page; Used in lists where it appears.",
+   "scenarios": [
+    "A file belongs to a project, and you want it on that project's page.",
+    "The same picture is needed by two projects."
+   ],
+   "steps": [
+    "Touch and hold an item",
+    "Pin to Project",
+    "Pick the project",
+    "Its details list the project — one copy, used by both"
+   ],
+   "src": "ipad/en/library.pin.mp4?v=81e5eb41dee6",
+   "moments": [
+    {
+     "text": "Touch and hold an item",
+     "t": 4.6
+    },
+    {
+     "text": "Pin to Project",
+     "t": 8.1
+    },
+    {
+     "text": "Pick the project",
+     "t": 11.6
+    },
+    {
+     "text": "Its details list the project — one copy, used by both",
+     "t": 15.1
+    }
+   ],
+   "poster": "ipad/en/library.pin.webp?v=81e5eb41dee6",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.select",
+   "device": "ipad",
+   "title": "Tag, favorite or sync several items at once",
+   "area": "Library",
+   "duration": 26.8,
+   "summary": "Select several items to pin, tag, favorite, sync or delete them together.",
+   "scenarios": [
+    "Several files need the same tag or project.",
+    "You want to clear out a batch of old files at once."
+   ],
+   "steps": [
+    "Touch and hold an item",
+    "Select — it's the first one picked",
+    "Tap the others you want",
+    "The bar acts on all of them — Add to Favorites"
+   ],
+   "src": "ipad/en/library.select.mp4?v=dfb9fce1a6df",
+   "moments": [
+    {
+     "text": "Touch and hold an item",
+     "t": 4.6
+    },
+    {
+     "text": "Select — it's the first one picked",
+     "t": 8.1
+    },
+    {
+     "text": "Tap the others you want",
+     "t": 11.8
+    },
+    {
+     "text": "The bar acts on all of them — Add to Favorites",
+     "t": 13.6
+    }
+   ],
+   "poster": "ipad/en/library.select.webp?v=dfb9fce1a6df",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.duplicates",
+   "device": "ipad",
+   "title": "Merge duplicate files",
+   "area": "Library",
+   "duration": 28.8,
+   "summary": "The Duplicates view finds the same file added more than once; Merge keeps one (Undo for 8 seconds).",
+   "scenarios": [
+    "The same file came in twice — once from Mail, once from Files.",
+    "You want one copy, without losing what was added to either."
+   ],
+   "steps": [
+    "Open the Projects menu",
+    "Duplicates: the same file added twice",
+    "Merge keeps one of each…",
+    "…with every project, tag and note the copies had",
+    "One copy left — tasks and canvases use it"
+   ],
+   "src": "ipad/en/library.duplicates.mp4?v=9779b398684e",
+   "moments": [
+    {
+     "text": "Open the Projects menu",
+     "t": 4.6
+    },
+    {
+     "text": "Duplicates: the same file added twice",
+     "t": 8.1
+    },
+    {
+     "text": "Merge keeps one of each…",
+     "t": 11.6
+    },
+    {
+     "text": "…with every project, tag and note the copies had",
+     "t": 15.2
+    },
+    {
+     "text": "One copy left — tasks and canvases use it",
+     "t": 18.8
+    }
+   ],
+   "poster": "ipad/en/library.duplicates.webp?v=9779b398684e",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.sources",
+   "device": "ipad",
+   "title": "Cite a paper or a book",
+   "area": "Library",
+   "duration": 25.5,
+   "summary": "Mark an item as a Source; Copy Citation in APA, MLA, Chicago, Harvard, IEEE, Vancouver or Nature; export or import BibTeX, RIS, Zotero RDF, EndNote XML.",
+   "scenarios": [
+    "You're writing a paper and need citations in a set style.",
+    "You keep losing track of which article a quote came from."
+   ],
+   "steps": [
+    "A paper marked as a source",
+    "Authors, journal, pages and DOI — filled in by Look Up Details",
+    "Copy Citation — APA, MLA, Chicago, IEEE and more"
+   ],
+   "src": "ipad/en/library.sources.mp4?v=53065038adba",
+   "moments": [
+    {
+     "text": "A paper marked as a source",
+     "t": 4.6
+    },
+    {
+     "text": "Authors, journal, pages and DOI — filled in by Look Up Details",
+     "t": 8.3
+    },
+    {
+     "text": "Copy Citation — APA, MLA, Chicago, IEEE and more",
+     "t": 15.0
+    }
+   ],
+   "poster": "ipad/en/library.sources.webp?v=53065038adba",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.readingPlan",
+   "device": "ipad",
+   "title": "Plan time to read or listen",
+   "area": "Library",
+   "duration": 31.3,
+   "summary": "Add to Reading Plan makes tasks from your reading pace; Listening Plan does it for recordings.",
+   "scenarios": [
+    "A long paper keeps sliding to \"later\".",
+    "You want reading time on the calendar like any other task."
+   ],
+   "steps": [
+    "Open a paper's details",
+    "Add to Reading Plan…",
+    "Pages × your reading pace = the time it takes",
+    "Add — a reading task in the project, ready to plan"
+   ],
+   "src": "ipad/en/library.readingPlan.mp4?v=0bafe0112906",
+   "moments": [
+    {
+     "text": "Open a paper's details",
+     "t": 4.6
+    },
+    {
+     "text": "Add to Reading Plan…",
+     "t": 13.5
+    },
+    {
+     "text": "Pages × your reading pace = the time it takes",
+     "t": 17.0
+    },
+    {
+     "text": "Add — a reading task in the project, ready to plan",
+     "t": 20.5
+    }
+   ],
+   "poster": "ipad/en/library.readingPlan.webp?v=0bafe0112906",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.pictures",
+   "device": "ipad",
+   "title": "Mark up a picture",
+   "area": "Library",
+   "duration": 28.5,
+   "summary": "Markup draws shapes, arrows, text and pen on a picture, crops and rotates; Export with Markup shares it.",
+   "scenarios": [
+    "A screenshot needs an arrow before you send it on.",
+    "You want to mark up a photo without changing the original."
+   ],
+   "steps": [
+    "Open the picture",
+    "Markup",
+    "Pick a tool — an arrow",
+    "Draw it where it matters",
+    "The marks sit on top — the picture itself is unchanged"
+   ],
+   "src": "ipad/en/library.pictures.mp4?v=e8a69695866d",
+   "moments": [
+    {
+     "text": "Open the picture",
+     "t": 4.6
+    },
+    {
+     "text": "Markup",
+     "t": 8.1
+    },
+    {
+     "text": "Pick a tool — an arrow",
+     "t": 11.6
+    },
+    {
+     "text": "Draw it where it matters",
+     "t": 15.1
+    },
+    {
+     "text": "The marks sit on top — the picture itself is unchanged",
+     "t": 18.0
+    }
+   ],
+   "poster": "ipad/en/library.pictures.webp?v=e8a69695866d",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.media",
+   "device": "ipad",
+   "title": "Listen faster, skip silence, or watch in Picture in Picture",
+   "area": "Library",
+   "duration": 28.1,
+   "summary": "Recordings and videos have speed, Skip Silence, chapters, Picture in Picture and Capture Frame.",
+   "scenarios": [
+    "You recorded a call and need one thing that was said.",
+    "You'd rather skim a recording than play it end to end."
+   ],
+   "steps": [
+    "Open a recording — its transcript beside the player",
+    "Change the speed",
+    "Tap a line — the player jumps there",
+    "…and plays from that moment"
+   ],
+   "src": "ipad/en/library.media.mp4?v=de8da70d192e",
+   "moments": [
+    {
+     "text": "Open a recording — its transcript beside the player",
+     "t": 4.6
+    },
+    {
+     "text": "Change the speed",
+     "t": 8.4
+    },
+    {
+     "text": "Tap a line — the player jumps there",
+     "t": 13.9
+    },
+    {
+     "text": "…and plays from that moment",
+     "t": 17.6
+    }
+   ],
+   "poster": "ipad/en/library.media.webp?v=de8da70d192e",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.notes",
+   "device": "ipad",
+   "title": "Write notes in the Library",
+   "area": "Library",
+   "duration": 40.5,
+   "summary": "Notes are Markdown, edited as they read: headings, lists, checkboxes (Toggle Done), links.",
+   "scenarios": [
+    "You need a quick checklist next to the files it's about.",
+    "Meeting notes should live with the project, not in another app."
+   ],
+   "steps": [
+    "+ › New Note",
+    "The first line is its title",
+    "A checklist from the bar",
+    "Return adds the next box",
+    "Done — it's in the Library, searchable"
+   ],
+   "src": "ipad/en/library.notes.mp4?v=89cfcdff97e8",
+   "moments": [
+    {
+     "text": "+ › New Note",
+     "t": 4.6
+    },
+    {
+     "text": "The first line is its title",
+     "t": 10.8
+    },
+    {
+     "text": "A checklist from the bar",
+     "t": 14.6
+    },
+    {
+     "text": "Return adds the next box",
+     "t": 18.1
+    },
+    {
+     "text": "Done — it's in the Library, searchable",
+     "t": 27.5
+    }
+   ],
+   "poster": "ipad/en/library.notes.webp?v=89cfcdff97e8",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "library.code",
+   "device": "ipad",
+   "title": "Read and edit code files",
+   "area": "Library",
+   "duration": 28.2,
+   "summary": "Code files open in an editor with highlighting, an outline, Go to Line, find & replace, tasks from TODOs and AI help.",
+   "scenarios": [
+    "A script or config file belongs with the project it runs.",
+    "You want the TODOs in a file as real tasks."
+   ],
+   "steps": [
+    "Open a code file — colored by language",
+    "The outline jumps to a function",
+    "Its to-dos…",
+    "Every TODO can become a task"
+   ],
+   "src": "ipad/en/library.code.mp4?v=709b952d8989",
+   "moments": [
+    {
+     "text": "Open a code file — colored by language",
+     "t": 4.6
+    },
+    {
+     "text": "The outline jumps to a function",
+     "t": 8.2
+    },
+    {
+     "text": "Its to-dos…",
+     "t": 14.0
+    },
+    {
+     "text": "Every TODO can become a task",
+     "t": 17.7
+    }
+   ],
+   "poster": "ipad/en/library.code.webp?v=709b952d8989",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.office",
+   "device": "ipad",
+   "title": "Open Word, PowerPoint and Excel files",
+   "area": "Library",
+   "duration": 21.8,
+   "summary": "Office and iWork files show previews and their words are searchable; Open With picks the app.",
+   "scenarios": [
+    "A colleague sends a Word document, and you only need to read it.",
+    "The plan, the budget and the deck sit in three different apps."
+   ],
+   "steps": [
+    "Double-tap a Word, Excel or PowerPoint file — Quick Look shows it"
+   ],
+   "src": "ipad/en/library.office.mp4?v=3fa8c8646c5b",
+   "moments": [
+    {
+     "text": "Double-tap a Word, Excel or PowerPoint file — Quick Look shows it",
+     "t": 4.6
+    }
+   ],
+   "poster": "ipad/en/library.office.webp?v=3fa8c8646c5b",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "library.links",
+   "device": "ipad",
+   "title": "Save a web page to read offline",
+   "area": "Library",
+   "duration": 28.5,
+   "summary": "Links show a preview; Save Reading Copy keeps the text to read offline, search and ask the AI about.",
+   "scenarios": [
+    "An article you saved might change or disappear.",
+    "You want to read a page later, offline."
+   ],
+   "steps": [
+    "A saved link",
+    "Save Reading Copy keeps the article's text",
+    "Saved — searchable, and readable offline",
+    "Read it without the page's clutter"
+   ],
+   "src": "ipad/en/library.links.mp4?v=8ef54e7b2658",
+   "moments": [
+    {
+     "text": "A saved link",
+     "t": 4.6
+    },
+    {
+     "text": "Save Reading Copy keeps the article's text",
+     "t": 8.4
+    },
+    {
+     "text": "Saved — searchable, and readable offline",
+     "t": 12.0
+    },
+    {
+     "text": "Read it without the page's clutter",
+     "t": 15.5
+    }
+   ],
+   "poster": "ipad/en/library.links.webp?v=8ef54e7b2658",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "library.lists",
+   "device": "ipad",
+   "title": "Keep shopping, packing and other lists",
+   "area": "Library",
+   "duration": 30.4,
+   "summary": "Lists with starters (Packing, Supplies Run…), categories, places (@store), due dates, Regulars, and Send to Reminders.",
+   "scenarios": [
+    "You're getting ready for an event and the list keeps growing.",
+    "Shopping for a project means a list sorted by aisle."
+   ],
+   "steps": [
+    "+ › New List",
+    "Start from a starter — its sections ready",
+    "Type items in one line — they sort themselves",
+    "Tick them off as you go"
+   ],
+   "src": "ipad/en/library.lists.mp4?v=daaddd79d759",
+   "moments": [
+    {
+     "text": "+ › New List",
+     "t": 4.6
+    },
+    {
+     "text": "Start from a starter — its sections ready",
+     "t": 10.1
+    },
+    {
+     "text": "Type items in one line — they sort themselves",
+     "t": 13.9
+    },
+    {
+     "text": "Tick them off as you go",
+     "t": 19.7
+    }
+   ],
+   "poster": "ipad/en/library.lists.webp?v=daaddd79d759",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.ai",
+   "device": "ipad",
+   "title": "Summarize or ask about a document",
+   "area": "Library",
+   "duration": 36.2,
+   "summary": "AI reads a document in parts and answers with page references; Explain a passage from the reader.",
+   "scenarios": [
+    "A 15-page paper, and you need the gist before a meeting.",
+    "You want answers that say which page they came from."
+   ],
+   "steps": [
+    "Open the paper",
+    "✨ — a summary, with the pages it came from",
+    "Ask a question — the answer cites its pages",
+    "Tap a page — the paper opens there"
+   ],
+   "src": "ipad/en/library.ai.mp4?v=ba2c1b260234",
+   "moments": [
+    {
+     "text": "Open the paper",
+     "t": 4.6
+    },
+    {
+     "text": "✨ — a summary, with the pages it came from",
+     "t": 8.4
+    },
+    {
+     "text": "Ask a question — the answer cites its pages",
+     "t": 12.7
+    },
+    {
+     "text": "Tap a page — the paper opens there",
+     "t": 16.2
+    }
+   ],
+   "poster": "ipad/en/library.ai.webp?v=ba2c1b260234",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.continue",
+   "device": "ipad",
+   "title": "Pick up where I left off reading",
+   "area": "Library",
+   "duration": 25.3,
+   "summary": "Continue Reading on Today and the Briefing reopens what you were reading or listening to, at the same place.",
+   "scenarios": [
+    "You stopped reading halfway through yesterday.",
+    "You switch devices and want to pick up where you were."
+   ],
+   "steps": [
+    "Open the Briefing",
+    "Continue Reading: where you left off",
+    "Tap it — the paper opens on that page"
+   ],
+   "src": "ipad/en/library.continue.mp4?v=1fc6820e1a8d",
+   "moments": [
+    {
+     "text": "Open the Briefing",
+     "t": 4.6
+    },
+    {
+     "text": "Continue Reading: where you left off",
+     "t": 8.1
+    },
+    {
+     "text": "Tap it — the paper opens on that page",
+     "t": 10.6
+    }
+   ],
+   "poster": "ipad/en/library.continue.webp?v=1fc6820e1a8d",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "ai.providers",
+   "device": "ipad",
+   "title": "Choose which AI answers",
+   "area": "AI",
+   "duration": 31.0,
+   "summary": "Apple Intelligence runs on this device; Ollama on your own computer; OpenAI or Anthropic with your key — CommandHQ asks your permission first, then the question leaves the device.",
+   "scenarios": [
+    "You want to know where your questions go before you ask one.",
+    "You'd rather use your own Claude or ChatGPT key."
+   ],
+   "steps": [
+    "Open Settings",
+    "Settings › AI Assistant",
+    "Apple Intelligence, Claude or OpenAI",
+    "An outside AI asks your permission first"
+   ],
+   "src": "ipad/en/ai.providers.mp4?v=d27882bf22f8",
+   "moments": [
+    {
+     "text": "Open Settings",
+     "t": 4.6
+    },
+    {
+     "text": "Settings › AI Assistant",
+     "t": 8.2
+    },
+    {
+     "text": "Apple Intelligence, Claude or OpenAI",
+     "t": 18.0
+    },
+    {
+     "text": "An outside AI asks your permission first",
+     "t": 21.5
+    }
+   ],
+   "poster": "ipad/en/ai.providers.webp?v=d27882bf22f8",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "ai.briefingParagraph",
+   "device": "ipad",
+   "title": "Have AI write the Briefing paragraph",
+   "area": "AI",
+   "duration": 35.9,
+   "summary": "CommandHQ writes the Daily Briefing's paragraph itself. With this switch on, the AI you chose rewords it sentence by sentence; CommandHQ checks each sentence against your data and keeps its own where one fails. With an AI outside this device, the Briefing's facts leave the device — CommandHQ asks you first. Needs CommandHQ Pro.",
+   "scenarios": [
+    "You'd like the Briefing to read like a person wrote it.",
+    "You want to know what leaves your device before you switch it on."
+   ],
+   "steps": [
+    "Open Settings",
+    "Settings › AI Assistant",
+    "Daily Briefing",
+    "Briefing paragraph with AI — off until you turn it on",
+    "Each sentence is checked against your data"
+   ],
+   "src": "ipad/en/ai.briefingParagraph.mp4?v=2e490c3e306b",
+   "moments": [
+    {
+     "text": "Open Settings",
+     "t": 4.6
+    },
+    {
+     "text": "Settings › AI Assistant",
+     "t": 8.1
+    },
+    {
+     "text": "Daily Briefing",
+     "t": 17.8
+    },
+    {
+     "text": "Briefing paragraph with AI — off until you turn it on",
+     "t": 21.9
+    },
+    {
+     "text": "Each sentence is checked against your data",
+     "t": 25.4
+    }
+   ],
+   "poster": "ipad/en/ai.briefingParagraph.webp?v=2e490c3e306b",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "ai.conversations",
+   "device": "ipad",
+   "title": "Find, rename or sync my AI conversations",
+   "area": "AI",
+   "duration": 18.7,
+   "summary": "Conversations are kept on this device; turn on AI on Your Devices to sync them.",
+   "scenarios": [
+    "You asked the AI something last week and want the answer again.",
+    "Old chats pile up and need a tidy-up."
+   ],
+   "steps": [
+    "Conversations — every chat, newest first",
+    "Search, rename or delete — kept on this device"
+   ],
+   "src": "ipad/en/ai.conversations.mp4?v=0056c16af5c1",
+   "moments": [
+    {
+     "text": "Conversations — every chat, newest first",
+     "t": 4.6
+    },
+    {
+     "text": "Search, rename or delete — kept on this device",
+     "t": 8.2
+    }
+   ],
+   "poster": "ipad/en/ai.conversations.webp?v=0056c16af5c1",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "ai.guide",
+   "device": "ipad",
+   "title": "Ask how to do something in the app",
+   "area": "AI",
+   "duration": 34.2,
+   "summary": "Ask how to do anything right in the AI chat — typed or spoken. The answer shows this device's steps and buttons that take you there; The Guide lists every entry. It works on every plan, even without an AI.",
+   "scenarios": [
+    "You know the app can do something, but not where it lives.",
+    "You'd rather ask than hunt through menus."
+   ],
+   "steps": [
+    "Settings › Ask CommandHQ…",
+    "Ask how to do something",
+    "The steps for this device — and buttons that take you there",
+    "📖 The Guide: every entry, area by area"
+   ],
+   "src": "ipad/en/ai.guide.mp4?v=e65517b65f5e",
+   "moments": [
+    {
+     "text": "Settings › Ask CommandHQ…",
+     "t": 4.6
+    },
+    {
+     "text": "Ask how to do something",
+     "t": 9.4
+    },
+    {
+     "text": "The steps for this device — and buttons that take you there",
+     "t": 16.7
+    },
+    {
+     "text": "📖 The Guide: every entry, area by area",
+     "t": 20.2
+    }
+   ],
+   "poster": "ipad/en/ai.guide.webp?v=e65517b65f5e",
+   "published": "2026-12-25"
+  },
+  {
    "id": "start.tour",
    "device": "mac",
    "title": "Take the guided tour",
    "area": "Getting Started",
-   "duration": 26.1,
+   "duration": 26.7,
    "summary": "A six-step tour points at the main places: the Portfolio, the Calendar, the Canvas, Live Notes, the Library and where to ask.",
    "scenarios": [
     "You're new and want a quick look at where everything lives.",
@@ -6907,7 +9897,7 @@
     "Each step points at one place — Next moves on",
     "A step can take you there — here, the Calendar"
    ],
-   "src": "mac/en/start.tour.mp4?v=783b61365fd9",
+   "src": "mac/en/start.tour.mp4?v=5a37f9d6fc3e",
    "moments": [
     {
      "text": "Help › Restart Guided Tour",
@@ -6915,15 +9905,15 @@
     },
     {
      "text": "Each step points at one place — Next moves on",
-     "t": 11.9
+     "t": 12.4
     },
     {
      "text": "A step can take you there — here, the Calendar",
-     "t": 15.5
+     "t": 16.0
     }
    ],
-   "poster": "mac/en/start.tour.webp?v=783b61365fd9",
-   "published": "2026-11-17"
+   "poster": "mac/en/start.tour.webp?v=5a37f9d6fc3e",
+   "published": "2026-12-24"
   },
   {
    "id": "start.sample",
@@ -7075,6 +10065,84 @@
    ],
    "poster": "mac/en/projects.views.webp?v=785432a35b8c",
    "published": "2026-11-17"
+  },
+  {
+   "id": "projects.archive",
+   "device": "mac",
+   "title": "Archive or restore a project",
+   "area": "Projects",
+   "duration": 37.1,
+   "summary": "Archived projects leave the lists but keep everything; restore one any time. Deleted projects go to the Trash for 30 days.",
+   "scenarios": [
+    "A project is finished — you want it out of the way, not gone.",
+    "An old project comes back and you need everything it had."
+   ],
+   "steps": [
+    "Right-click a project in the sidebar",
+    "Archive Project… — out of the way, nothing deleted",
+    "Archived — everything is still here",
+    "Right-click › Restore Project",
+    "Back in the sidebar, as it was"
+   ],
+   "src": "mac/en/projects.archive.mp4?v=16826a5a4a10",
+   "moments": [
+    {
+     "text": "Right-click a project in the sidebar",
+     "t": 4.6
+    },
+    {
+     "text": "Archive Project… — out of the way, nothing deleted",
+     "t": 8.2
+    },
+    {
+     "text": "Archived — everything is still here",
+     "t": 16.9
+    },
+    {
+     "text": "Right-click › Restore Project",
+     "t": 20.5
+    },
+    {
+     "text": "Back in the sidebar, as it was",
+     "t": 27.6
+    }
+   ],
+   "poster": "mac/en/projects.archive.webp?v=16826a5a4a10",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "projects.export",
+   "device": "mac",
+   "title": "Export a project as a report or a spreadsheet",
+   "area": "Projects",
+   "duration": 24.8,
+   "summary": "Export a project as a PDF report or a CSV of its tasks.",
+   "scenarios": [
+    "A client asks where the project stands.",
+    "You want the whole task list in a spreadsheet."
+   ],
+   "steps": [
+    "Import & Export in the toolbar",
+    "Export as CSV — every task as a spreadsheet row",
+    "Export as PDF — the whole project as a report"
+   ],
+   "src": "mac/en/projects.export.mp4?v=9e73fa5cdae0",
+   "moments": [
+    {
+     "text": "Import & Export in the toolbar",
+     "t": 4.6
+    },
+    {
+     "text": "Export as CSV — every task as a spreadsheet row",
+     "t": 8.1
+    },
+    {
+     "text": "Export as PDF — the whole project as a report",
+     "t": 11.6
+    }
+   ],
+   "poster": "mac/en/projects.export.webp?v=9e73fa5cdae0",
+   "published": "2026-12-25"
   },
   {
    "id": "tasks.add",
@@ -8139,6 +11207,50 @@
    "published": "2026-11-17"
   },
   {
+   "id": "plan.timesheet",
+   "device": "mac",
+   "title": "See where the time went",
+   "area": "Planning and Time",
+   "duration": 28.6,
+   "summary": "Time shows the hours per project and task; mark time billable and export it.",
+   "scenarios": [
+    "A client asks how many hours went into the project.",
+    "You want to know where this week's time went."
+   ],
+   "steps": [
+    "The Time view (⌘4) — every project",
+    "Week or month",
+    "This week: three projects, by day and by task",
+    "By day and by task…",
+    "…and when you work"
+   ],
+   "src": "mac/en/plan.timesheet.mp4?v=9d8cb879c7b9",
+   "moments": [
+    {
+     "text": "The Time view (⌘4) — every project",
+     "t": 4.6
+    },
+    {
+     "text": "Week or month",
+     "t": 7.7
+    },
+    {
+     "text": "This week: three projects, by day and by task",
+     "t": 11.2
+    },
+    {
+     "text": "By day and by task…",
+     "t": 14.7
+    },
+    {
+     "text": "…and when you work",
+     "t": 19.1
+    }
+   ],
+   "poster": "mac/en/plan.timesheet.webp?v=9d8cb879c7b9",
+   "published": "2026-12-25"
+  },
+  {
    "id": "plan.replan",
    "device": "mac",
    "title": "Replan my week",
@@ -8241,7 +11353,7 @@
    "device": "mac",
    "title": "See all my projects at once",
    "area": "Portfolio and Views",
-   "duration": 29.1,
+   "duration": 28.9,
    "summary": "The Portfolio shows every project's health, forecast and next milestone; switch to Tasks, Kanban, Gantt or Roadmap.",
    "scenarios": [
     "You run several projects and want them all on one screen.",
@@ -8254,7 +11366,7 @@
     "…Gantt…",
     "…and Time"
    ],
-   "src": "mac/en/views.portfolio.mp4?v=ba9553f5a2c2",
+   "src": "mac/en/views.portfolio.mp4?v=240caea2ec9c",
    "moments": [
     {
      "text": "Click Portfolio",
@@ -8274,11 +11386,11 @@
     },
     {
      "text": "…and Time",
-     "t": 18.4
+     "t": 18.3
     }
    ],
-   "poster": "mac/en/views.portfolio.webp?v=ba9553f5a2c2",
-   "published": "2026-11-17"
+   "poster": "mac/en/views.portfolio.webp?v=240caea2ec9c",
+   "published": "2026-12-24"
   },
   {
    "id": "views.kanban",
@@ -8338,6 +11450,128 @@
    ],
    "poster": "mac/en/views.kanban.webp?v=2ab8583b6770",
    "published": "2026-11-17"
+  },
+  {
+   "id": "views.gantt",
+   "device": "mac",
+   "title": "See a timeline (Gantt chart)",
+   "area": "Portfolio and Views",
+   "duration": 26.2,
+   "summary": "The Gantt chart draws tasks and milestones on a timeline, with dependency arrows; drag a bar to reschedule. Per project or across every project.",
+   "scenarios": [
+    "You want to see every project's dates on one timeline.",
+    "A task slipped — you need to move it and see what else moves."
+   ],
+   "steps": [
+    "A project's Gantt (⌘3)",
+    "Dates, dependencies and today's line",
+    "Drag a bar to reschedule",
+    "New dates — the plan updates everywhere"
+   ],
+   "src": "mac/en/views.gantt.mp4?v=b745f5c25a61",
+   "moments": [
+    {
+     "text": "A project's Gantt (⌘3)",
+     "t": 4.6
+    },
+    {
+     "text": "Dates, dependencies and today's line",
+     "t": 8.0
+    },
+    {
+     "text": "Drag a bar to reschedule",
+     "t": 11.5
+    },
+    {
+     "text": "New dates — the plan updates everywhere",
+     "t": 15.7
+    }
+   ],
+   "poster": "mac/en/views.gantt.webp?v=b745f5c25a61",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "views.plan",
+   "device": "mac",
+   "title": "Save a plan and see what slipped",
+   "area": "Portfolio and Views",
+   "duration": 37.2,
+   "summary": "Save today's dates as the plan; later the Gantt shows plan bars and how many tasks are behind.",
+   "scenarios": [
+    "You agreed dates with someone and want to see later what slipped.",
+    "A deadline moved — you want the original plan to compare."
+   ],
+   "steps": [
+    "Plan › Save Current Plan",
+    "…today's dates are kept",
+    "Later, a task slips…",
+    "…Plan › Show Plan Bars",
+    "…Plan › Show Plan Bars — on since Save",
+    "The saved plan shows what moved"
+   ],
+   "src": "mac/en/views.plan.mp4?v=6c1f255afc24",
+   "moments": [
+    {
+     "text": "Plan › Save Current Plan",
+     "t": 4.6
+    },
+    {
+     "text": "…today's dates are kept",
+     "t": 8.1
+    },
+    {
+     "text": "Later, a task slips…",
+     "t": 13.5
+    },
+    {
+     "text": "…Plan › Show Plan Bars",
+     "t": 17.9
+    },
+    {
+     "text": "…Plan › Show Plan Bars — on since Save",
+     "t": 21.4
+    },
+    {
+     "text": "The saved plan shows what moved",
+     "t": 24.9
+    }
+   ],
+   "poster": "mac/en/views.plan.webp?v=6c1f255afc24",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "views.roadmap",
+   "device": "mac",
+   "title": "See milestones on a roadmap",
+   "area": "Portfolio and Views",
+   "duration": 23.3,
+   "summary": "The Roadmap puts every project's milestones on one timeline.",
+   "scenarios": [
+    "You want every project's milestones side by side.",
+    "Someone asks what's coming up next month."
+   ],
+   "steps": [
+    "Click Roadmap — each project's milestones on one line",
+    "Click a milestone…",
+    "…its date and tasks, and Mark Completed"
+   ],
+   "src": "mac/en/views.roadmap.mp4?v=def2dab99fc5",
+   "moments": [
+    {
+     "text": "Click Roadmap — each project's milestones on one line",
+     "t": 4.6
+    },
+    {
+     "text": "Click a milestone…",
+     "t": 8.3
+    },
+    {
+     "text": "…its date and tasks, and Mark Completed",
+     "t": 12.8
+    }
+   ],
+   "poster": "mac/en/views.roadmap.webp?v=def2dab99fc5",
+   "published": "2026-12-25"
   },
   {
    "id": "canvas.new",
@@ -8435,6 +11669,79 @@
    ],
    "poster": "mac/en/canvas.add.webp?v=7d5f21573e20",
    "published": "2026-11-17"
+  },
+  {
+   "id": "canvas.ink",
+   "device": "mac",
+   "title": "Write by hand and turn it into text",
+   "area": "Canvas",
+   "duration": 28.9,
+   "summary": "Write with Apple Pencil or your finger; the Ink to Text pen turns handwriting into typed text as you write, or later with Convert to Text.",
+   "scenarios": [
+    "You jotted a note by hand during a call and need it as text.",
+    "Handwriting is quick, but typed words can be searched and copied."
+   ],
+   "steps": [
+    "A note written by hand on the board",
+    "Right-click an empty spot › Select All",
+    "Convert to Text",
+    "Typed words, right where the ink was"
+   ],
+   "src": "mac/en/canvas.ink.mp4?v=10859d2ccc48",
+   "moments": [
+    {
+     "text": "A note written by hand on the board",
+     "t": 4.6
+    },
+    {
+     "text": "Right-click an empty spot › Select All",
+     "t": 8.1
+    },
+    {
+     "text": "Convert to Text",
+     "t": 14.7
+    },
+    {
+     "text": "Typed words, right where the ink was",
+     "t": 18.4
+    }
+   ],
+   "poster": "mac/en/canvas.ink.webp?v=10859d2ccc48",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "canvas.noteBlock",
+   "device": "mac",
+   "title": "Take notes in a note block",
+   "area": "Canvas",
+   "duration": 27.1,
+   "summary": "A note block is a page on the board: type or write, tick checkboxes, pick ruled or Cornell paper.",
+   "scenarios": [
+    "Meeting notes belong next to the plan they change.",
+    "You want a page you can type in, not a scatter of stickies."
+   ],
+   "steps": [
+    "Note Block in the canvas bar — a page on the board",
+    "Type — checkboxes, lists, a heading",
+    "A page of notes on the board"
+   ],
+   "src": "mac/en/canvas.noteBlock.mp4?v=14388947c074",
+   "moments": [
+    {
+     "text": "Note Block in the canvas bar — a page on the board",
+     "t": 4.6
+    },
+    {
+     "text": "Type — checkboxes, lists, a heading",
+     "t": 8.3
+    },
+    {
+     "text": "A page of notes on the board",
+     "t": 14.7
+    }
+   ],
+   "poster": "mac/en/canvas.noteBlock.webp?v=14388947c074",
+   "published": "2026-12-25"
   },
   {
    "id": "canvas.present",
@@ -8546,6 +11853,186 @@
    "published": "2026-11-17"
   },
   {
+   "id": "live.after",
+   "device": "mac",
+   "title": "Summarize a recording, list its key terms or make tasks",
+   "area": "Live Notes",
+   "duration": 46.2,
+   "summary": "After a recording, ✨ After the Session writes a Summary, Key Terms, a Mind Map, or Action Items → Tasks from its words.",
+   "scenarios": [
+    "The meeting's over and you need what was decided, not the whole recording.",
+    "Action items from a call should become tasks right away."
+   ],
+   "steps": [
+    "Open a recorded meeting",
+    "✨ After the Session",
+    "Action Items → Tasks",
+    "Who does what, by when — proposed as tasks",
+    "Add them to the project",
+    "Summary — a few sentences on the whole meeting",
+    "…written under the transcript"
+   ],
+   "src": "mac/en/live.after.mp4?v=4cb74224178b",
+   "moments": [
+    {
+     "text": "Open a recorded meeting",
+     "t": 4.6
+    },
+    {
+     "text": "✨ After the Session",
+     "t": 8.1
+    },
+    {
+     "text": "Action Items → Tasks",
+     "t": 11.6
+    },
+    {
+     "text": "Who does what, by when — proposed as tasks",
+     "t": 15.2
+    },
+    {
+     "text": "Add them to the project",
+     "t": 17.7
+    },
+    {
+     "text": "✨ After the Session",
+     "t": 21.4
+    },
+    {
+     "text": "Summary — a few sentences on the whole meeting",
+     "t": 24.9
+    },
+    {
+     "text": "…written under the transcript",
+     "t": 32.1
+    }
+   ],
+   "poster": "mac/en/live.after.webp?v=4cb74224178b",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.trim",
+   "device": "mac",
+   "title": "Cut long silences out of a recording",
+   "area": "Live Notes",
+   "duration": 32.0,
+   "summary": "Trim Silence finds long stretches with nobody talking and cuts them; Undo Trim puts them back for 30 days.",
+   "scenarios": [
+    "The recorder kept running long after everyone left the call.",
+    "Minutes of silence make a recording slow to listen back to."
+   ],
+   "steps": [
+    "Open a recording with the mic left running",
+    "✨ After the Session › Trim Silence…",
+    "It finds the long silence…",
+    "…Trim cuts it — Undo Trim puts it back"
+   ],
+   "src": "mac/en/live.trim.mp4?v=7d6889fb2405",
+   "moments": [
+    {
+     "text": "Open a recording with the mic left running",
+     "t": 4.6
+    },
+    {
+     "text": "✨ After the Session › Trim Silence…",
+     "t": 8.1
+    },
+    {
+     "text": "It finds the long silence…",
+     "t": 16.2
+    },
+    {
+     "text": "…Trim cuts it — Undo Trim puts it back",
+     "t": 18.7
+    }
+   ],
+   "poster": "mac/en/live.trim.webp?v=7d6889fb2405",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.fromRecording",
+   "device": "mac",
+   "title": "Take notes on a recording or video I already have",
+   "area": "Live Notes",
+   "duration": 25.0,
+   "summary": "From a Recording puts a recording or video from the Library beside a note page; notes keep the player's moment.",
+   "scenarios": [
+    "You recorded a lecture and want notes tied to it.",
+    "A recording in the Library deserves its own page."
+   ],
+   "steps": [
+    "Right-click a recording",
+    "Take Notes on a Canvas",
+    "Pick the project",
+    "Its transcript beside a page for your notes"
+   ],
+   "src": "mac/en/live.fromRecording.mp4?v=30935c6d526a",
+   "moments": [
+    {
+     "text": "Right-click a recording",
+     "t": 4.6
+    },
+    {
+     "text": "Take Notes on a Canvas",
+     "t": 8.1
+    },
+    {
+     "text": "Pick the project",
+     "t": 11.9
+    },
+    {
+     "text": "Its transcript beside a page for your notes",
+     "t": 15.5
+    }
+   ],
+   "poster": "mac/en/live.fromRecording.webp?v=30935c6d526a",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.add",
+   "device": "mac",
+   "title": "Add files, links and pictures to the Library",
+   "area": "Library",
+   "duration": 31.3,
+   "summary": "The Library keeps every file, picture, recording, video, link, note and list in one place, pinned to projects.",
+   "scenarios": [
+    "Links, files and pictures for a project end up scattered across apps.",
+    "You found a page you'll need again next week."
+   ],
+   "steps": [
+    "Open the Library (⇧⌘L)",
+    "+ — files, a link or a note",
+    "Add Link…",
+    "Paste or type the address — Return adds it",
+    "It's in the Library with everything else"
+   ],
+   "src": "mac/en/library.add.mp4?v=496c843702ce",
+   "moments": [
+    {
+     "text": "Open the Library (⇧⌘L)",
+     "t": 4.6
+    },
+    {
+     "text": "+ — files, a link or a note",
+     "t": 8.4
+    },
+    {
+     "text": "Add Link…",
+     "t": 11.9
+    },
+    {
+     "text": "Paste or type the address — Return adds it",
+     "t": 15.6
+    },
+    {
+     "text": "It's in the Library with everything else",
+     "t": 21.8
+    }
+   ],
+   "poster": "mac/en/library.add.webp?v=496c843702ce",
+   "published": "2026-12-24"
+  },
+  {
    "id": "library.read",
    "device": "mac",
    "title": "Read and highlight a PDF",
@@ -8625,6 +12112,133 @@
    "published": "2026-11-17"
   },
   {
+   "id": "ai.scaffold",
+   "device": "mac",
+   "title": "Draft a project with AI",
+   "area": "AI",
+   "duration": 37.7,
+   "summary": "Describe a project in a sentence; AI drafts its tasks and milestones for you to edit before creating.",
+   "scenarios": [
+    "You know what the project is, but not yet its steps.",
+    "A blank project is slow to fill in by hand."
+   ],
+   "steps": [
+    "New Project › Describe with AI",
+    "Say what it is, in your own words",
+    "Generate Plan — AI drafts it",
+    "A draft to review — milestones first",
+    "…then the tasks, each with a priority and a date",
+    "Create Project — nothing is added before you say so",
+    "The project, with its milestones and tasks"
+   ],
+   "src": "mac/en/ai.scaffold.mp4?v=dea3a771dbb9",
+   "moments": [
+    {
+     "text": "New Project › Describe with AI",
+     "t": 4.6
+    },
+    {
+     "text": "Say what it is, in your own words",
+     "t": 11.2
+    },
+    {
+     "text": "Generate Plan — AI drafts it",
+     "t": 16.2
+    },
+    {
+     "text": "A draft to review — milestones first",
+     "t": 18.9
+    },
+    {
+     "text": "…then the tasks, each with a priority and a date",
+     "t": 21.1
+    },
+    {
+     "text": "Create Project — nothing is added before you say so",
+     "t": 23.6
+    },
+    {
+     "text": "The project, with its milestones and tasks",
+     "t": 27.2
+    }
+   ],
+   "poster": "mac/en/ai.scaffold.webp?v=dea3a771dbb9",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "nav.palette",
+   "device": "mac",
+   "title": "Find any command quickly",
+   "area": "Search and Navigation",
+   "duration": 28.6,
+   "summary": "The Command Palette (⌘K) finds any view, command or project by typing.",
+   "scenarios": [
+    "You know what you want to do, not which menu it's in.",
+    "Your hands are already on the keyboard."
+   ],
+   "steps": [
+    "⌘K — the command palette",
+    "Type a few letters",
+    "Commands, projects and views — Return opens the first",
+    "There"
+   ],
+   "src": "mac/en/nav.palette.mp4?v=e706e16848e4",
+   "moments": [
+    {
+     "text": "⌘K — the command palette",
+     "t": 4.6
+    },
+    {
+     "text": "Type a few letters",
+     "t": 8.0
+    },
+    {
+     "text": "Commands, projects and views — Return opens the first",
+     "t": 12.6
+    },
+    {
+     "text": "There",
+     "t": 19.1
+    }
+   ],
+   "poster": "mac/en/nav.palette.webp?v=e706e16848e4",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "nav.search",
+   "device": "mac",
+   "title": "Search everything",
+   "area": "Search and Navigation",
+   "duration": 21.9,
+   "summary": "Search finds projects, tasks, milestones, canvases and Library items.",
+   "scenarios": [
+    "You remember a word from a task, not which project it's in.",
+    "Tasks, milestones and notes, all searched at once."
+   ],
+   "steps": [
+    "🔍 Search (⌘F)",
+    "Type a word",
+    "Every project at once"
+   ],
+   "src": "mac/en/nav.search.mp4?v=e874f0aed214",
+   "moments": [
+    {
+     "text": "🔍 Search (⌘F)",
+     "t": 4.6
+    },
+    {
+     "text": "Type a word",
+     "t": 7.5
+    },
+    {
+     "text": "Every project at once",
+     "t": 11.3
+    }
+   ],
+   "poster": "mac/en/nav.search.webp?v=e874f0aed214",
+   "published": "2026-12-25"
+  },
+  {
    "id": "start.standalone",
    "device": "mac",
    "title": "Use CommandHQ on just one device",
@@ -8701,7 +12315,7 @@
    "device": "mac",
    "title": "See the welcome screens again",
    "area": "Getting Started",
-   "duration": 22.4,
+   "duration": 22.8,
    "summary": "The welcome pages show what CommandHQ can do, turn on iCloud Sync for your other devices, and offer the guided tour or a playbook to start from.",
    "scenarios": [
     "You clicked through the welcome too fast and want to read it.",
@@ -8711,19 +12325,19 @@
     "Help › Welcome to CommandHQ…",
     "Continue — next, see what may slip"
    ],
-   "src": "mac/en/start.welcome.mp4?v=4c7be1c8a405",
+   "src": "mac/en/start.welcome.mp4?v=be4609afcb91",
    "moments": [
     {
      "text": "Help › Welcome to CommandHQ…",
      "t": 4.6
     },
     {
-     "text": "Continue — next it asks what brings you here",
-     "t": 11.7
+     "text": "Continue — next, see what may slip",
+     "t": 12.2
     }
    ],
-   "poster": "mac/en/start.welcome.webp?v=4c7be1c8a405",
-   "published": "2026-11-17"
+   "poster": "mac/en/start.welcome.webp?v=be4609afcb91",
+   "published": "2026-12-24"
   },
   {
    "id": "projects.alias",
@@ -8772,6 +12386,188 @@
    ],
    "poster": "mac/en/projects.alias.webp?v=b6ac1e069f89",
    "published": "2026-11-17"
+  },
+  {
+   "id": "projects.goals",
+   "device": "mac",
+   "title": "Group projects under a goal",
+   "area": "Projects",
+   "duration": 39.1,
+   "summary": "A goal gathers several projects under one outcome and shows how they're doing together.",
+   "scenarios": [
+    "Several projects serve one outcome and you want to watch them together.",
+    "You care whether the goal is on track, not only each project."
+   ],
+   "steps": [
+    "Portfolio › Goals",
+    "New Goal",
+    "Name the outcome",
+    "Switch on the projects that serve it",
+    "Add Goal",
+    "From now on the goal follows its projects"
+   ],
+   "src": "mac/en/projects.goals.mp4?v=884c9de99ae4",
+   "moments": [
+    {
+     "text": "Portfolio › Goals",
+     "t": 4.6
+    },
+    {
+     "text": "New Goal",
+     "t": 10.9
+    },
+    {
+     "text": "Name the outcome",
+     "t": 15.2
+    },
+    {
+     "text": "Switch on the projects that serve it",
+     "t": 19.2
+    },
+    {
+     "text": "Add Goal",
+     "t": 24.8
+    },
+    {
+     "text": "From now on the goal follows its projects",
+     "t": 28.6
+    }
+   ],
+   "poster": "mac/en/projects.goals.webp?v=884c9de99ae4",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "plan.year",
+   "device": "mac",
+   "title": "Plan your year",
+   "area": "Projects",
+   "duration": 46.3,
+   "summary": "Write up to three goals for the year and the dates you already know. The goals go to Goals, each date becomes a milestone, and the Roadmap shows the whole year.",
+   "scenarios": [
+    "A new year starts and you want its goals and key dates in one place.",
+    "You know a few dates already and want to see the year around them."
+   ],
+   "steps": [
+    "Portfolio › Goals",
+    "Plan Your Year…",
+    "Up to three goals for the year",
+    "Dates you already know — each becomes a milestone",
+    "Create — the Roadmap shows your year"
+   ],
+   "src": "mac/en/plan.year.mp4?v=6261945e35d3",
+   "moments": [
+    {
+     "text": "Portfolio › Goals",
+     "t": 4.6
+    },
+    {
+     "text": "Plan Your Year…",
+     "t": 11.0
+    },
+    {
+     "text": "Up to three goals for the year",
+     "t": 15.1
+    },
+    {
+     "text": "Dates you already know — each becomes a milestone",
+     "t": 28.0
+    },
+    {
+     "text": "Create — the Roadmap shows your year",
+     "t": 32.1
+    }
+   ],
+   "poster": "mac/en/plan.year.webp?v=6261945e35d3",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "projects.health",
+   "device": "mac",
+   "title": "Understand a project's health and forecast",
+   "area": "Projects",
+   "duration": 25.6,
+   "summary": "Each project card shows its health (On Track, Watch, At Risk, Critical), its finish rate in tasks per week and a projected finish.",
+   "scenarios": [
+    "You run several projects and want to know which one needs you today.",
+    "Someone asks when it will be done — you want an answer from your real pace."
+   ],
+   "steps": [
+    "Each card says how the project is doing",
+    "At Risk — this one needs you",
+    "A projected finish, from the pace you really work at",
+    "Tasks per week, and whether you are speeding up"
+   ],
+   "src": "mac/en/projects.health.mp4?v=6e8f4c51b747",
+   "moments": [
+    {
+     "text": "Each card says how the project is doing",
+     "t": 4.6
+    },
+    {
+     "text": "At Risk — this one needs you",
+     "t": 8.1
+    },
+    {
+     "text": "A projected finish, from the pace you really work at",
+     "t": 11.6
+    },
+    {
+     "text": "Tasks per week, and whether you are speeding up",
+     "t": 15.1
+    }
+   ],
+   "poster": "mac/en/projects.health.webp?v=6e8f4c51b747",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "projects.report",
+   "device": "mac",
+   "title": "Share a status report, a retro or an AI-drafted update",
+   "area": "Projects",
+   "duration": 33.8,
+   "summary": "A status report and a retrospective come straight from the project's tasks, milestones and tracked time. AI can also draft a stakeholder update from the same report; you edit it before sending.",
+   "scenarios": [
+    "A client asks where the project stands.",
+    "The project is done — what did it teach you?",
+    "You owe everyone an update email."
+   ],
+   "steps": [
+    "Import & Export › the reports",
+    "Status Report — one page to send: health, forecast, milestones",
+    "Retrospective… — what the project says about itself",
+    "Estimates against the time you tracked",
+    "Where the hours went",
+    "Done"
+   ],
+   "src": "mac/en/projects.report.mp4?v=ca596e3d005f",
+   "moments": [
+    {
+     "text": "Import & Export › the reports",
+     "t": 5.5
+    },
+    {
+     "text": "Status Report — one page to send: health, forecast, milestones",
+     "t": 9.0
+    },
+    {
+     "text": "Retrospective… — what the project says about itself",
+     "t": 12.5
+    },
+    {
+     "text": "Estimates against the time you tracked",
+     "t": 16.2
+    },
+    {
+     "text": "Where the hours went",
+     "t": 19.7
+    },
+    {
+     "text": "Done",
+     "t": 23.2
+    }
+   ],
+   "poster": "mac/en/projects.report.webp?v=ca596e3d005f",
+   "published": "2026-12-25"
   },
   {
    "id": "projects.duplicate",
@@ -9005,6 +12801,50 @@
    "published": "2026-11-17"
   },
   {
+   "id": "tasks.complete",
+   "device": "mac",
+   "title": "Complete a task, and undo it",
+   "area": "Tasks",
+   "duration": 33.2,
+   "summary": "Tap the circle to complete a task; Undo (⌘Z on the Mac, shake or the toast on iOS) brings it back.",
+   "scenarios": [
+    "A task is done — tick it off and see the list get shorter.",
+    "You ticked the wrong one and want it back."
+   ],
+   "steps": [
+    "In a project, go down to its tasks",
+    "Click the circle — In Progress",
+    "Click again — Done",
+    "⌘Z undoes it",
+    "Back, as it was"
+   ],
+   "src": "mac/en/tasks.complete.mp4?v=46dd3b5abb16",
+   "moments": [
+    {
+     "text": "In a project, go down to its tasks",
+     "t": 4.6
+    },
+    {
+     "text": "Click the circle — In Progress",
+     "t": 8.4
+    },
+    {
+     "text": "Click again — Done",
+     "t": 14.3
+    },
+    {
+     "text": "⌘Z undoes it",
+     "t": 20.2
+    },
+    {
+     "text": "Back, as it was",
+     "t": 22.7
+    }
+   ],
+   "poster": "mac/en/tasks.complete.webp?v=46dd3b5abb16",
+   "published": "2026-12-25"
+  },
+  {
    "id": "plan.weekly",
    "device": "mac",
    "title": "Read the Weekly Digest or do a Weekly Review",
@@ -9037,6 +12877,65 @@
    ],
    "poster": "mac/en/plan.weekly.webp?v=ccd3f36cc56b",
    "published": "2026-11-17"
+  },
+  {
+   "id": "views.milestones",
+   "device": "mac",
+   "title": "Add and complete milestones",
+   "area": "Portfolio and Views",
+   "duration": 40.3,
+   "summary": "Milestones mark the key dates of a project; they show on the Roadmap and the Gantt.",
+   "scenarios": [
+    "A project has moments that matter — a beta, a launch, a deadline.",
+    "You reached one and want to mark it done."
+   ],
+   "steps": [
+    "In a project, go down to Milestones",
+    "Click Add Milestone",
+    "Name it…",
+    "…and give it a date",
+    "Add",
+    "It joins the project's milestones",
+    "Reached one? Click its flag",
+    "Done — the milestone is completed"
+   ],
+   "src": "mac/en/views.milestones.mp4?v=9ce02f16e790",
+   "moments": [
+    {
+     "text": "In a project, go down to Milestones",
+     "t": 4.6
+    },
+    {
+     "text": "Click Add Milestone",
+     "t": 8.0
+    },
+    {
+     "text": "Name it…",
+     "t": 11.6
+    },
+    {
+     "text": "…and give it a date",
+     "t": 15.5
+    },
+    {
+     "text": "Add",
+     "t": 19.0
+    },
+    {
+     "text": "It joins the project's milestones",
+     "t": 22.7
+    },
+    {
+     "text": "Reached one? Click its flag",
+     "t": 26.2
+    },
+    {
+     "text": "Done — the milestone is completed",
+     "t": 29.8
+    }
+   ],
+   "poster": "mac/en/views.milestones.webp?v=9ce02f16e790",
+   "published": "2026-12-25"
   },
   {
    "id": "views.displayFilter",
@@ -9205,6 +13104,84 @@
    "published": "2026-11-17"
   },
   {
+   "id": "canvas.fromText",
+   "device": "mac",
+   "title": "Turn text into a mind map",
+   "area": "Canvas",
+   "duration": 30.4,
+   "summary": "Paste an outline or notes; AI (or the outline itself) turns them into a mind map.",
+   "scenarios": [
+    "Your plan is a bulleted list in a note, and you want to see its shape.",
+    "An agenda turns into a map you can rearrange."
+   ],
+   "steps": [
+    "New Canvas › From Text",
+    "Paste notes or an agenda — a list is laid out as written",
+    "Create Mind Map",
+    "Each line becomes a branch"
+   ],
+   "src": "mac/en/canvas.fromText.mp4?v=73a4b0393509",
+   "moments": [
+    {
+     "text": "New Canvas › From Text",
+     "t": 4.6
+    },
+    {
+     "text": "Paste notes or an agenda — a list is laid out as written",
+     "t": 13.6
+    },
+    {
+     "text": "Create Mind Map",
+     "t": 17.1
+    },
+    {
+     "text": "Each line becomes a branch",
+     "t": 20.9
+    }
+   ],
+   "poster": "mac/en/canvas.fromText.webp?v=73a4b0393509",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "canvas.summarizeNotes",
+   "device": "mac",
+   "title": "Summarize a note block",
+   "area": "Canvas",
+   "duration": 27.0,
+   "summary": "A note block's ✨ Summarize Notes writes a short summary beside it.",
+   "scenarios": [
+    "A page of call notes, and five minutes before the next meeting.",
+    "You want the gist of a long note block at a glance."
+   ],
+   "steps": [
+    "Click the note block",
+    "✨ Summarize Notes",
+    "A few sentences on what the block says…",
+    "…in a block beside it"
+   ],
+   "src": "mac/en/canvas.summarizeNotes.mp4?v=2d294ea810ea",
+   "moments": [
+    {
+     "text": "Click the note block",
+     "t": 4.6
+    },
+    {
+     "text": "✨ Summarize Notes",
+     "t": 8.1
+    },
+    {
+     "text": "A few sentences on what the block says…",
+     "t": 11.9
+    },
+    {
+     "text": "…in a block beside it",
+     "t": 14.4
+    }
+   ],
+   "poster": "mac/en/canvas.summarizeNotes.webp?v=2d294ea810ea",
+   "published": "2026-12-25"
+  },
+  {
    "id": "canvas.background",
    "device": "mac",
    "title": "Change a canvas's background",
@@ -9298,6 +13275,50 @@
    "published": "2026-11-17"
   },
   {
+   "id": "canvas.media",
+   "device": "mac",
+   "title": "Add photos, files, links and video to a canvas",
+   "area": "Canvas",
+   "duration": 30.8,
+   "summary": "Add pictures, videos, files and links from your device, the Photos library or the Library.",
+   "scenarios": [
+    "A screenshot, a PDF and a link belong next to the ideas they support.",
+    "The picture is already in your Library — no need to find the file again."
+   ],
+   "steps": [
+    "🖼+ — a photo, a file, a link…",
+    "…or something already in the Library",
+    "Pick a picture",
+    "Add",
+    "On the board — the Library keeps the one copy"
+   ],
+   "src": "mac/en/canvas.media.mp4?v=4afb93dfaf9f",
+   "moments": [
+    {
+     "text": "🖼+ — a photo, a file, a link…",
+     "t": 4.6
+    },
+    {
+     "text": "…or something already in the Library",
+     "t": 8.4
+    },
+    {
+     "text": "Pick a picture",
+     "t": 12.1
+    },
+    {
+     "text": "Add",
+     "t": 17.4
+    },
+    {
+     "text": "On the board — the Library keeps the one copy",
+     "t": 21.3
+    }
+   ],
+   "poster": "mac/en/canvas.media.webp?v=4afb93dfaf9f",
+   "published": "2026-12-25"
+  },
+  {
    "id": "canvas.manage",
    "device": "mac",
    "title": "Rename, duplicate, move or delete a canvas",
@@ -9369,6 +13390,716 @@
    ],
    "poster": "mac/en/canvas.navigate.webp?v=e33d60605ef1",
    "published": "2026-11-17"
+  },
+  {
+   "id": "live.card",
+   "device": "mac",
+   "title": "Add a Live Transcript card to any canvas",
+   "area": "Live Notes",
+   "duration": 17.8,
+   "summary": "A Live Transcript card records and transcribes on any canvas, next to whatever is already there.",
+   "scenarios": [
+    "A conversation starts while you're working on a board.",
+    "You want the transcript right next to the ideas it's about."
+   ],
+   "steps": [
+    "Live Transcript in the canvas bar",
+    "A card that records and transcribes — on this Mac"
+   ],
+   "src": "mac/en/live.card.mp4?v=24f127ad5f86",
+   "moments": [
+    {
+     "text": "Live Transcript in the canvas bar",
+     "t": 4.6
+    },
+    {
+     "text": "A card that records and transcribes — on this Mac",
+     "t": 8.3
+    }
+   ],
+   "poster": "mac/en/live.card.webp?v=24f127ad5f86",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.moments",
+   "device": "mac",
+   "title": "Jump to the moment a note was written",
+   "area": "Live Notes",
+   "duration": 24.0,
+   "summary": "Notes, ink and items made while recording keep their moment; ▶ beside them plays the recording from there.",
+   "scenarios": [
+    "You want to hear exactly what was said at one point.",
+    "A note you took mid-meeting needs its context."
+   ],
+   "steps": [
+    "Open a recorded meeting",
+    "▶ plays the recording from that line"
+   ],
+   "src": "mac/en/live.moments.mp4?v=a4a8a7f1534d",
+   "moments": [
+    {
+     "text": "Open a recorded meeting",
+     "t": 4.6
+    },
+    {
+     "text": "▶ plays the recording from that line",
+     "t": 8.1
+    }
+   ],
+   "poster": "mac/en/live.moments.webp?v=a4a8a7f1534d",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "live.privacy",
+   "device": "mac",
+   "title": "Where my recordings go",
+   "area": "Live Notes",
+   "duration": 17.6,
+   "summary": "Recording and transcription happen on this device. With file sync on, the recording syncs to your devices like other Library files.",
+   "scenarios": [
+    "You're about to record a meeting and want to know where the audio goes.",
+    "Someone asks whether the recording leaves your device."
+   ],
+   "steps": [
+    "The line under Start Recording says where the words are made",
+    "The words are made on this Mac — the audio syncs like your other Library files"
+   ],
+   "src": "mac/en/live.privacy.mp4?v=85c0c7347b06",
+   "moments": [
+    {
+     "text": "The line under Start Recording says where the words are made",
+     "t": 4.6
+    },
+    {
+     "text": "The words are made on this Mac — the audio syncs like your other Library files",
+     "t": 8.1
+    }
+   ],
+   "poster": "mac/en/live.privacy.webp?v=85c0c7347b06",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.find",
+   "device": "mac",
+   "title": "Find things in the Library",
+   "area": "Library",
+   "duration": 26.8,
+   "summary": "Kind chips, projects, tags, smart views (Unused, Recently Added/Opened, Favorites, Duplicates), sort and group, and search — inside files too with Pro.",
+   "scenarios": [
+    "The Library has grown and you need one file, fast.",
+    "You remember what a document said, not what it was called."
+   ],
+   "steps": [
+    "Open the Library (⇧⌘L)",
+    "Click a kind — only the pictures",
+    "…or everything again",
+    "Search by name — or by words inside the files"
+   ],
+   "src": "mac/en/library.find.mp4?v=c7b156bec1e0",
+   "moments": [
+    {
+     "text": "Open the Library (⇧⌘L)",
+     "t": 4.6
+    },
+    {
+     "text": "Click a kind — only the pictures",
+     "t": 7.9
+    },
+    {
+     "text": "…or everything again",
+     "t": 11.5
+    },
+    {
+     "text": "Search by name — or by words inside the files",
+     "t": 13.3
+    }
+   ],
+   "poster": "mac/en/library.find.webp?v=c7b156bec1e0",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.pin",
+   "device": "mac",
+   "title": "Pin a Library item to a project",
+   "area": "Library",
+   "duration": 25.9,
+   "summary": "Pinning shows an item on the project's page; Used in lists where it appears.",
+   "scenarios": [
+    "A file belongs to a project, and you want it on that project's page.",
+    "The same picture is needed by two projects."
+   ],
+   "steps": [
+    "Right-click an item",
+    "Pin to Project",
+    "Pick the project",
+    "One copy — every project it's pinned to uses it"
+   ],
+   "src": "mac/en/library.pin.mp4?v=d97b6106524c",
+   "moments": [
+    {
+     "text": "Right-click an item",
+     "t": 4.6
+    },
+    {
+     "text": "Pin to Project",
+     "t": 8.1
+    },
+    {
+     "text": "Pick the project",
+     "t": 11.9
+    },
+    {
+     "text": "One copy — every project it's pinned to uses it",
+     "t": 16.4
+    }
+   ],
+   "poster": "mac/en/library.pin.webp?v=d97b6106524c",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.select",
+   "device": "mac",
+   "title": "Tag, favorite or sync several items at once",
+   "area": "Library",
+   "duration": 24.8,
+   "summary": "Select several items to pin, tag, favorite, sync or delete them together.",
+   "scenarios": [
+    "Several files need the same tag or project.",
+    "You want to clear out a batch of old files at once."
+   ],
+   "steps": [
+    "Click an item",
+    "⌘-click the others",
+    "The bar acts on all of them — Add to Favorites"
+   ],
+   "src": "mac/en/library.select.mp4?v=5e976b4ccf90",
+   "moments": [
+    {
+     "text": "Click an item",
+     "t": 4.6
+    },
+    {
+     "text": "⌘-click the others",
+     "t": 8.3
+    },
+    {
+     "text": "The bar acts on all of them — Add to Favorites",
+     "t": 11.8
+    }
+   ],
+   "poster": "mac/en/library.select.webp?v=5e976b4ccf90",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.duplicates",
+   "device": "mac",
+   "title": "Merge duplicate files",
+   "area": "Library",
+   "duration": 29.0,
+   "summary": "The Duplicates view finds the same file added more than once; Merge keeps one (Undo for 8 seconds).",
+   "scenarios": [
+    "The same file came in twice — once from Mail, once from Files.",
+    "You want one copy, without losing what was added to either."
+   ],
+   "steps": [
+    "Open the Projects menu",
+    "Duplicates: the same file added twice",
+    "Merge keeps one of each…",
+    "…with every project, tag and note the copies had",
+    "One copy left — tasks and canvases use it"
+   ],
+   "src": "mac/en/library.duplicates.mp4?v=11f1c4fa2120",
+   "moments": [
+    {
+     "text": "Open the Projects menu",
+     "t": 4.6
+    },
+    {
+     "text": "Duplicates: the same file added twice",
+     "t": 8.1
+    },
+    {
+     "text": "Merge keeps one of each…",
+     "t": 11.6
+    },
+    {
+     "text": "…with every project, tag and note the copies had",
+     "t": 15.1
+    },
+    {
+     "text": "One copy left — tasks and canvases use it",
+     "t": 18.8
+    }
+   ],
+   "poster": "mac/en/library.duplicates.webp?v=11f1c4fa2120",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "library.pictures",
+   "device": "mac",
+   "title": "Mark up a picture",
+   "area": "Library",
+   "duration": 29.6,
+   "summary": "Markup draws shapes, arrows, text and pen on a picture, crops and rotates; Export with Markup shares it.",
+   "scenarios": [
+    "A screenshot needs an arrow before you send it on.",
+    "You want to mark up a photo without changing the original."
+   ],
+   "steps": [
+    "Double-click a picture",
+    "Markup",
+    "Boxes, arrows, text, a pen",
+    "Draw on it — the original stays as it was"
+   ],
+   "src": "mac/en/library.pictures.mp4?v=cf522818553b",
+   "moments": [
+    {
+     "text": "Double-click a picture",
+     "t": 4.6
+    },
+    {
+     "text": "Markup",
+     "t": 8.6
+    },
+    {
+     "text": "Boxes, arrows, text, a pen",
+     "t": 12.1
+    },
+    {
+     "text": "Draw on it — the original stays as it was",
+     "t": 15.6
+    }
+   ],
+   "poster": "mac/en/library.pictures.webp?v=cf522818553b",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.media",
+   "device": "mac",
+   "title": "Listen faster, skip silence, or watch in Picture in Picture",
+   "area": "Library",
+   "duration": 29.3,
+   "summary": "Recordings and videos have speed, Skip Silence, chapters, Picture in Picture and Capture Frame.",
+   "scenarios": [
+    "You recorded a call and need one thing that was said.",
+    "You'd rather skim a recording than play it end to end."
+   ],
+   "steps": [
+    "Double-click a recording",
+    "Speed…",
+    "…1.5×",
+    "Click a line — it plays from that moment"
+   ],
+   "src": "mac/en/library.media.mp4?v=b3acbb3a0d41",
+   "moments": [
+    {
+     "text": "Double-click a recording",
+     "t": 4.6
+    },
+    {
+     "text": "Speed…",
+     "t": 8.2
+    },
+    {
+     "text": "…1.5×",
+     "t": 11.7
+    },
+    {
+     "text": "Click a line — it plays from that moment",
+     "t": 16.3
+    }
+   ],
+   "poster": "mac/en/library.media.webp?v=b3acbb3a0d41",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.notes",
+   "device": "mac",
+   "title": "Write notes in the Library",
+   "area": "Library",
+   "duration": 42.0,
+   "summary": "Notes are Markdown, edited as they read: headings, lists, checkboxes (Toggle Done), links.",
+   "scenarios": [
+    "You need a quick checklist next to the files it's about.",
+    "Meeting notes should live with the project, not in another app."
+   ],
+   "steps": [
+    "+ › New Note",
+    "The first line is its title",
+    "A checklist — Return adds the next box",
+    "It's in the Library, searchable"
+   ],
+   "src": "mac/en/library.notes.mp4?v=9ed58a588fb4",
+   "moments": [
+    {
+     "text": "+ › New Note",
+     "t": 4.6
+    },
+    {
+     "text": "The first line is its title",
+     "t": 10.2
+    },
+    {
+     "text": "A checklist — Return adds the next box",
+     "t": 14.0
+    },
+    {
+     "text": "It's in the Library, searchable",
+     "t": 32.5
+    }
+   ],
+   "poster": "mac/en/library.notes.webp?v=9ed58a588fb4",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.code",
+   "device": "mac",
+   "title": "Read and edit code files",
+   "area": "Library",
+   "duration": 28.5,
+   "summary": "Code files open in an editor with highlighting, an outline, Go to Line, find & replace, tasks from TODOs and AI help.",
+   "scenarios": [
+    "A script or config file belongs with the project it runs.",
+    "You want the TODOs in a file as real tasks."
+   ],
+   "steps": [
+    "Open a code file — colored by language",
+    "Its to-dos…",
+    "Every TODO can become a task"
+   ],
+   "src": "mac/en/library.code.mp4?v=f9e121f8e949",
+   "moments": [
+    {
+     "text": "Open a code file — colored by language",
+     "t": 4.6
+    },
+    {
+     "text": "Its to-dos…",
+     "t": 11.8
+    },
+    {
+     "text": "Every TODO can become a task",
+     "t": 15.3
+    }
+   ],
+   "poster": "mac/en/library.code.webp?v=f9e121f8e949",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.office",
+   "device": "mac",
+   "title": "Open Word, PowerPoint and Excel files",
+   "area": "Library",
+   "duration": 21.7,
+   "summary": "Office and iWork files show previews and their words are searchable; Open With picks the app.",
+   "scenarios": [
+    "A colleague sends a Word document, and you only need to read it.",
+    "The plan, the budget and the deck sit in three different apps."
+   ],
+   "steps": [
+    "Words inside Word, Excel and PowerPoint files are found",
+    "Double-click for Quick Look"
+   ],
+   "src": "mac/en/library.office.mp4?v=38d4a5c002c9",
+   "moments": [
+    {
+     "text": "Words inside Word, Excel and PowerPoint files are found",
+     "t": 4.6
+    },
+    {
+     "text": "Double-click for Quick Look",
+     "t": 8.5
+    }
+   ],
+   "poster": "mac/en/library.office.webp?v=38d4a5c002c9",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.links",
+   "device": "mac",
+   "title": "Save a web page to read offline",
+   "area": "Library",
+   "duration": 28.3,
+   "summary": "Links show a preview; Save Reading Copy keeps the text to read offline, search and ask the AI about.",
+   "scenarios": [
+    "An article you saved might change or disappear.",
+    "You want to read a page later, offline."
+   ],
+   "steps": [
+    "A saved link",
+    "Save Reading Copy keeps the page's text",
+    "Saved — searchable, and readable offline",
+    "Read it without the page's clutter"
+   ],
+   "src": "mac/en/library.links.mp4?v=9649e6adc2aa",
+   "moments": [
+    {
+     "text": "A saved link",
+     "t": 4.6
+    },
+    {
+     "text": "Save Reading Copy keeps the page's text",
+     "t": 8.2
+    },
+    {
+     "text": "Saved — searchable, and readable offline",
+     "t": 11.8
+    },
+    {
+     "text": "Read it without the page's clutter",
+     "t": 15.3
+    }
+   ],
+   "poster": "mac/en/library.links.webp?v=9649e6adc2aa",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.lists",
+   "device": "mac",
+   "title": "Keep shopping, packing and other lists",
+   "area": "Library",
+   "duration": 32.1,
+   "summary": "Lists with starters (Packing, Supplies Run…), categories, places (@store), due dates, Regulars, and Send to Reminders.",
+   "scenarios": [
+    "You're getting ready for an event and the list keeps growing.",
+    "Shopping for a project means a list sorted by aisle."
+   ],
+   "steps": [
+    "+ › New List",
+    "Start from a starter — its sections ready",
+    "Type items in one line — they sort themselves",
+    "Tick them off as you go"
+   ],
+   "src": "mac/en/library.lists.mp4?v=c747af2bb88a",
+   "moments": [
+    {
+     "text": "+ › New List",
+     "t": 4.6
+    },
+    {
+     "text": "Start from a starter — its sections ready",
+     "t": 10.3
+    },
+    {
+     "text": "Type items in one line — they sort themselves",
+     "t": 14.0
+    },
+    {
+     "text": "Tick them off as you go",
+     "t": 20.9
+    }
+   ],
+   "poster": "mac/en/library.lists.webp?v=c747af2bb88a",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "library.ai",
+   "device": "mac",
+   "title": "Summarize or ask about a document",
+   "area": "Library",
+   "duration": 25.9,
+   "summary": "AI reads a document in parts and answers with page references; Explain a passage from the reader.",
+   "scenarios": [
+    "A 15-page paper, and you need the gist before a meeting.",
+    "You want answers that say which page they came from."
+   ],
+   "steps": [
+    "Open the paper",
+    "✨ — a summary, with the pages it came from",
+    "Ask a question — the answer cites its pages",
+    "Click a page — the paper opens there"
+   ],
+   "src": "mac/en/library.ai.mp4?v=0aaf0fb78d46",
+   "moments": [
+    {
+     "text": "Open the paper",
+     "t": 4.6
+    },
+    {
+     "text": "✨ — a summary, with the pages it came from",
+     "t": 8.2
+    },
+    {
+     "text": "Ask a question — the answer cites its pages",
+     "t": 11.8
+    },
+    {
+     "text": "Click a page — the paper opens there",
+     "t": 15.3
+    }
+   ],
+   "poster": "mac/en/library.ai.webp?v=0aaf0fb78d46",
+   "published": "2026-12-24"
+  },
+  {
+   "id": "ai.providers",
+   "device": "mac",
+   "title": "Choose which AI answers",
+   "area": "AI",
+   "duration": 21.2,
+   "summary": "Apple Intelligence runs on this device; Ollama on your own computer; OpenAI or Anthropic with your key — CommandHQ asks your permission first, then the question leaves the device.",
+   "scenarios": [
+    "You want to know where your questions go before you ask one.",
+    "You'd rather use your own Claude or ChatGPT key."
+   ],
+   "steps": [
+    "Settings › AI",
+    "Apple Intelligence, Ollama, OpenAI or Anthropic",
+    "An outside AI asks your permission first"
+   ],
+   "src": "mac/en/ai.providers.mp4?v=d8023ca44101",
+   "moments": [
+    {
+     "text": "Settings › AI",
+     "t": 4.6
+    },
+    {
+     "text": "Apple Intelligence, Ollama, OpenAI or Anthropic",
+     "t": 8.2
+    },
+    {
+     "text": "An outside AI asks your permission first",
+     "t": 11.7
+    }
+   ],
+   "poster": "mac/en/ai.providers.webp?v=d8023ca44101",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "ai.briefingParagraph",
+   "device": "mac",
+   "title": "Have AI write the Briefing paragraph",
+   "area": "AI",
+   "duration": 25.4,
+   "summary": "CommandHQ writes the Daily Briefing's paragraph itself. With this switch on, the AI you chose rewords it sentence by sentence; CommandHQ checks each sentence against your data and keeps its own where one fails. With an AI outside this device, the Briefing's facts leave the device — CommandHQ asks you first. Needs CommandHQ Pro.",
+   "scenarios": [
+    "You'd like the Briefing to read like a person wrote it.",
+    "You want to know what leaves your device before you switch it on."
+   ],
+   "steps": [
+    "Settings › AI",
+    "Daily Briefing",
+    "Briefing paragraph with AI — off until you turn it on",
+    "Each sentence is checked against your data"
+   ],
+   "src": "mac/en/ai.briefingParagraph.mp4?v=7d337173ffc9",
+   "moments": [
+    {
+     "text": "Settings › AI",
+     "t": 4.6
+    },
+    {
+     "text": "Daily Briefing",
+     "t": 8.1
+    },
+    {
+     "text": "Briefing paragraph with AI — off until you turn it on",
+     "t": 11.4
+    },
+    {
+     "text": "Each sentence is checked against your data",
+     "t": 14.9
+    }
+   ],
+   "poster": "mac/en/ai.briefingParagraph.webp?v=7d337173ffc9",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "ai.conversations",
+   "device": "mac",
+   "title": "Find, rename or sync my AI conversations",
+   "area": "AI",
+   "duration": 18.7,
+   "summary": "Conversations are kept on this device; turn on AI on Your Devices to sync them.",
+   "scenarios": [
+    "You asked the AI something last week and want the answer again.",
+    "Old chats pile up and need a tidy-up."
+   ],
+   "steps": [
+    "Conversations — every chat, newest first",
+    "Search, rename or delete — kept on this device"
+   ],
+   "src": "mac/en/ai.conversations.mp4?v=32a0ca3bdf71",
+   "moments": [
+    {
+     "text": "Conversations — every chat, newest first",
+     "t": 4.6
+    },
+    {
+     "text": "Search, rename or delete — kept on this device",
+     "t": 8.2
+    }
+   ],
+   "poster": "mac/en/ai.conversations.webp?v=32a0ca3bdf71",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "ai.guide",
+   "device": "mac",
+   "title": "Ask how to do something in the app",
+   "area": "AI",
+   "duration": 32.2,
+   "summary": "Ask how to do anything right in the AI chat — typed or spoken. The answer shows this device's steps and buttons that take you there; The Guide lists every entry. It works on every plan, even without an AI.",
+   "scenarios": [
+    "You know the app can do something, but not where it lives.",
+    "You'd rather ask than hunt through menus."
+   ],
+   "steps": [
+    "Help › Ask CommandHQ…",
+    "Ask how to do something",
+    "The steps for this Mac — and buttons that take you there",
+    "📖 The Guide: every entry, area by area"
+   ],
+   "src": "mac/en/ai.guide.mp4?v=371949a1be6b",
+   "moments": [
+    {
+     "text": "Help › Ask CommandHQ…",
+     "t": 4.6
+    },
+    {
+     "text": "Ask how to do something",
+     "t": 11.4
+    },
+    {
+     "text": "The steps for this Mac — and buttons that take you there",
+     "t": 15.5
+    },
+    {
+     "text": "📖 The Guide: every entry, area by area",
+     "t": 19.0
+    }
+   ],
+   "poster": "mac/en/ai.guide.webp?v=371949a1be6b",
+   "published": "2026-12-25"
+  },
+  {
+   "id": "data.syncNow",
+   "device": "mac",
+   "title": "Sync right now",
+   "area": "Data, Sync and Safety",
+   "duration": 20.5,
+   "summary": "Sync is automatic; Sync Now pulls changes this moment.",
+   "scenarios": [
+    "You changed a plan on your iPhone and want it on the Mac now.",
+    "You'd like to know sync actually ran."
+   ],
+   "steps": [
+    "View › Sync Now (⌘R)",
+    "A line at the bottom says what it did"
+   ],
+   "src": "mac/en/data.syncNow.mp4?v=eaa9a126ce1c",
+   "moments": [
+    {
+     "text": "View › Sync Now (⌘R)",
+     "t": 4.6
+    },
+    {
+     "text": "A line at the bottom says what it did",
+     "t": 10.0
+    }
+   ],
+   "poster": "mac/en/data.syncNow.webp?v=eaa9a126ce1c",
+   "published": "2026-12-25"
   }
  ]
 }

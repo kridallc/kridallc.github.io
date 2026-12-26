@@ -1,4 +1,43 @@
 {
+ "+ — files, a link or a note": {
+  "de": "+ – Dateien, ein Link oder eine Notiz",
+  "es": "+: archivos, un enlace o una nota",
+  "fr": "+ – des fichiers, un lien ou une note",
+  "it": "+: file, un link o una nota",
+  "ja": "+――ファイル、リンク、またはメモ",
+  "ko": "+ – 파일, 링크 또는 메모",
+  "nl": "+ – bestanden, een link of een notitie",
+  "pl": "+ – pliki, link lub notatka",
+  "pt-BR": "+: arquivos, um link ou uma nota",
+  "zh-Hans": "+——文件、链接或笔记",
+  "zh-Hant": "+——檔案、連結或筆記"
+ },
+ "+ › New List": {
+  "de": "+ › Neue Liste",
+  "es": "+ › Nueva lista",
+  "fr": "+ › Nouvelle liste",
+  "it": "+ › Nuovo elenco",
+  "ja": "+ › 新規リスト",
+  "ko": "+ › 새로운 목록",
+  "nl": "+ › Nieuwe lijst",
+  "pl": "+ › Nowa lista",
+  "pt-BR": "+ › Nova lista",
+  "zh-Hans": "+ › 新建列表",
+  "zh-Hant": "+ › 新增清單"
+ },
+ "+ › New Note": {
+  "de": "+ › Neue Notiz",
+  "es": "+ › Nueva nota",
+  "fr": "+ › Nouvelle note",
+  "it": "+ › Nuova nota",
+  "ja": "+ › 新規メモ",
+  "ko": "+ › 새 메모",
+  "nl": "+ › Nieuwe notitie",
+  "pl": "+ › Nowa notatka",
+  "pt-BR": "+ › Nova nota",
+  "zh-Hans": "+ › 新建笔记",
+  "zh-Hant": "+ › 新增筆記"
+ },
  "15 minutes before": {
   "de": "15 Minuten vorher",
   "es": "15 minutos antes",
@@ -38,6 +77,45 @@
   "zh-Hans": "白白过去的时间块被移除…",
   "zh-Hant": "白白過去的時間區塊被移除…"
  },
+ "A card that records and transcribes — on this Mac": {
+  "de": "Eine Karte, die aufnimmt und transkribiert – auf diesem Mac",
+  "es": "Una tarjeta que graba y transcribe, en este Mac",
+  "fr": "Une carte qui enregistre et transcrit – sur ce Mac",
+  "it": "Una scheda che registra e trascrive, su questo Mac",
+  "ja": "録音して文字起こしするカード――このMacで",
+  "ko": "녹음하고 받아쓰는 카드 – 이 Mac에서",
+  "nl": "Een kaart die opneemt en transcribeert – op deze Mac",
+  "pl": "Karta, która nagrywa i transkrybuje – na tym Macu",
+  "pt-BR": "Um cartão que grava e transcreve, neste Mac",
+  "zh-Hans": "一张能录音并转写的卡片——在这台 Mac 上",
+  "zh-Hant": "一張能錄音並轉寫的卡片——在這台 Mac 上"
+ },
+ "A checklist from the bar": {
+  "de": "Eine Checkliste aus der Leiste",
+  "es": "Una lista de verificación desde la barra",
+  "fr": "Une liste de contrôle depuis la barre",
+  "it": "Una checklist dalla barra",
+  "ja": "バーからチェックリスト",
+  "ko": "막대에서 체크리스트",
+  "nl": "Een checklist uit de balk",
+  "pl": "Lista kontrolna z paska",
+  "pt-BR": "Uma lista de verificação pela barra",
+  "zh-Hans": "从工具栏添加清单",
+  "zh-Hant": "從工具列新增清單"
+ },
+ "A checklist — Return adds the next box": {
+  "de": "Eine Checkliste – Return fügt das nächste Kästchen hinzu",
+  "es": "Una lista de verificación: Retorno añade la siguiente casilla",
+  "fr": "Une liste de contrôle – Retour ajoute la case suivante",
+  "it": "Una checklist: A capo aggiunge la casella successiva",
+  "ja": "チェックリスト――Returnで次のボックス",
+  "ko": "체크리스트 – Return으로 다음 상자 추가",
+  "nl": "Een checklist – Return voegt het volgende vakje toe",
+  "pl": "Lista kontrolna – Return dodaje kolejne pole",
+  "pt-BR": "Uma lista de verificação: Return adiciona a próxima caixa",
+  "zh-Hans": "清单——按 Return 添加下一个勾选框",
+  "zh-Hant": "清單——按 Return 新增下一個勾選框"
+ },
  "A column for each status": {
   "de": "Eine Spalte für jeden Status",
   "es": "Una columna por estado",
@@ -64,6 +142,19 @@
   "zh-Hans": "一份待审阅的草稿 — 先看里程碑",
   "zh-Hant": "一份待審閱的草稿 — 先看里程碑"
  },
+ "A few sentences on what the block says…": {
+  "de": "Ein paar Sätze darüber, was im Blatt steht …",
+  "es": "Unas frases sobre lo que dice la hoja…",
+  "fr": "Quelques phrases sur ce que dit la page…",
+  "it": "Qualche frase su cosa dice il foglio…",
+  "ja": "ページの内容を数文で…",
+  "ko": "페이지 내용을 몇 문장으로…",
+  "nl": "Een paar zinnen over wat er in het blad staat…",
+  "pl": "Kilka zdań o tym, co jest na kartce…",
+  "pt-BR": "Algumas frases sobre o que a folha diz…",
+  "zh-Hans": "用几句话概括这页写了什么…",
+  "zh-Hant": "用幾句話概括這頁寫了什麼…"
+ },
  "A goal shows how its projects are doing together": {
   "de": "Ein Ziel zeigt, wie seine Projekte gemeinsam dastehen",
   "es": "Un objetivo muestra cómo van sus proyectos en conjunto",
@@ -76,6 +167,19 @@
   "pt-BR": "Uma meta mostra como seus projetos estão indo juntos",
   "zh-Hans": "目标显示其下各项目的整体进展",
   "zh-Hant": "目標顯示其下各專案的整體進展"
+ },
+ "A line at the bottom says what it did": {
+  "de": "Eine Zeile unten sagt, was passiert ist",
+  "es": "Una línea abajo dice lo que hizo",
+  "fr": "Une ligne en bas dit ce qui s’est passé",
+  "it": "Una riga in basso dice cosa ha fatto",
+  "ja": "下の1行が、何をしたかを伝えます",
+  "ko": "아래쪽 한 줄이 무엇을 했는지 알려 줍니다",
+  "nl": "Een regel onderaan zegt wat er gebeurde",
+  "pl": "Wiersz na dole mówi, co zrobiono",
+  "pt-BR": "Uma linha embaixo diz o que foi feito",
+  "zh-Hans": "底部的一行字会告诉你做了什么",
+  "zh-Hant": "底部的一行字會告訴你做了什麼"
  },
  "A long project name doesn't fit the sidebar — it is cut off": {
   "de": "Ein langer Projektname passt nicht in die Seitenleiste — er wird abgeschnitten",
@@ -103,6 +207,45 @@
   "zh-Hans": "项目名称太长放不下 — 被截断了",
   "zh-Hant": "專案名稱太長放不下 — 被截斷了"
  },
+ "A note written by hand on the board": {
+  "de": "Eine von Hand geschriebene Notiz auf dem Board",
+  "es": "Una nota escrita a mano en el tablero",
+  "fr": "Une note écrite à la main sur le tableau",
+  "it": "Una nota scritta a mano sulla lavagna",
+  "ja": "ボードに手書きしたメモ",
+  "ko": "보드에 손으로 쓴 메모",
+  "nl": "Een notitie met de hand geschreven op het bord",
+  "pl": "Notatka napisana odręcznie na tablicy",
+  "pt-BR": "Uma nota escrita à mão no quadro",
+  "zh-Hans": "在白板上手写的笔记",
+  "zh-Hant": "在白板上手寫的筆記"
+ },
+ "A note written with a finger": {
+  "de": "Eine mit dem Finger geschriebene Notiz",
+  "es": "Una nota escrita con el dedo",
+  "fr": "Une note écrite au doigt",
+  "it": "Una nota scritta con il dito",
+  "ja": "指で書いたメモ",
+  "ko": "손가락으로 쓴 메모",
+  "nl": "Een notitie geschreven met je vinger",
+  "pl": "Notatka napisana palcem",
+  "pt-BR": "Uma nota escrita com o dedo",
+  "zh-Hans": "用手指写的笔记",
+  "zh-Hant": "用手指寫的筆記"
+ },
+ "A page of notes on the board": {
+  "de": "Eine Seite voller Notizen auf dem Board",
+  "es": "Una página de notas en el tablero",
+  "fr": "Une page de notes sur le tableau",
+  "it": "Una pagina di appunti sulla lavagna",
+  "ja": "ボード上のメモのページ",
+  "ko": "보드 위의 메모 한 페이지",
+  "nl": "Een pagina notities op het bord",
+  "pl": "Strona notatek na tablicy",
+  "pt-BR": "Uma página de notas no quadro",
+  "zh-Hans": "白板上的一页笔记",
+  "zh-Hant": "白板上的一頁筆記"
+ },
  "A paper color — Cream": {
   "de": "Eine Papierfarbe — „Creme“",
   "es": "Un color de papel — Crema",
@@ -115,6 +258,19 @@
   "pt-BR": "Uma cor de papel — Creme",
   "zh-Hans": "纸张颜色——“米色”",
   "zh-Hant": "紙張顏色——「米色」"
+ },
+ "A paper marked as a source": {
+  "de": "Ein als Quelle markiertes Paper",
+  "es": "Un artículo marcado como fuente",
+  "fr": "Un article marqué comme source",
+  "it": "Un articolo segnato come fonte",
+  "ja": "出典として指定した論文",
+  "ko": "출처로 표시한 논문",
+  "nl": "Een artikel gemarkeerd als bron",
+  "pl": "Artykuł oznaczony jako źródło",
+  "pt-BR": "Um artigo marcado como fonte",
+  "zh-Hans": "一篇标为来源的论文",
+  "zh-Hant": "一篇標為來源的論文"
  },
  "A photo, a file, a scan — or From Library": {
   "de": "Ein Foto, eine Datei, ein Scan — oder „Aus der Bibliothek“",
@@ -155,6 +311,19 @@
   "zh-Hans": "需要的话设个优先级 — 其余的可以以后再说",
   "zh-Hant": "需要的話設個優先順序 — 其餘的可以之後再說"
  },
+ "A project's Gantt (⌘3)": {
+  "de": "Das Gantt eines Projekts (⌘3)",
+  "es": "El Gantt de un proyecto (⌘3)",
+  "fr": "Le Gantt d’un projet (⌘3)",
+  "it": "Il Gantt di un progetto (⌘3)",
+  "ja": "プロジェクトのガント（⌘3）",
+  "ko": "프로젝트의 간트 차트(⌘3)",
+  "nl": "De Gantt van een project (⌘3)",
+  "pl": "Gantt projektu (⌘3)",
+  "pt-BR": "O Gantt de um projeto (⌘3)",
+  "zh-Hans": "项目的甘特图（⌘3）",
+  "zh-Hant": "專案的甘特圖（⌘3）"
+ },
  "A projected finish, from the pace you really work at": {
   "de": "Ein voraussichtliches Ende, aus deinem tatsächlichen Tempo",
   "es": "Un final previsto, según el ritmo al que trabajas de verdad",
@@ -193,6 +362,19 @@
   "pt-BR": "Um contorno vermelho tracejado: o tempo passou sem trabalho",
   "zh-Hans": "红色虚线框：这段时间过去了却没有工作",
   "zh-Hant": "紅色虛線框：這段時間過去了卻沒有工作"
+ },
+ "A saved link": {
+  "de": "Ein gespeicherter Link",
+  "es": "Un enlace guardado",
+  "fr": "Un lien enregistré",
+  "it": "Un link salvato",
+  "ja": "保存したリンク",
+  "ko": "저장한 링크",
+  "nl": "Een bewaarde link",
+  "pl": "Zapisany link",
+  "pt-BR": "Um link salvo",
+  "zh-Hans": "一个已保存的链接",
+  "zh-Hant": "一個已儲存的連結"
  },
  "A shape — click it": {
   "de": "Eine Form — klicke darauf",
@@ -311,6 +493,32 @@
   "zh-Hans": "一张表格，随时可以填写",
   "zh-Hant": "一張表格，隨時可以填寫"
  },
+ "A transcript card on the board — Start Recording when it begins": {
+  "de": "Eine Transkript-Karte auf dem Board – „Aufnahme starten“, wenn es losgeht",
+  "es": "Una tarjeta de transcripción en el tablero: Empezar a grabar cuando comience",
+  "fr": "Une carte de transcription sur le tableau – Démarrer l’enregistrement quand ça commence",
+  "it": "Una scheda di trascrizione sulla lavagna: Avvia registrazione quando si comincia",
+  "ja": "ボード上の文字起こしカード――始まったら「録音を開始」",
+  "ko": "보드 위의 받아쓰기 카드 – 시작되면 '녹음 시작'",
+  "nl": "Een transcriptiekaart op het bord – 'Start opname' als het begint",
+  "pl": "Karta transkrypcji na tablicy – Rozpocznij nagrywanie, gdy się zacznie",
+  "pt-BR": "Um cartão de transcrição no quadro: Iniciar gravação quando começar",
+  "zh-Hans": "白板上的转写卡片——开始时点按“开始录音”",
+  "zh-Hant": "白板上的轉寫卡片——開始時按「開始錄音」"
+ },
+ "Action Items → Tasks": {
+  "de": "Aufgabenpunkte → Aufgaben",
+  "es": "Acciones → Tareas",
+  "fr": "Actions → Tâches",
+  "it": "Azioni → Attività",
+  "ja": "アクション項目 → タスク",
+  "ko": "실행 항목 → 작업",
+  "nl": "Actiepunten → Taken",
+  "pl": "Działania → Zadania",
+  "pt-BR": "Itens de ação → Tarefas",
+  "zh-Hans": "行动项 → 任务",
+  "zh-Hant": "行動項目 → 任務"
+ },
  "Add": {
   "de": "Hinzufügen",
   "es": "Añadir",
@@ -349,6 +557,32 @@
   "pt-BR": "“Adicionar seção” agrupa as tarefas de um projeto",
   "zh-Hans": "“添加分组”可为项目的任务分组",
   "zh-Hant": "「新增分組」可為專案的任務分組"
+ },
+ "Add Link…": {
+  "de": "Link hinzufügen …",
+  "es": "Añadir enlace…",
+  "fr": "Ajouter un lien…",
+  "it": "Aggiungi link…",
+  "ja": "リンクを追加…",
+  "ko": "링크 추가…",
+  "nl": "Voeg link toe…",
+  "pl": "Dodaj link…",
+  "pt-BR": "Adicionar link…",
+  "zh-Hans": "添加链接…",
+  "zh-Hant": "新增連結…"
+ },
+ "Add Live Transcript": {
+  "de": "Live-Transkript hinzufügen",
+  "es": "Añadir transcripción en vivo",
+  "fr": "Ajouter une transcription en direct",
+  "it": "Aggiungi trascrizione dal vivo",
+  "ja": "ライブ文字起こしを追加",
+  "ko": "실시간 받아쓰기 추가",
+  "nl": "Voeg livetranscriptie toe",
+  "pl": "Dodaj transkrypcję na żywo",
+  "pt-BR": "Adicionar transcrição ao vivo",
+  "zh-Hans": "添加实时转写",
+  "zh-Hant": "新增即時轉寫"
  },
  "Add Task": {
   "de": "Aufgabe hinzufügen",
@@ -389,6 +623,19 @@
   "zh-Hans": "在按住的位置添加任何内容",
   "zh-Hant": "在按住的位置加入任何內容"
  },
+ "Add them to the project": {
+  "de": "Füge sie dem Projekt hinzu",
+  "es": "Añádelas al proyecto",
+  "fr": "Ajoutez-les au projet",
+  "it": "Aggiungile al progetto",
+  "ja": "プロジェクトに追加",
+  "ko": "프로젝트에 추가",
+  "nl": "Voeg ze toe aan het project",
+  "pl": "Dodaj je do projektu",
+  "pt-BR": "Adicione-as ao projeto",
+  "zh-Hans": "把它们添加到项目",
+  "zh-Hant": "把它們加入專案"
+ },
  "Add to Canvas puts it on a project canvas": {
   "de": "„Zum Canvas hinzufügen“ legt sie auf ein Projekt-Canvas",
   "es": "«Añadir al lienzo» la coloca en un lienzo del proyecto",
@@ -401,6 +648,45 @@
   "pt-BR": "Adicionar ao canvas coloca no canvas de um projeto",
   "zh-Hans": "“添加到画布”可将它放到项目画布上",
   "zh-Hant": "「加入畫布」可將它放到專案畫布上"
+ },
+ "Add to Favorites — both at once": {
+  "de": "Zu Favoriten hinzufügen – beide auf einmal",
+  "es": "Añadir a Favoritos: los dos a la vez",
+  "fr": "Ajouter aux favoris – les deux d’un coup",
+  "it": "Aggiungi ai Preferiti: entrambi insieme",
+  "ja": "お気に入りに追加――両方まとめて",
+  "ko": "즐겨찾기에 추가 – 둘 다 한 번에",
+  "nl": "Voeg toe aan favorieten – beide tegelijk",
+  "pl": "Dodaj do ulubionych – oba naraz",
+  "pt-BR": "Adicionar aos Favoritos: os dois de uma vez",
+  "zh-Hans": "添加到个人收藏——两个一起",
+  "zh-Hant": "加入喜好項目——兩個一起"
+ },
+ "Add to Reading Plan…": {
+  "de": "Zum Leseplan hinzufügen …",
+  "es": "Añadir al plan de lectura…",
+  "fr": "Ajouter au plan de lecture…",
+  "it": "Aggiungi al piano di lettura…",
+  "ja": "読書プランに追加…",
+  "ko": "읽기 계획에 추가…",
+  "nl": "Voeg toe aan leesplan…",
+  "pl": "Dodaj do planu czytania…",
+  "pt-BR": "Adicionar ao plano de leitura…",
+  "zh-Hans": "添加到阅读计划…",
+  "zh-Hant": "加入閱讀計畫…"
+ },
+ "Add — a reading task in the project, ready to plan": {
+  "de": "Hinzufügen – eine Leseaufgabe im Projekt, bereit zum Planen",
+  "es": "Añadir: una tarea de lectura en el proyecto, lista para planificar",
+  "fr": "Ajouter – une tâche de lecture dans le projet, prête à planifier",
+  "it": "Aggiungi: un’attività di lettura nel progetto, pronta da pianificare",
+  "ja": "追加――プロジェクトに読書タスク、すぐに計画できる",
+  "ko": "추가 – 프로젝트의 읽기 작업, 바로 계획 가능",
+  "nl": "Voeg toe – een leestaak in het project, klaar om in te plannen",
+  "pl": "Dodaj – zadanie czytania w projekcie, gotowe do zaplanowania",
+  "pt-BR": "Adicionar: uma tarefa de leitura no projeto, pronta para planejar",
+  "zh-Hans": "添加——项目中的阅读任务，随时可以安排",
+  "zh-Hant": "加入——專案中的閱讀任務，隨時可以安排"
  },
  "Again — the next look": {
   "de": "Noch einmal — der nächste Look",
@@ -493,6 +779,19 @@
   "zh-Hans": "一条箭头从它等待的任务引出",
   "zh-Hant": "一條箭頭從它等待的任務引出"
  },
+ "An outside AI asks your permission first": {
+  "de": "Eine externe KI fragt zuerst um Erlaubnis",
+  "es": "Una IA externa te pide permiso primero",
+  "fr": "Une IA externe demande d’abord votre autorisation",
+  "it": "Un’IA esterna chiede prima il tuo permesso",
+  "ja": "外部のAIは、まず許可を求めます",
+  "ko": "외부 AI는 먼저 허락을 구합니다",
+  "nl": "Een externe AI vraagt eerst je toestemming",
+  "pl": "Zewnętrzna AI najpierw prosi o zgodę",
+  "pt-BR": "Uma IA externa pede sua permissão primeiro",
+  "zh-Hans": "外部 AI 会先征求你的许可",
+  "zh-Hant": "外部 AI 會先徵求你的許可"
+ },
  "And for the people waiting on news…": {
   "de": "Und für alle, die auf Neuigkeiten warten…",
   "es": "Y para quienes esperan noticias…",
@@ -532,6 +831,32 @@
   "zh-Hans": "外观 › 深色",
   "zh-Hant": "外觀 › 深色"
  },
+ "Apple Intelligence, Claude or OpenAI": {
+  "de": "Apple Intelligence, Claude oder OpenAI",
+  "es": "Apple Intelligence, Claude u OpenAI",
+  "fr": "Apple Intelligence, Claude ou OpenAI",
+  "it": "Apple Intelligence, Claude o OpenAI",
+  "ja": "Apple Intelligence、Claude、OpenAI",
+  "ko": "Apple Intelligence, Claude 또는 OpenAI",
+  "nl": "Apple Intelligence, Claude of OpenAI",
+  "pl": "Apple Intelligence, Claude lub OpenAI",
+  "pt-BR": "Apple Intelligence, Claude ou OpenAI",
+  "zh-Hans": "Apple Intelligence、Claude 或 OpenAI",
+  "zh-Hant": "Apple Intelligence、Claude 或 OpenAI"
+ },
+ "Apple Intelligence, Ollama, OpenAI or Anthropic": {
+  "de": "Apple Intelligence, Ollama, OpenAI oder Anthropic",
+  "es": "Apple Intelligence, Ollama, OpenAI o Anthropic",
+  "fr": "Apple Intelligence, Ollama, OpenAI ou Anthropic",
+  "it": "Apple Intelligence, Ollama, OpenAI o Anthropic",
+  "ja": "Apple Intelligence、Ollama、OpenAI、Anthropic",
+  "ko": "Apple Intelligence, Ollama, OpenAI 또는 Anthropic",
+  "nl": "Apple Intelligence, Ollama, OpenAI of Anthropic",
+  "pl": "Apple Intelligence, Ollama, OpenAI lub Anthropic",
+  "pt-BR": "Apple Intelligence, Ollama, OpenAI ou Anthropic",
+  "zh-Hans": "Apple Intelligence、Ollama、OpenAI 或 Anthropic",
+  "zh-Hant": "Apple Intelligence、Ollama、OpenAI 或 Anthropic"
+ },
  "Appointments from your own calendars — Apple, Google, Outlook — right beside your plan": {
   "de": "Termine aus deinen eigenen Kalendern — Apple, Google, Outlook — direkt neben deinem Plan",
   "es": "Las citas de tus propios calendarios — Apple, Google, Outlook — justo al lado de tu plan",
@@ -558,6 +883,19 @@
   "zh-Hans": "“归档项目…”会永久保留它",
   "zh-Hant": "「封存專案…」會永久保留它"
  },
+ "Archive Project… — out of the way, nothing deleted": {
+  "de": "Projekt archivieren … — aus dem Weg, nichts gelöscht",
+  "es": "Archivar proyecto… — fuera de la vista, nada se borra",
+  "fr": "Archiver le projet… — rangé, rien n’est supprimé",
+  "it": "Archivia progetto… — fuori dai piedi, niente viene eliminato",
+  "ja": "プロジェクトをアーカイブ… — 目の前から片づけるだけで、何も削除されません",
+  "ko": "프로젝트 보관… — 눈앞에서 치울 뿐, 아무것도 삭제되지 않습니다",
+  "nl": "Archiveer project… — uit het zicht, er wordt niets verwijderd",
+  "pl": "Archiwizuj projekt… — znika z oczu, nic nie zostaje usunięte",
+  "pt-BR": "Arquivar projeto… — fora do caminho, nada é apagado",
+  "zh-Hans": "归档项目… — 收起来，什么都不会删除",
+  "zh-Hant": "封存專案… — 收起來，什麼都不會刪除"
+ },
  "Archived — everything is still here": {
   "de": "Archiviert — alles ist noch da",
   "es": "Archivado — todo sigue aquí",
@@ -570,6 +908,58 @@
   "pt-BR": "Arquivado — tudo continua aqui",
   "zh-Hans": "已归档 — 所有内容都还在",
   "zh-Hant": "已封存 — 所有內容都還在"
+ },
+ "Ask a question — the answer cites its pages": {
+  "de": "Stelle eine Frage – die Antwort nennt ihre Seiten",
+  "es": "Haz una pregunta: la respuesta cita sus páginas",
+  "fr": "Posez une question – la réponse cite ses pages",
+  "it": "Fai una domanda: la risposta cita le sue pagine",
+  "ja": "質問する――答えにページが示される",
+  "ko": "질문하기 – 답변에 페이지가 표시됩니다",
+  "nl": "Stel een vraag – het antwoord noemt zijn pagina's",
+  "pl": "Zadaj pytanie – odpowiedź podaje swoje strony",
+  "pt-BR": "Faça uma pergunta: a resposta cita as páginas",
+  "zh-Hans": "提一个问题——答案会注明页码",
+  "zh-Hant": "提出一個問題——答案會註明頁碼"
+ },
+ "Ask how to do something": {
+  "de": "Frag, wie etwas geht",
+  "es": "Pregunta cómo hacer algo",
+  "fr": "Demandez comment faire quelque chose",
+  "it": "Chiedi come fare qualcosa",
+  "ja": "やり方を質問",
+  "ko": "방법을 물어보세요",
+  "nl": "Vraag hoe iets moet",
+  "pl": "Zapytaj, jak coś zrobić",
+  "pt-BR": "Pergunte como fazer algo",
+  "zh-Hans": "问问怎么做",
+  "zh-Hant": "問問怎麼做"
+ },
+ "At Risk — this one needs you": {
+  "de": "Gefährdet – dieses Projekt braucht dich",
+  "es": "En riesgo: este proyecto te necesita",
+  "fr": "À risque — ce projet a besoin de vous",
+  "it": "A rischio: questo progetto ha bisogno di te",
+  "ja": "リスクあり — このプロジェクトに対応が必要です",
+  "ko": "위험 — 이 프로젝트를 챙겨야 해요",
+  "nl": "Risico – dit project heeft je nodig",
+  "pl": "Zagrożony — ten projekt cię potrzebuje",
+  "pt-BR": "Em risco — este projeto precisa de você",
+  "zh-Hans": "有风险——这个项目需要你",
+  "zh-Hant": "有風險——這個專案需要你"
+ },
+ "Authors, journal, pages and DOI — filled in by Look Up Details": {
+  "de": "Autoren, Zeitschrift, Seiten und DOI – ausgefüllt von „Details nachschlagen“",
+  "es": "Autores, revista, páginas y DOI, completados por Buscar detalles",
+  "fr": "Auteurs, revue, pages et DOI – complétés par Rechercher les détails",
+  "it": "Autori, rivista, pagine e DOI, compilati da Cerca dettagli",
+  "ja": "著者、ジャーナル、ページ、DOI――「詳細を調べる」で入力",
+  "ko": "저자, 학술지, 페이지, DOI – '세부 정보 찾기'로 채워짐",
+  "nl": "Auteurs, tijdschrift, pagina's en DOI – ingevuld door Details opzoeken",
+  "pl": "Autorzy, czasopismo, strony i DOI – uzupełnione przez Wyszukaj szczegóły",
+  "pt-BR": "Autores, periódico, páginas e DOI, preenchidos por Buscar detalhes",
+  "zh-Hans": "作者、期刊、页码和 DOI——由“查找详细信息”补全",
+  "zh-Hant": "作者、期刊、頁碼和 DOI——由「查詢詳細資訊」補齊"
  },
  "Back in the list, as it was": {
   "de": "Wieder in der Liste, wie zuvor",
@@ -675,6 +1065,19 @@
   "zh-Hans": "返回项目列表",
   "zh-Hant": "返回專案列表"
  },
+ "Back, as it was": {
+  "de": "Zurück, wie es war",
+  "es": "De vuelta, como estaba",
+  "fr": "De retour, comme avant",
+  "it": "Di nuovo com’era",
+  "ja": "元どおりに",
+  "ko": "원래대로 돌아왔습니다",
+  "nl": "Terug, zoals het was",
+  "pl": "Z powrotem, jak było",
+  "pt-BR": "De volta, como estava",
+  "zh-Hans": "恢复原样",
+  "zh-Hant": "恢復原樣"
+ },
  "Background: pattern and paper": {
   "de": "Hintergrund: Muster und Papier",
   "es": "Fondo: patrón y papel",
@@ -740,6 +1143,19 @@
   "zh-Hans": "比如“受阻”",
   "zh-Hant": "比如「受阻」"
  },
+ "Boxes, arrows, text, a pen": {
+  "de": "Rahmen, Pfeile, Text, ein Stift",
+  "es": "Recuadros, flechas, texto, un bolígrafo",
+  "fr": "Cadres, flèches, texte, un stylo",
+  "it": "Riquadri, frecce, testo, una penna",
+  "ja": "枠、矢印、テキスト、ペン",
+  "ko": "상자, 화살표, 텍스트, 펜",
+  "nl": "Kaders, pijlen, tekst, een pen",
+  "pl": "Ramki, strzałki, tekst, pióro",
+  "pt-BR": "Caixas, setas, texto, uma caneta",
+  "zh-Hans": "方框、箭头、文本、画笔",
+  "zh-Hant": "方框、箭頭、文字、畫筆"
+ },
  "Branch out in any direction": {
   "de": "Verzweige in jede Richtung",
   "es": "Ramifica en cualquier dirección",
@@ -752,6 +1168,19 @@
   "pt-BR": "Ramifique em qualquer direção",
   "zh-Hans": "向任意方向展开分支",
   "zh-Hant": "向任意方向展開分支"
+ },
+ "Briefing paragraph with AI — off until you turn it on": {
+  "de": "Briefing-Absatz mit KI — aus, bis du es einschaltest",
+  "es": "Párrafo del Resumen con IA — desactivado hasta que lo actives",
+  "fr": "Paragraphe du Briefing par l’IA — désactivé tant que vous ne l’activez pas",
+  "it": "Paragrafo del Briefing con l’IA — disattivato finché non lo attivi",
+  "ja": "AIによるブリーフィングの段落 — オンにするまでオフ",
+  "ko": "AI로 쓰는 브리핑 문단 — 켜기 전까지는 꺼짐",
+  "nl": "Briefing-alinea met AI — uit tot je het aanzet",
+  "pl": "Akapit Briefingu z AI — wyłączony, dopóki go nie włączysz",
+  "pt-BR": "Parágrafo do Resumo com IA — desativado até você ativar",
+  "zh-Hans": "用 AI 写简报段落 — 在你打开之前保持关闭",
+  "zh-Hant": "用 AI 寫簡報段落 — 在你開啟之前保持關閉"
  },
  "By day and by task…": {
   "de": "Nach Tag und nach Aufgabe…",
@@ -791,6 +1220,19 @@
   "pt-BR": "Canvas — espaço para pensar o projeto a fundo",
   "zh-Hans": "画布 — 把项目想透的空间",
   "zh-Hant": "畫布 — 把專案想透的空間"
+ },
+ "Change the speed": {
+  "de": "Ändere das Tempo",
+  "es": "Cambia la velocidad",
+  "fr": "Changez la vitesse",
+  "it": "Cambia la velocità",
+  "ja": "速度を変える",
+  "ko": "속도 변경",
+  "nl": "Wijzig de snelheid",
+  "pl": "Zmień prędkość",
+  "pt-BR": "Mude a velocidade",
+  "zh-Hans": "更改速度",
+  "zh-Hant": "更改速度"
  },
  "Change them all at once": {
   "de": "Ändere alle auf einmal",
@@ -870,6 +1312,19 @@
   "zh-Hans": "选择“任务”— 所有项目的全部任务",
   "zh-Hant": "選擇「任務」— 所有專案的全部任務"
  },
+ "Choose a recording from the Library": {
+  "de": "Wähle eine Aufnahme aus der Bibliothek",
+  "es": "Elige una grabación de la Biblioteca",
+  "fr": "Choisissez un enregistrement dans la bibliothèque",
+  "it": "Scegli una registrazione dalla Libreria",
+  "ja": "ライブラリから録音を選ぶ",
+  "ko": "라이브러리에서 녹음 선택",
+  "nl": "Kies een opname uit de Bibliotheek",
+  "pl": "Wybierz nagranie z Biblioteki",
+  "pt-BR": "Escolha uma gravação da Biblioteca",
+  "zh-Hans": "从资料库中选择一段录音",
+  "zh-Hant": "從資料庫選擇一段錄音"
+ },
  "Clear about what is late and what is next — edit it, then Copy": {
   "de": "Klar, was im Verzug ist und was als Nächstes kommt — bearbeite sie, dann „Kopieren“",
   "es": "Claro sobre lo que va con retraso y lo que sigue — edítalo y luego Copiar",
@@ -882,6 +1337,19 @@
   "pt-BR": "Claro sobre o que está atrasado e o que vem a seguir — edite e toque em Copiar",
   "zh-Hans": "清楚写明哪些延误、接下来做什么 — 编辑后点“拷贝”",
   "zh-Hant": "清楚寫明哪些延誤、接下來做什麼 — 編輯後點「拷貝」"
+ },
+ "Click Add Milestone": {
+  "de": "Klicke auf Meilenstein hinzufügen",
+  "es": "Haz clic en Añadir hito",
+  "fr": "Cliquez sur Ajouter un jalon",
+  "it": "Fai clic su Aggiungi traguardo",
+  "ja": "「マイルストーンを追加」をクリック",
+  "ko": "마일스톤 추가 클릭",
+  "nl": "Klik op Voeg mijlpaal toe",
+  "pl": "Kliknij Dodaj kamień milowy",
+  "pt-BR": "Clique em Adicionar marco",
+  "zh-Hans": "点按“添加里程碑”",
+  "zh-Hant": "按一下「新增里程碑」"
  },
  "Click Daily Briefing": {
   "de": "Klicke auf „Tagesbriefing“",
@@ -961,6 +1429,19 @@
   "zh-Hans": "点按“项目组合”",
   "zh-Hant": "按一下「專案組合」"
  },
+ "Click Roadmap — each project's milestones on one line": {
+  "de": "Klicke auf Roadmap — die Meilensteine jedes Projekts in einer Zeile",
+  "es": "Haz clic en Hoja de ruta — los hitos de cada proyecto en una línea",
+  "fr": "Cliquez sur Feuille de route — les jalons de chaque projet sur une ligne",
+  "it": "Fai clic su Roadmap — i traguardi di ogni progetto su una riga",
+  "ja": "「ロードマップ」をクリック — 各プロジェクトのマイルストーンが1行に",
+  "ko": "로드맵 클릭 — 프로젝트마다 마일스톤이 한 줄에",
+  "nl": "Klik op Roadmap — de mijlpalen van elk project op één regel",
+  "pl": "Kliknij Mapa drogowa — kamienie milowe każdego projektu w jednym wierszu",
+  "pt-BR": "Clique em Roteiro — os marcos de cada projeto numa linha",
+  "zh-Hans": "点按“路线图”— 每个项目的里程碑排成一行",
+  "zh-Hant": "按一下「路線圖」— 每個專案的里程碑排成一行"
+ },
  "Click Someday to see what's waiting": {
   "de": "Klicke auf „Irgendwann“, um zu sehen, was wartet",
   "es": "Haz clic en Algún día para ver lo que espera",
@@ -1000,6 +1481,32 @@
   "zh-Hans": "点按“每周摘要”",
   "zh-Hant": "點按「每週摘要」"
  },
+ "Click a kind — only the pictures": {
+  "de": "Klicke auf eine Art – nur die Bilder",
+  "es": "Haz clic en un tipo: solo las imágenes",
+  "fr": "Cliquez sur un type – seulement les images",
+  "it": "Fai clic su un tipo: solo le immagini",
+  "ja": "種類をクリック――画像だけ",
+  "ko": "종류 클릭 – 사진만",
+  "nl": "Klik op een soort – alleen de afbeeldingen",
+  "pl": "Kliknij rodzaj – tylko obrazy",
+  "pt-BR": "Clique num tipo: só as imagens",
+  "zh-Hans": "点按一种类型——只显示图片",
+  "zh-Hant": "按一下一種類型——只顯示圖片"
+ },
+ "Click a line — it plays from that moment": {
+  "de": "Klicke auf eine Zeile – sie spielt ab diesem Moment",
+  "es": "Haz clic en una línea: se reproduce desde ese momento",
+  "fr": "Cliquez sur une ligne – la lecture part de ce moment",
+  "it": "Fai clic su una riga: riproduce da quel momento",
+  "ja": "行をクリック――その時点から再生",
+  "ko": "줄 클릭 – 그 순간부터 재생",
+  "nl": "Klik op een regel – het speelt af vanaf dat moment",
+  "pl": "Kliknij wiersz – odtwarza od tego momentu",
+  "pt-BR": "Clique numa linha: ela toca a partir daquele momento",
+  "zh-Hans": "点按一行——从那一刻开始播放",
+  "zh-Hant": "按一下一行——從那一刻開始播放"
+ },
  "Click a meeting": {
   "de": "Klicke auf ein Meeting",
   "es": "Haz clic en una reunión",
@@ -1012,6 +1519,45 @@
   "pt-BR": "Clique em uma reunião",
   "zh-Hans": "点按一个会议",
   "zh-Hant": "按一下會議"
+ },
+ "Click a milestone…": {
+  "de": "Klicke auf einen Meilenstein…",
+  "es": "Haz clic en un hito…",
+  "fr": "Cliquez sur un jalon…",
+  "it": "Fai clic su un traguardo…",
+  "ja": "マイルストーンをクリック…",
+  "ko": "마일스톤 클릭…",
+  "nl": "Klik op een mijlpaal…",
+  "pl": "Kliknij kamień milowy…",
+  "pt-BR": "Clique em um marco…",
+  "zh-Hans": "点按一个里程碑…",
+  "zh-Hant": "按一下里程碑…"
+ },
+ "Click a page — the paper opens there": {
+  "de": "Klicke auf eine Seite – das Paper öffnet sich dort",
+  "es": "Haz clic en una página: el artículo se abre ahí",
+  "fr": "Cliquez sur une page – l’article s’ouvre là",
+  "it": "Fai clic su una pagina: l’articolo si apre lì",
+  "ja": "ページをクリック――論文がそこで開く",
+  "ko": "페이지 클릭 – 논문이 그곳에서 열립니다",
+  "nl": "Klik op een pagina – het artikel opent daar",
+  "pl": "Kliknij stronę – artykuł otwiera się w tym miejscu",
+  "pt-BR": "Clique numa página: o artigo abre ali",
+  "zh-Hans": "点按一个页码——论文在那里打开",
+  "zh-Hant": "按一下一個頁碼——論文在那裡打開"
+ },
+ "Click again — Done": {
+  "de": "Noch einmal klicken — Erledigt",
+  "es": "Otro clic — Completada",
+  "fr": "Cliquez encore — Terminée",
+  "it": "Un altro clic — Completata",
+  "ja": "もう一度クリック — 完了",
+  "ko": "한 번 더 클릭 — 완료",
+  "nl": "Nog een klik — Voltooid",
+  "pl": "Kliknij jeszcze raz — Ukończone",
+  "pt-BR": "Clique de novo — Concluída",
+  "zh-Hans": "再点按一次 — 已完成",
+  "zh-Hant": "再按一下 — 已完成"
  },
  "Click an arrow — a connected idea": {
   "de": "Klicke auf einen Pfeil — eine verbundene Idee",
@@ -1039,6 +1585,19 @@
   "zh-Hans": "点按一个空闲时间",
   "zh-Hant": "按一下空閒的時間"
  },
+ "Click an item": {
+  "de": "Klicke auf ein Objekt",
+  "es": "Haz clic en un elemento",
+  "fr": "Cliquez sur un élément",
+  "it": "Fai clic su un elemento",
+  "ja": "項目をクリック",
+  "ko": "항목 클릭",
+  "nl": "Klik op een onderdeel",
+  "pl": "Kliknij element",
+  "pt-BR": "Clique num item",
+  "zh-Hans": "点按一个条目",
+  "zh-Hant": "按一下一個項目"
+ },
  "Click it": {
   "de": "Klicke darauf",
   "es": "Haz clic en él",
@@ -1051,6 +1610,19 @@
   "pt-BR": "Clique nele",
   "zh-Hans": "点击它",
   "zh-Hant": "按一下它"
+ },
+ "Click the circle — In Progress": {
+  "de": "Auf den Kreis klicken — In Arbeit",
+  "es": "Haz clic en el círculo — En curso",
+  "fr": "Cliquez sur le cercle — En cours",
+  "it": "Clic sul cerchio — In corso",
+  "ja": "丸をクリック — 進行中",
+  "ko": "원을 클릭 — 진행 중",
+  "nl": "Klik op het rondje — Bezig",
+  "pl": "Kliknij kółko — W toku",
+  "pt-BR": "Clique no círculo — Em andamento",
+  "zh-Hans": "点按圆圈 — 进行中",
+  "zh-Hant": "按一下圓圈 — 進行中"
  },
  "Click the filter button…": {
   "de": "Klicke auf die Filtertaste…",
@@ -1077,6 +1649,19 @@
   "pt-BR": "Clique na marcação para escolher a cor e uma nota",
   "zh-Hans": "点击标记，设置颜色和备注",
   "zh-Hant": "按一下標示，設定顏色和備註"
+ },
+ "Click the note block": {
+  "de": "Auf das Notizblatt klicken",
+  "es": "Haz clic en la hoja de notas",
+  "fr": "Cliquez sur la page de notes",
+  "it": "Clic sul foglio di appunti",
+  "ja": "ノートページをクリック",
+  "ko": "노트 페이지를 클릭",
+  "nl": "Klik op het notitieblad",
+  "pl": "Kliknij kartkę notatek",
+  "pt-BR": "Clique na folha de notas",
+  "zh-Hans": "点按笔记页",
+  "zh-Hant": "按一下筆記頁"
  },
  "Click the sticky note and type": {
   "de": "Klicke auf die Haftnotiz und schreibe",
@@ -1130,6 +1715,19 @@
   "zh-Hans": "关闭列表",
   "zh-Hant": "關閉列表"
  },
+ "Commands, projects and views — Return opens the first": {
+  "de": "Befehle, Projekte und Ansichten — der Zeilenschalter öffnet den ersten Treffer",
+  "es": "Comandos, proyectos y vistas — Retorno abre el primero",
+  "fr": "Commandes, projets et vues — Retour ouvre le premier",
+  "it": "Comandi, progetti e viste — A capo apre il primo",
+  "ja": "コマンド、プロジェクト、表示 — Returnで最初の候補を開く",
+  "ko": "명령, 프로젝트, 보기 — Return을 누르면 첫 항목이 열립니다",
+  "nl": "Opdrachten, projecten en weergaven — Return opent de eerste",
+  "pl": "Polecenia, projekty i widoki — Return otwiera pierwszy wynik",
+  "pt-BR": "Comandos, projetos e visualizações — Return abre o primeiro",
+  "zh-Hans": "命令、项目和视图 — 按 Return 打开第一个",
+  "zh-Hant": "指令、專案和檢視 — 按 Return 開啟第一個"
+ },
  "Confirm — nothing is deleted": {
   "de": "Bestätige — nichts wird gelöscht",
   "es": "Confirma — no se borra nada",
@@ -1142,6 +1740,19 @@
   "pt-BR": "Confirme — nada é apagado",
   "zh-Hans": "确认 — 不会删除任何内容",
   "zh-Hant": "確認 — 不會刪除任何內容"
+ },
+ "Continue Reading: where you left off": {
+  "de": "Weiterlesen: wo du aufgehört hast",
+  "es": "Seguir leyendo: donde lo dejaste",
+  "fr": "Reprendre la lecture : là où vous vous étiez arrêté",
+  "it": "Continua a leggere: dove avevi lasciato",
+  "ja": "続きから：読みかけの場所",
+  "ko": "이어서 읽기: 읽던 곳부터",
+  "nl": "Verder lezen: waar je was gebleven",
+  "pl": "Czytaj dalej: tam, gdzie skończyłeś",
+  "pt-BR": "Continuar lendo: de onde você parou",
+  "zh-Hans": "继续阅读：从你上次停下的地方",
+  "zh-Hant": "繼續閱讀：從你上次停下的地方"
  },
  "Continue — next, see what may slip": {
   "de": "Fortfahren — dann siehst du, was rutschen könnte",
@@ -1156,6 +1767,45 @@
   "zh-Hans": "“继续” — 接下来，看清哪些可能延误",
   "zh-Hant": "「繼續」 — 接著，看清哪些可能延誤"
  },
+ "Conversations — every chat, newest first": {
+  "de": "Unterhaltungen — jeder Chat, der neueste zuerst",
+  "es": "Conversaciones — todos los chats, el más reciente primero",
+  "fr": "Conversations — toutes les discussions, la plus récente en premier",
+  "it": "Conversazioni — tutte le chat, la più recente per prima",
+  "ja": "会話 — すべてのチャット、新しい順",
+  "ko": "대화 — 모든 채팅, 최신순",
+  "nl": "Gesprekken — elke chat, de nieuwste eerst",
+  "pl": "Rozmowy — wszystkie czaty, najnowsze na górze",
+  "pt-BR": "Conversas — todos os chats, o mais recente primeiro",
+  "zh-Hans": "对话 — 所有聊天，最新的在前",
+  "zh-Hant": "對話 — 所有聊天，最新的在前"
+ },
+ "Convert to Text": {
+  "de": "In Text umwandeln",
+  "es": "Convertir en texto",
+  "fr": "Convertir en texte",
+  "it": "Converti in testo",
+  "ja": "テキストに変換",
+  "ko": "텍스트로 변환",
+  "nl": "Omzetten naar tekst",
+  "pl": "Zamień na tekst",
+  "pt-BR": "Converter em texto",
+  "zh-Hans": "转换为文本",
+  "zh-Hant": "轉換為文字"
+ },
+ "Copy Citation — APA, MLA, Chicago, IEEE and more": {
+  "de": "Zitat kopieren – APA, MLA, Chicago, IEEE und mehr",
+  "es": "Copiar cita: APA, MLA, Chicago, IEEE y más",
+  "fr": "Copier la citation – APA, MLA, Chicago, IEEE et d’autres",
+  "it": "Copia citazione: APA, MLA, Chicago, IEEE e altri",
+  "ja": "引用をコピー――APA、MLA、Chicago、IEEEなど",
+  "ko": "인용 복사 – APA, MLA, Chicago, IEEE 등",
+  "nl": "Citaat kopiëren – APA, MLA, Chicago, IEEE en meer",
+  "pl": "Kopiuj cytowanie – APA, MLA, Chicago, IEEE i więcej",
+  "pt-BR": "Copiar citação: APA, MLA, Chicago, IEEE e mais",
+  "zh-Hans": "拷贝引用——APA、MLA、Chicago、IEEE 等",
+  "zh-Hant": "拷貝引用文獻——APA、MLA、Chicago、IEEE 等"
+ },
  "Create": {
   "de": "Erstellen",
   "es": "Crear",
@@ -1168,6 +1818,19 @@
   "pt-BR": "Criar",
   "zh-Hans": "创建",
   "zh-Hant": "建立"
+ },
+ "Create Mind Map": {
+  "de": "Mindmap erstellen",
+  "es": "Crear mapa mental",
+  "fr": "Créer la carte mentale",
+  "it": "Crea mappa mentale",
+  "ja": "マインドマップを作成",
+  "ko": "마인드맵 만들기",
+  "nl": "Maak mindmap",
+  "pl": "Utwórz mapę myśli",
+  "pt-BR": "Criar mapa mental",
+  "zh-Hans": "创建思维导图",
+  "zh-Hant": "建立心智圖"
  },
  "Create Project — nothing is added before you say so": {
   "de": "Projekt erstellen — nichts wird ohne dein Okay hinzugefügt",
@@ -1194,6 +1857,58 @@
   "pt-BR": "Criar — funciona só neste dispositivo",
   "zh-Hans": "创建 — 仅在本设备上即可使用",
   "zh-Hant": "建立 — 只在這部裝置上也能使用"
+ },
+ "Create — the Roadmap shows your year": {
+  "de": "Erstellen — die Roadmap zeigt dein Jahr",
+  "es": "Crear — la Hoja de ruta muestra tu año",
+  "fr": "Créer — la Feuille de route montre votre année",
+  "it": "Crea — la Roadmap mostra il tuo anno",
+  "ja": "作成 — ロードマップにあなたの1年が",
+  "ko": "생성 — 로드맵에 한 해가 펼쳐집니다",
+  "nl": "Maak aan — de Roadmap toont je jaar",
+  "pl": "Utwórz — Mapa drogowa pokazuje twój rok",
+  "pt-BR": "Criar — o Roteiro mostra seu ano",
+  "zh-Hans": "创建 — 路线图展示你的一年",
+  "zh-Hant": "建立 — 路線圖呈現你的一年"
+ },
+ "Daily Briefing": {
+  "de": "Tagesbriefing",
+  "es": "Resumen diario",
+  "fr": "Briefing quotidien",
+  "it": "Briefing giornaliero",
+  "ja": "デイリーブリーフィング",
+  "ko": "일일 브리핑",
+  "nl": "Dagelijkse briefing",
+  "pl": "Codzienny briefing",
+  "pt-BR": "Resumo diário",
+  "zh-Hans": "每日简报",
+  "zh-Hant": "每日簡報"
+ },
+ "Dates you already know — each becomes a milestone": {
+  "de": "Termine, die du schon kennst — jeder wird ein Meilenstein",
+  "es": "Fechas que ya conoces — cada una se convierte en un hito",
+  "fr": "Les dates que vous connaissez déjà — chacune devient un jalon",
+  "it": "Date che conosci già — ognuna diventa un traguardo",
+  "ja": "すでに決まっている日付 — それぞれがマイルストーンに",
+  "ko": "이미 정해진 날짜 — 각각 마일스톤이 됩니다",
+  "nl": "Data die je al weet — elk wordt een mijlpaal",
+  "pl": "Daty, które już znasz — każda staje się kamieniem milowym",
+  "pt-BR": "Datas que você já sabe — cada uma vira um marco",
+  "zh-Hans": "已经确定的日期 — 每个都会成为里程碑",
+  "zh-Hant": "已經確定的日期 — 每個都會成為里程碑"
+ },
+ "Dates, dependencies and today's line": {
+  "de": "Termine, Abhängigkeiten und die Heute-Linie",
+  "es": "Fechas, dependencias y la línea de hoy",
+  "fr": "Dates, dépendances et ligne du jour",
+  "it": "Date, dipendenze e la linea di oggi",
+  "ja": "日付、依存関係、今日の線",
+  "ko": "날짜, 의존 관계, 오늘 선",
+  "nl": "Data, afhankelijkheden en de lijn van vandaag",
+  "pl": "Daty, zależności i linia dzisiejszego dnia",
+  "pt-BR": "Datas, dependências e a linha de hoje",
+  "zh-Hans": "日期、依赖关系和今天的线",
+  "zh-Hant": "日期、相依關係和今天的線"
  },
  "Day view: today, hour by hour": {
   "de": "Ansicht „Tag“: heute, Stunde für Stunde",
@@ -1247,6 +1962,32 @@
   "zh-Hans": "完成——回到画板",
   "zh-Hant": "完成——回到畫板"
  },
+ "Done — it's in the Library, searchable": {
+  "de": "Fertig – sie ist in der Bibliothek, durchsuchbar",
+  "es": "Listo: está en la Biblioteca y se puede buscar",
+  "fr": "OK – elle est dans la bibliothèque, consultable par recherche",
+  "it": "Fine: è nella Libreria, ricercabile",
+  "ja": "完了――ライブラリに入り、検索できる",
+  "ko": "완료 – 라이브러리에 있고, 검색할 수 있습니다",
+  "nl": "Gereed – het staat in de Bibliotheek, doorzoekbaar",
+  "pl": "Gotowe – jest w Bibliotece, do wyszukania",
+  "pt-BR": "OK: está na Biblioteca, pesquisável",
+  "zh-Hans": "完成——它在资料库里，可以搜索",
+  "zh-Hant": "完成——它在資料庫裡，可以搜尋"
+ },
+ "Done — the milestone is completed": {
+  "de": "Fertig — der Meilenstein ist abgeschlossen",
+  "es": "Listo — el hito está completado",
+  "fr": "Terminé — le jalon est atteint",
+  "it": "Fatto — il traguardo è completato",
+  "ja": "完了 — マイルストーンを達成しました",
+  "ko": "완료 — 마일스톤을 달성했어요",
+  "nl": "Klaar — de mijlpaal is voltooid",
+  "pl": "Gotowe — kamień milowy jest ukończony",
+  "pt-BR": "Pronto — o marco está concluído",
+  "zh-Hans": "完成 — 里程碑已达成",
+  "zh-Hant": "完成 — 里程碑已達成"
+ },
  "Double-click a paper — it opens where you left off": {
   "de": "Doppelklicke ein Paper — es öffnet sich dort, wo du aufgehört hast",
   "es": "Haz doble clic en un artículo — se abre donde lo dejaste",
@@ -1259,6 +2000,71 @@
   "pt-BR": "Clique duas vezes num artigo — ele abre onde você parou",
   "zh-Hans": "双击一篇论文 — 从上次读到的位置打开",
   "zh-Hant": "按兩下一篇論文 — 從上次讀到的地方開啟"
+ },
+ "Double-click a picture": {
+  "de": "Doppelklicke auf ein Bild",
+  "es": "Haz doble clic en una imagen",
+  "fr": "Double-cliquez sur une image",
+  "it": "Fai doppio clic su un’immagine",
+  "ja": "画像をダブルクリック",
+  "ko": "사진을 이중 클릭",
+  "nl": "Dubbelklik op een afbeelding",
+  "pl": "Kliknij dwukrotnie obraz",
+  "pt-BR": "Clique duas vezes numa imagem",
+  "zh-Hans": "连按一张图片",
+  "zh-Hant": "按兩下一張圖片"
+ },
+ "Double-click a recording": {
+  "de": "Doppelklicke auf eine Aufnahme",
+  "es": "Haz doble clic en una grabación",
+  "fr": "Double-cliquez sur un enregistrement",
+  "it": "Fai doppio clic su una registrazione",
+  "ja": "録音をダブルクリック",
+  "ko": "녹음을 이중 클릭",
+  "nl": "Dubbelklik op een opname",
+  "pl": "Kliknij dwukrotnie nagranie",
+  "pt-BR": "Clique duas vezes numa gravação",
+  "zh-Hans": "连按一段录音",
+  "zh-Hant": "按兩下一段錄音"
+ },
+ "Double-click for Quick Look": {
+  "de": "Doppelklicke für die Übersicht",
+  "es": "Doble clic para la Vista rápida",
+  "fr": "Double-cliquez pour Coup d’œil",
+  "it": "Doppio clic per Quick Look",
+  "ja": "ダブルクリックでクイックルック",
+  "ko": "이중 클릭으로 훑어보기",
+  "nl": "Dubbelklik voor Snelle weergave",
+  "pl": "Kliknij dwukrotnie, by otworzyć Szybki podgląd",
+  "pt-BR": "Clique duas vezes para a Visualização Rápida",
+  "zh-Hans": "连按以快速查看",
+  "zh-Hant": "按兩下以快速查看"
+ },
+ "Double-tap a Word, Excel or PowerPoint file — Quick Look shows it": {
+  "de": "Doppeltippe auf eine Word-, Excel- oder PowerPoint-Datei – die Übersicht zeigt sie",
+  "es": "Toca dos veces un archivo de Word, Excel o PowerPoint: la Vista rápida lo muestra",
+  "fr": "Touchez deux fois un fichier Word, Excel ou PowerPoint – Coup d’œil l’affiche",
+  "it": "Tocca due volte un file Word, Excel o PowerPoint: Quick Look lo mostra",
+  "ja": "Word、Excel、PowerPointファイルをダブルタップ――クイックルックで表示",
+  "ko": "Word, Excel 또는 PowerPoint 파일을 이중 탭 – 훑어보기로 표시",
+  "nl": "Tik twee keer op een Word-, Excel- of PowerPoint-bestand – Snelle weergave toont het",
+  "pl": "Stuknij dwukrotnie plik Worda, Excela lub PowerPointa – Szybki podgląd go pokazuje",
+  "pt-BR": "Toque duas vezes num arquivo do Word, Excel ou PowerPoint: a Visualização Rápida o mostra",
+  "zh-Hans": "连按一个 Word、Excel 或 PowerPoint 文件——“快速查看”会显示它",
+  "zh-Hant": "點兩下一個 Word、Excel 或 PowerPoint 檔案——「快速查看」會顯示它"
+ },
+ "Double-tap a paper — it opens where you left off": {
+  "de": "Doppeltippe auf ein Paper – es öffnet sich, wo du aufgehört hast",
+  "es": "Toca dos veces un artículo: se abre donde lo dejaste",
+  "fr": "Touchez deux fois un article – il s’ouvre là où vous vous êtes arrêté",
+  "it": "Tocca due volte un articolo: si apre dove l’avevi lasciato",
+  "ja": "論文をダブルタップ――読みかけの場所で開く",
+  "ko": "논문을 이중 탭 – 읽던 곳에서 열립니다",
+  "nl": "Tik twee keer op een artikel – het opent waar je was gebleven",
+  "pl": "Stuknij dwukrotnie artykuł – otworzy się tam, gdzie skończyłeś",
+  "pt-BR": "Toque duas vezes num artigo: ele abre onde você parou",
+  "zh-Hans": "连按一篇论文——在你上次读到的地方打开",
+  "zh-Hant": "點兩下一篇論文——從你上次讀到的地方打開"
  },
  "Down the project's list…": {
   "de": "Weiter unten in der Projektliste …",
@@ -1416,6 +2222,19 @@
   "zh-Hans": "向下到任务…",
   "zh-Hant": "向下到任務…"
  },
+ "Drag a bar to reschedule": {
+  "de": "Balken ziehen, um neu zu planen",
+  "es": "Arrastra una barra para reprogramar",
+  "fr": "Faites glisser une barre pour replanifier",
+  "it": "Trascina una barra per ripianificare",
+  "ja": "バーをドラッグして日程を変更",
+  "ko": "막대를 끌어 일정 변경",
+  "nl": "Sleep een balk om te verplaatsen",
+  "pl": "Przeciągnij pasek, aby zmienić termin",
+  "pt-BR": "Arraste uma barra para reagendar",
+  "zh-Hans": "拖动条形即可重新安排",
+  "zh-Hant": "拖移長條即可重新安排"
+ },
  "Drag a card to another column": {
   "de": "Zieh eine Karte in eine andere Spalte",
   "es": "Arrastra una tarjeta a otra columna",
@@ -1481,6 +2300,32 @@
   "zh-Hans": "把它拖到另一个时间",
   "zh-Hant": "把它拖到另一個時間"
  },
+ "Draw it where it matters": {
+  "de": "Zeichne ihn dort, wo es wichtig ist",
+  "es": "Dibújala donde importa",
+  "fr": "Dessinez-la là où c’est important",
+  "it": "Disegnala dove serve",
+  "ja": "大事な場所に描く",
+  "ko": "중요한 곳에 그리기",
+  "nl": "Teken hem waar het ertoe doet",
+  "pl": "Narysuj ją tam, gdzie to ważne",
+  "pt-BR": "Desenhe-a onde importa",
+  "zh-Hans": "画在关键的地方",
+  "zh-Hant": "畫在重要的地方"
+ },
+ "Draw on it — the original stays as it was": {
+  "de": "Zeichne darauf – das Original bleibt, wie es war",
+  "es": "Dibuja encima: el original queda como estaba",
+  "fr": "Dessinez dessus – l’original reste tel quel",
+  "it": "Disegnaci sopra: l’originale resta com’era",
+  "ja": "上から描く――元の画像はそのまま",
+  "ko": "그 위에 그리기 – 원본은 그대로",
+  "nl": "Teken erop – het origineel blijft zoals het was",
+  "pl": "Rysuj na nim – oryginał zostaje taki, jaki był",
+  "pt-BR": "Desenhe nela: o original fica como estava",
+  "zh-Hans": "在上面画——原图保持不变",
+  "zh-Hant": "在上面畫——原圖維持原樣"
+ },
  "Due time, if the hour matters": {
   "de": "„Uhrzeit“, wenn es auf die Stunde ankommt",
   "es": "Hora de vencimiento, si importa la hora",
@@ -1520,6 +2365,19 @@
   "zh-Hans": "复制，或移到另一个项目",
   "zh-Hant": "複製，或移到另一個專案"
  },
+ "Duplicates: the same file added twice": {
+  "de": "Duplikate: dieselbe Datei zweimal hinzugefügt",
+  "es": "Duplicados: el mismo archivo añadido dos veces",
+  "fr": "Doublons : le même fichier ajouté deux fois",
+  "it": "Duplicati: lo stesso file aggiunto due volte",
+  "ja": "重複：同じファイルが2回追加されている",
+  "ko": "중복 항목: 같은 파일이 두 번 추가됨",
+  "nl": "Duplicaten: hetzelfde bestand twee keer toegevoegd",
+  "pl": "Duplikaty: ten sam plik dodany dwa razy",
+  "pt-BR": "Duplicados: o mesmo arquivo adicionado duas vezes",
+  "zh-Hans": "重复项：同一个文件添加了两次",
+  "zh-Hant": "重複項目：同一個檔案加入了兩次"
+ },
  "Each canvas keeps its own paper": {
   "de": "Jedes Canvas behält sein eigenes Papier",
   "es": "Cada lienzo conserva su propio papel",
@@ -1546,6 +2404,19 @@
   "zh-Hans": "每张卡片都显示项目的状况",
   "zh-Hant": "每張卡片都顯示專案的狀況"
  },
+ "Each line becomes a branch": {
+  "de": "Jede Zeile wird ein Zweig",
+  "es": "Cada línea se convierte en una rama",
+  "fr": "Chaque ligne devient une branche",
+  "it": "Ogni riga diventa un ramo",
+  "ja": "1行ごとに1本の枝",
+  "ko": "한 줄이 하나의 가지가 됩니다",
+  "nl": "Elke regel wordt een tak",
+  "pl": "Każdy wiersz staje się gałęzią",
+  "pt-BR": "Cada linha vira um ramo",
+  "zh-Hans": "每一行都成为一个分支",
+  "zh-Hant": "每一行都成為一個分支"
+ },
  "Each note keeps its moment — ▶ plays the recording from there": {
   "de": "Jede Notiz behält ihren Moment — ▶ spielt die Aufnahme ab dort",
   "es": "Cada nota guarda su momento — ▶ reproduce la grabación desde ahí",
@@ -1571,6 +2442,19 @@
   "pt-BR": "Cada projeto sob sua própria faixa",
   "zh-Hans": "每个项目在它自己的色带下",
   "zh-Hant": "每個專案在它自己的色帶下"
+ },
+ "Each sentence is checked against your data": {
+  "de": "Jeder Satz wird mit deinen Daten abgeglichen",
+  "es": "Cada frase se comprueba con tus datos",
+  "fr": "Chaque phrase est vérifiée avec vos données",
+  "it": "Ogni frase viene controllata sui tuoi dati",
+  "ja": "各文はあなたのデータと照合されます",
+  "ko": "모든 문장을 내 데이터와 대조합니다",
+  "nl": "Elke zin wordt gecontroleerd met je gegevens",
+  "pl": "Każde zdanie jest sprawdzane z twoimi danymi",
+  "pt-BR": "Cada frase é conferida com seus dados",
+  "zh-Hans": "每句话都会和你的数据核对",
+  "zh-Hant": "每句話都會和你的資料核對"
  },
  "Each step points at one place — Next moves on": {
   "de": "Jeder Schritt zeigt auf eine Stelle — „Weiter“ geht weiter",
@@ -1637,6 +2521,19 @@
   "zh-Hans": "预估与实际记录时间的对比",
   "zh-Hant": "預估與實際記錄時間的對比"
  },
+ "Every TODO can become a task": {
+  "de": "Jedes TODO kann eine Aufgabe werden",
+  "es": "Cada TODO puede convertirse en una tarea",
+  "fr": "Chaque TODO peut devenir une tâche",
+  "it": "Ogni TODO può diventare un’attività",
+  "ja": "どのTODOもタスクにできる",
+  "ko": "모든 TODO가 작업이 될 수 있습니다",
+  "nl": "Elke TODO kan een taak worden",
+  "pl": "Każde TODO może stać się zadaniem",
+  "pt-BR": "Cada TODO pode virar uma tarefa",
+  "zh-Hans": "每个 TODO 都可以变成任务",
+  "zh-Hant": "每個 TODO 都可以變成任務"
+ },
  "Every move is a checkbox — then Apply": {
   "de": "Jede Verschiebung hat ein Häkchen — dann „Anwenden“",
   "es": "Cada movimiento tiene su casilla — luego Aplicar",
@@ -1675,6 +2572,19 @@
   "pt-BR": "Todos os projetos num relance — saúde, progresso, o que está atrasado",
   "zh-Hans": "所有项目一目了然 — 健康状况、进度、逾期事项",
   "zh-Hant": "所有專案一目了然 — 健康狀況、進度、逾期事項"
+ },
+ "Every project at once": {
+  "de": "Alle Projekte auf einmal",
+  "es": "Todos los proyectos a la vez",
+  "fr": "Tous les projets à la fois",
+  "it": "Tutti i progetti insieme",
+  "ja": "すべてのプロジェクトを一度に",
+  "ko": "모든 프로젝트를 한 번에",
+  "nl": "Alle projecten tegelijk",
+  "pl": "Wszystkie projekty naraz",
+  "pt-BR": "Todos os projetos de uma vez",
+  "zh-Hans": "一次搜遍所有项目",
+  "zh-Hant": "一次搜遍所有專案"
  },
  "Every project's tasks on one board": {
   "de": "Die Aufgaben aller Projekte auf einem Board",
@@ -1767,6 +2677,19 @@
   "zh-Hans": "找到文件",
   "zh-Hant": "找到檔案"
  },
+ "Find, Go to Line — and its to-dos": {
+  "de": "Suchen, Gehe zu Zeile – und ihre To-dos",
+  "es": "Buscar, Ir a la línea… y sus pendientes",
+  "fr": "Rechercher, Aller à la ligne – et ses TODO",
+  "it": "Trova, Vai alla riga e le sue cose da fare",
+  "ja": "検索、行へ移動――そしてTODO",
+  "ko": "찾기, 줄로 이동 – 그리고 할 일",
+  "nl": "Zoek, Ga naar regel – en de to-do's",
+  "pl": "Znajdź, Przejdź do wiersza – i jego TODO",
+  "pt-BR": "Buscar, Ir para a linha e as pendências",
+  "zh-Hans": "查找、前往行——以及它的待办",
+  "zh-Hant": "尋找、前往行——以及它的待辦"
+ },
  "From a spreadsheet's CSV, from TaskPaper, from Reminders": {
   "de": "Aus der CSV einer Tabelle, aus TaskPaper, aus „Erinnerungen“",
   "es": "Desde el CSV de una hoja de cálculo, desde TaskPaper, desde Recordatorios",
@@ -1845,6 +2768,19 @@
   "zh-Hans": "按到期时间分组",
   "zh-Hant": "按到期時間分組"
  },
+ "Help › Ask CommandHQ…": {
+  "de": "Hilfe › CommandHQ fragen …",
+  "es": "Ayuda › Preguntar a CommandHQ…",
+  "fr": "Aide › Demander à CommandHQ…",
+  "it": "Aiuto › Chiedi a CommandHQ…",
+  "ja": "ヘルプ › CommandHQ に質問…",
+  "ko": "도움말 › CommandHQ에 묻기…",
+  "nl": "Help › Vraag het CommandHQ…",
+  "pl": "Pomoc › Zapytaj CommandHQ…",
+  "pt-BR": "Ajuda › Pergunte ao CommandHQ…",
+  "zh-Hans": "帮助 › 询问 CommandHQ…",
+  "zh-Hant": "輔助說明 › 詢問 CommandHQ…"
+ },
  "Help › Restart Guided Tour": {
   "de": "Hilfe › Geführte Tour neu starten",
   "es": "Ayuda › Reiniciar recorrido guiado",
@@ -1884,6 +2820,19 @@
   "zh-Hans": "帮助 › 欢迎使用 CommandHQ…",
   "zh-Hant": "輔助說明 › 歡迎使用 CommandHQ…"
  },
+ "Highlight": {
+  "de": "Markieren",
+  "es": "Resaltado",
+  "fr": "Surligner",
+  "it": "Evidenziazione",
+  "ja": "ハイライト",
+  "ko": "하이라이트",
+  "nl": "Markering",
+  "pl": "Zakreślenie",
+  "pt-BR": "Destaque",
+  "zh-Hans": "高亮",
+  "zh-Hant": "標示"
+ },
  "Highlights and Notes: every mark in one place": {
   "de": "Markierungen und Notizen: alles an einem Ort",
   "es": "Resaltados y notas: todas las marcas en un solo lugar",
@@ -1896,6 +2845,32 @@
   "pt-BR": "Destaques e notas: todas as marcações num só lugar",
   "zh-Hans": "“高亮和备注”：所有标记集中一处",
   "zh-Hant": "「標示和備註」：所有標示集中一處"
+ },
+ "Import & Export in the toolbar": {
+  "de": "Import & Export in der Symbolleiste",
+  "es": "Importar y exportar en la barra de herramientas",
+  "fr": "Importation et exportation dans la barre d’outils",
+  "it": "Importa ed esporta nella barra degli strumenti",
+  "ja": "ツールバーの「読み込みと書き出し」",
+  "ko": "도구 막대의 가져오기 및 내보내기",
+  "nl": "Importeren en exporteren in de knoppenbalk",
+  "pl": "Import i eksport na pasku narzędzi",
+  "pt-BR": "Importar e exportar na barra de ferramentas",
+  "zh-Hans": "工具栏中的“导入与导出”",
+  "zh-Hant": "工具列中的「匯入與匯出」"
+ },
+ "Import & Export › the reports": {
+  "de": "Import & Export › die Berichte",
+  "es": "Importar y exportar › los informes",
+  "fr": "Importation et exportation › les rapports",
+  "it": "Importa ed esporta › i report",
+  "ja": "読み込みと書き出し › レポート",
+  "ko": "가져오기 및 내보내기 › 보고서",
+  "nl": "Importeren en exporteren › de rapporten",
+  "pl": "Import i eksport › raporty",
+  "pt-BR": "Importar e exportar › os relatórios",
+  "zh-Hans": "导入与导出 › 报告",
+  "zh-Hant": "匯入與匯出 › 報告"
  },
  "Import Tasks from CSV… — then choose the file": {
   "de": "Aufgaben aus CSV importieren … — dann die Datei wählen",
@@ -2001,6 +2976,32 @@
   "zh-Hans": "在项目中轻点它的时间",
   "zh-Hant": "在專案中點一下它的時間"
  },
+ "Ink already on the page? Touch and hold › Select All": {
+  "de": "Tinte schon auf der Seite? Gedrückt halten › Alles auswählen",
+  "es": "¿Ya hay tinta en la página? Mantén pulsado › Seleccionar todo",
+  "fr": "De l’encre déjà sur la page ? Touchez longuement › Tout sélectionner",
+  "it": "Inchiostro già sulla pagina? Tocca e tieni premuto › Seleziona tutto",
+  "ja": "もうページにインクがある？ 長押し › すべてを選択",
+  "ko": "페이지에 이미 잉크가 있다면? 길게 누르기 › 모두 선택",
+  "nl": "Al inkt op de pagina? Houd vast › Selecteer alles",
+  "pl": "Atrament już na stronie? Przytrzymaj › Zaznacz wszystko",
+  "pt-BR": "Já tem tinta na página? Toque e segure › Selecionar tudo",
+  "zh-Hans": "页面上已经有墨迹？按住 › 全选",
+  "zh-Hant": "頁面上已經有墨跡？按住 › 全選"
+ },
+ "Ink to Text types as you write — or convert ink later": {
+  "de": "Handschrift zu Text tippt, während du schreibst — oder wandle Tinte später um",
+  "es": "Tinta a texto escribe mientras escribes — o convierte la tinta después",
+  "fr": "Écriture en texte tape pendant que vous écrivez — ou convertissez l’encre plus tard",
+  "it": "Inchiostro in testo scrive mentre scrivi — oppure converti l’inchiostro dopo",
+  "ja": "「手書きをテキストに」は書いたそばから入力 — インクをあとで変換することも",
+  "ko": "손글씨를 텍스트로는 쓰는 대로 입력 — 잉크를 나중에 변환해도 됩니다",
+  "nl": "Inkt naar tekst typt terwijl je schrijft — of zet inkt later om",
+  "pl": "Pismo na tekst wpisuje, gdy piszesz — albo zamień atrament później",
+  "pt-BR": "Tinta para texto digita enquanto você escreve — ou converta a tinta depois",
+  "zh-Hans": "“手写转文本”边写边打字 — 也可以之后再转换墨迹",
+  "zh-Hant": "「手寫轉文字」邊寫邊打字 — 也可以之後再轉換墨跡"
+ },
  "It fills in as you work": {
   "de": "Er füllt sich, während du arbeitest",
   "es": "Se va llenando mientras trabajas",
@@ -2013,6 +3014,19 @@
   "pt-BR": "Ele vai se preenchendo enquanto você trabalha",
   "zh-Hans": "随着你工作逐渐填满",
   "zh-Hant": "隨著你工作逐漸填滿"
+ },
+ "It finds the long silence…": {
+  "de": "Es findet die lange Stille …",
+  "es": "Encuentra el silencio largo…",
+  "fr": "Il trouve le long silence…",
+  "it": "Trova il lungo silenzio…",
+  "ja": "長い無音を見つけて…",
+  "ko": "긴 무음을 찾아내고…",
+  "nl": "Het vindt de lange stilte…",
+  "pl": "Znajduje długą ciszę…",
+  "pt-BR": "Ele encontra o silêncio longo…",
+  "zh-Hans": "它找到长段静音……",
+  "zh-Hant": "它找到長段靜音……"
  },
  "It joins the project's milestones": {
   "de": "Er reiht sich in die Meilensteine des Projekts ein",
@@ -2065,6 +3079,19 @@
   "pt-BR": "Ele vai para “Em andamento”…",
   "zh-Hans": "它移到了“进行中”…",
   "zh-Hant": "它移到了「進行中」…"
+ },
+ "It says what it did": {
+  "de": "Sie sagt, was passiert ist",
+  "es": "Dice lo que hizo",
+  "fr": "Elle dit ce qui s’est passé",
+  "it": "Dice cosa ha fatto",
+  "ja": "何をしたかを伝えます",
+  "ko": "무엇을 했는지 알려 줍니다",
+  "nl": "Er staat wat er gebeurde",
+  "pl": "Mówi, co zrobiono",
+  "pt-BR": "Diz o que foi feito",
+  "zh-Hans": "它会告诉你做了什么",
+  "zh-Hant": "它會告訴你做了什麼"
  },
  "It sits under Recurring and comes back every Friday": {
   "de": "Sie steht unter „Wiederkehrend“ und kommt jeden Freitag wieder",
@@ -2144,6 +3171,32 @@
   "zh-Hans": "现在它在“进行中”了",
   "zh-Hant": "現在它在「進行中」了"
  },
+ "It's in the Library with everything else": {
+  "de": "Sie ist in der Bibliothek, bei allem anderen",
+  "es": "Está en la Biblioteca con todo lo demás",
+  "fr": "Il est dans la bibliothèque, avec tout le reste",
+  "it": "È nella Libreria insieme a tutto il resto",
+  "ja": "ほかのものと一緒にライブラリに入る",
+  "ko": "다른 모든 것과 함께 라이브러리에 있습니다",
+  "nl": "Het staat in de Bibliotheek, bij al het andere",
+  "pl": "Jest w Bibliotece razem z resztą",
+  "pt-BR": "Está na Biblioteca com todo o resto",
+  "zh-Hans": "它和其他所有内容一起在资料库里",
+  "zh-Hant": "它和其他所有內容一起在資料庫裡"
+ },
+ "It's in the Library, searchable": {
+  "de": "Sie ist in der Bibliothek, durchsuchbar",
+  "es": "Está en la Biblioteca y se puede buscar",
+  "fr": "Elle est dans la bibliothèque, consultable par recherche",
+  "it": "È nella Libreria, ricercabile",
+  "ja": "ライブラリに入り、検索できる",
+  "ko": "라이브러리에 있고, 검색할 수 있습니다",
+  "nl": "Het staat in de Bibliotheek, doorzoekbaar",
+  "pl": "Jest w Bibliotece, do wyszukania",
+  "pt-BR": "Está na Biblioteca, pesquisável",
+  "zh-Hans": "它在资料库里，可以搜索",
+  "zh-Hant": "它在資料庫裡，可以搜尋"
+ },
  "It's on the task now": {
   "de": "Jetzt hängt sie an der Aufgabe",
   "es": "Ya está en la tarea",
@@ -2195,6 +3248,19 @@
   "pt-BR": "O quadro já tem cartões…",
   "zh-Hans": "它的看板上已有卡片…",
   "zh-Hant": "它的看板上已經有卡片…"
+ },
+ "Its details list the project — one copy, used by both": {
+  "de": "Die Details nennen das Projekt – eine Kopie, von beiden genutzt",
+  "es": "Sus detalles muestran el proyecto: una copia, usada por ambos",
+  "fr": "Ses détails indiquent le projet – une seule copie, utilisée par les deux",
+  "it": "I suoi dettagli indicano il progetto: una copia, usata da entrambi",
+  "ja": "詳細にプロジェクトが表示――1つのコピーを両方で使用",
+  "ko": "세부 정보에 프로젝트 표시 – 사본 하나를 둘 다 사용",
+  "nl": "De details noemen het project – één kopie, door beide gebruikt",
+  "pl": "Jego szczegóły podają projekt – jedna kopia, używana przez oba",
+  "pt-BR": "Os detalhes mostram o projeto: uma cópia, usada pelos dois",
+  "zh-Hans": "详细信息列出项目——同一份，两边共用",
+  "zh-Hant": "詳細資訊列出專案——同一份，兩邊共用"
  },
  "Its due date moves — Undo is in the banner": {
   "de": "Das Fälligkeitsdatum wandert mit — „Widerrufen“ steht im Banner",
@@ -2248,6 +3314,32 @@
   "zh-Hans": "任务和里程碑一并复制，随时重新开始",
   "zh-Hant": "任務和里程碑一併複製，隨時重新開始"
  },
+ "Its to-dos…": {
+  "de": "Ihre To-dos …",
+  "es": "Sus pendientes…",
+  "fr": "Ses TODO…",
+  "it": "Le sue cose da fare…",
+  "ja": "TODOの一覧…",
+  "ko": "할 일 목록…",
+  "nl": "De to-do's…",
+  "pl": "Jego TODO…",
+  "pt-BR": "As pendências dele…",
+  "zh-Hans": "它的待办……",
+  "zh-Hant": "它的待辦……"
+ },
+ "Its transcript beside a page for your notes": {
+  "de": "Ihr Transkript neben einer Seite für deine Notizen",
+  "es": "Su transcripción junto a una página para tus notas",
+  "fr": "Sa transcription à côté d’une page pour vos notes",
+  "it": "La sua trascrizione accanto a una pagina per i tuoi appunti",
+  "ja": "文字起こしの隣に、ノート用のページ",
+  "ko": "받아쓰기 옆에 노트를 위한 페이지",
+  "nl": "De transcriptie naast een pagina voor je notities",
+  "pl": "Jego transkrypcja obok strony na twoje notatki",
+  "pt-BR": "A transcrição ao lado de uma página para suas anotações",
+  "zh-Hans": "转写内容旁边是一页供你做笔记",
+  "zh-Hant": "轉寫內容旁邊是一頁供你做筆記"
+ },
  "Just start — create a project and add tasks. Turn on iCloud Sync later to share.": {
   "de": "Leg einfach los – erstelle ein Projekt und füge Aufgaben hinzu. Schalte iCloud-Synchronisierung später zum Teilen ein.",
   "es": "Simplemente empieza: crea un proyecto y añade tareas. Activa la sincronización con iCloud más adelante para compartir.",
@@ -2274,6 +3366,19 @@
   "zh-Hans": "看板 — 同样的任务，按状态排成卡片",
   "zh-Hant": "看板 — 同樣的任務，按狀態排成卡片"
  },
+ "Language: pick the one being spoken": {
+  "de": "Sprache: Wähle die, die gesprochen wird",
+  "es": "Idioma: elige el que se habla",
+  "fr": "Langue : choisissez celle qui est parlée",
+  "it": "Lingua: scegli quella parlata",
+  "ja": "言語：話されている言語を選ぶ",
+  "ko": "언어: 말하는 언어를 선택",
+  "nl": "Taal: kies de taal die gesproken wordt",
+  "pl": "Język: wybierz ten, którym się mówi",
+  "pt-BR": "Idioma: escolha o que está sendo falado",
+  "zh-Hans": "语言：选择正在说的语言",
+  "zh-Hant": "語言：選擇正在說的語言"
+ },
  "Later, a task slips…": {
   "de": "Später verschiebt sich eine Aufgabe…",
   "es": "Más tarde, una tarea se retrasa…",
@@ -2286,6 +3391,45 @@
   "pt-BR": "Depois, uma tarefa atrasa…",
   "zh-Hans": "之后，某个任务推迟了…",
   "zh-Hant": "之後，某個任務延後了…"
+ },
+ "Live Notes › From a Recording": {
+  "de": "Live Notes › Aus einer Aufnahme",
+  "es": "Live Notes › De una grabación",
+  "fr": "Live Notes › À partir d’un enregistrement",
+  "it": "Live Notes › Da una registrazione",
+  "ja": "Live Notes › 録音から",
+  "ko": "Live Notes › 녹음에서",
+  "nl": "Live Notes › Van een opname",
+  "pl": "Live Notes › Z nagrania",
+  "pt-BR": "Live Notes › De uma gravação",
+  "zh-Hans": "Live Notes › 来自录音",
+  "zh-Hant": "Live Notes › 來自錄音"
+ },
+ "Live Transcript in the canvas bar": {
+  "de": "Live-Transkript in der Canvas-Leiste",
+  "es": "Transcripción en vivo en la barra del lienzo",
+  "fr": "Transcription en direct dans la barre du canvas",
+  "it": "Trascrizione dal vivo nella barra del canvas",
+  "ja": "キャンバスのバーにある「ライブ文字起こし」",
+  "ko": "캔버스 막대의 실시간 받아쓰기",
+  "nl": "Livetranscriptie in de canvasbalk",
+  "pl": "Transkrypcja na żywo na pasku kanwy",
+  "pt-BR": "Transcrição ao vivo na barra do canvas",
+  "zh-Hans": "画布栏中的“实时转写”",
+  "zh-Hant": "畫布列中的「即時轉寫」"
+ },
+ "Live Transcript in the tool rail": {
+  "de": "Live-Transkript in der Werkzeugleiste",
+  "es": "Transcripción en vivo en la barra de herramientas",
+  "fr": "Transcription en direct dans la barre d’outils",
+  "it": "Trascrizione dal vivo nella barra degli strumenti",
+  "ja": "ツールレールにある「ライブ文字起こし」",
+  "ko": "도구 레일의 실시간 받아쓰기",
+  "nl": "Livetranscriptie in de gereedschapsbalk",
+  "pl": "Transkrypcja na żywo na pasku narzędzi",
+  "pt-BR": "Transcrição ao vivo na barra de ferramentas",
+  "zh-Hans": "工具栏中的“实时转写”",
+  "zh-Hant": "工具列中的「即時轉寫」"
  },
  "Long-press a bar, then drag to reschedule": {
   "de": "Balken gedrückt halten, dann ziehen, um neu zu terminieren",
@@ -2313,6 +3457,19 @@
   "zh-Hans": "开关在“管理 iCloud 同步…”里",
   "zh-Hant": "開關在「管理 iCloud 同步…」裡"
  },
+ "Markup": {
+  "de": "Markierungen",
+  "es": "Marcación",
+  "fr": "Annotation",
+  "it": "Markup",
+  "ja": "マークアップ",
+  "ko": "마크업",
+  "nl": "Opmaak",
+  "pl": "Oznaczenia",
+  "pt-BR": "Marcação",
+  "zh-Hans": "标记",
+  "zh-Hant": "標示"
+ },
  "Meetings, brainstorms, SWOT, retros, storyboards…": {
   "de": "Besprechungen, Brainstormings, SWOT, Retros, Storyboards …",
   "es": "Reuniones, lluvias de ideas, SWOT, retrospectivas, guiones gráficos…",
@@ -2325,6 +3482,19 @@
   "pt-BR": "Reuniões, brainstorms, SWOT, retrospectivas, storyboards…",
   "zh-Hans": "会议、头脑风暴、SWOT、回顾总结、故事板……",
   "zh-Hant": "會議、腦力激盪、SWOT、回顧總結、分鏡腳本……"
+ },
+ "Merge keeps one of each…": {
+  "de": "Zusammenführen behält je eine …",
+  "es": "Combinar conserva uno de cada…",
+  "fr": "Fusionner en garde un de chaque…",
+  "it": "Unisci ne tiene uno per tipo…",
+  "ja": "「統合」で1つずつ残し…",
+  "ko": "'병합'은 하나씩만 남기고…",
+  "nl": "Samenvoegen houdt er één van elk…",
+  "pl": "Scal zachowuje po jednym…",
+  "pt-BR": "Mesclar mantém um de cada…",
+  "zh-Hans": "“合并”每样只保留一份……",
+  "zh-Hant": "「合併」每樣只保留一份……"
  },
  "Month fits both tasks on the screen": {
   "de": "„Monat“ zeigt beide Aufgaben auf einem Bildschirm",
@@ -2364,6 +3534,19 @@
   "pt-BR": "Mês — o que vence, dia a dia",
   "zh-Hans": "月 — 每天有哪些到期事项",
   "zh-Hant": "月 — 每天有哪些到期事項"
+ },
+ "More Tools": {
+  "de": "Weitere Werkzeuge",
+  "es": "Más herramientas",
+  "fr": "Autres outils",
+  "it": "Altri strumenti",
+  "ja": "その他のツール",
+  "ko": "기타 도구",
+  "nl": "Meer gereedschap",
+  "pl": "Więcej narzędzi",
+  "pt-BR": "Mais ferramentas",
+  "zh-Hans": "更多工具",
+  "zh-Hant": "更多工具"
  },
  "More actions (⋯) holds the exports": {
   "de": "Unter „Weitere Aktionen“ (⋯) liegen die Exporte",
@@ -2547,6 +3730,19 @@
   "zh-Hans": "为重复的事项命名",
   "zh-Hant": "為重複的事項命名"
  },
+ "New Canvas › From Text": {
+  "de": "Neues Canvas › Aus Text",
+  "es": "Nuevo lienzo › Desde texto",
+  "fr": "Nouveau canvas › À partir d’un texte",
+  "it": "Nuovo canvas › Da testo",
+  "ja": "新規キャンバス › テキストから",
+  "ko": "새로운 캔버스 › 텍스트로",
+  "nl": "Nieuw canvas › Uit tekst",
+  "pl": "Nowa kanwa › Z tekstu",
+  "pt-BR": "Novo canvas › A partir de texto",
+  "zh-Hans": "新建画布 › 根据文本",
+  "zh-Hant": "新增畫布 › 根據文字"
+ },
  "New Goal": {
   "de": "Neues Ziel",
   "es": "Nuevo objetivo",
@@ -2560,6 +3756,19 @@
   "zh-Hans": "新建目标",
   "zh-Hant": "新增目標"
  },
+ "New Project › Describe with AI": {
+  "de": "Neues Projekt › Mit KI beschreiben",
+  "es": "Nuevo proyecto › Describir con IA",
+  "fr": "Nouveau projet › Décrire avec l’IA",
+  "it": "Nuovo progetto › Descrivi con l’IA",
+  "ja": "新規プロジェクト › AIに説明する",
+  "ko": "새로운 프로젝트 › AI에게 설명하기",
+  "nl": "Nieuw project › Beschrijf met AI",
+  "pl": "Nowy projekt › Opisz z pomocą AI",
+  "pt-BR": "Novo projeto › Descrever com IA",
+  "zh-Hans": "新建项目 › 用 AI 描述",
+  "zh-Hant": "新增專案 › 用 AI 描述"
+ },
  "New Task, Existing Task — or a meeting": {
   "de": "Neue Aufgabe, Vorhandene Aufgabe — oder ein Meeting",
   "es": "Nueva tarea, Tarea existente — o una reunión",
@@ -2572,6 +3781,19 @@
   "pt-BR": "Nova tarefa, Tarefa existente — ou uma reunião",
   "zh-Hans": "新任务、现有任务 — 或会议",
   "zh-Hant": "新任務、現有任務 — 或會議"
+ },
+ "New dates — the plan updates everywhere": {
+  "de": "Neue Termine – der Plan ändert sich überall",
+  "es": "Nuevas fechas: el plan se actualiza en todas partes",
+  "fr": "Nouvelles dates — le plan se met à jour partout",
+  "it": "Nuove date: il piano si aggiorna ovunque",
+  "ja": "新しい日程 — 計画はどこでも更新されます",
+  "ko": "새 날짜 — 계획이 모든 곳에서 바뀌어요",
+  "nl": "Nieuwe data – het plan werkt overal bij",
+  "pl": "Nowe daty — plan zmienia się wszędzie",
+  "pt-BR": "Novas datas — o plano se atualiza em todo lugar",
+  "zh-Hans": "新日期——计划处处同步更新",
+  "zh-Hant": "新日期——計畫處處同步更新"
  },
  "Next slide": {
   "de": "Nächste Folie",
@@ -2611,6 +3833,32 @@
   "pt-BR": "As reuniões da próxima semana",
   "zh-Hans": "下周的会议",
   "zh-Hant": "下週的會議"
+ },
+ "Note Block in the canvas bar — a page on the board": {
+  "de": "Notizblatt in der Canvas-Leiste — eine Seite auf dem Board",
+  "es": "Hoja de notas en la barra del lienzo — una página en el tablero",
+  "fr": "Page de notes dans la barre du canvas — une page sur le tableau",
+  "it": "Foglio di appunti nella barra del canvas — una pagina sulla lavagna",
+  "ja": "キャンバスバーのノートページ — ボード上の1枚のページ",
+  "ko": "캔버스 막대의 노트 페이지 — 보드 위의 한 페이지",
+  "nl": "Notitieblad in de canvasbalk — een pagina op het bord",
+  "pl": "Kartka notatek na pasku kanwy — strona na tablicy",
+  "pt-BR": "Folha de notas na barra do canvas — uma página no quadro",
+  "zh-Hans": "画布栏中的笔记页 — 白板上的一页纸",
+  "zh-Hant": "畫布列中的筆記頁 — 白板上的一頁紙"
+ },
+ "Note Block — a page on the board": {
+  "de": "Notizblatt — eine Seite auf dem Board",
+  "es": "Hoja de notas — una página en el tablero",
+  "fr": "Page de notes — une page sur le tableau",
+  "it": "Foglio di appunti — una pagina sulla lavagna",
+  "ja": "ノートページ — ボード上の1枚のページ",
+  "ko": "노트 페이지 — 보드 위의 한 페이지",
+  "nl": "Notitieblad — een pagina op het bord",
+  "pl": "Kartka notatek — strona na tablicy",
+  "pt-BR": "Folha de notas — uma página no quadro",
+  "zh-Hans": "笔记页 — 白板上的一页纸",
+  "zh-Hant": "筆記頁 — 白板上的一頁紙"
  },
  "Nothing is added yet — first you see what was found": {
   "de": "Noch wird nichts hinzugefügt — erst siehst du, was gefunden wurde",
@@ -2677,6 +3925,19 @@
   "zh-Hans": "现在侧边栏显示简称",
   "zh-Hant": "現在側邊欄顯示簡稱"
  },
+ "On the board — the Library keeps the one copy": {
+  "de": "Auf dem Board — die Bibliothek behält die eine Kopie",
+  "es": "En el tablero — la Biblioteca guarda la única copia",
+  "fr": "Sur le tableau — la Bibliothèque garde l’unique copie",
+  "it": "Sulla lavagna — la Libreria tiene l’unica copia",
+  "ja": "ボードの上に — 元のファイルはライブラリに1つだけ",
+  "ko": "보드 위에 — 라이브러리에는 사본 하나만",
+  "nl": "Op het bord — de Bibliotheek houdt de ene kopie",
+  "pl": "Na tablicy — Biblioteka przechowuje jedyną kopię",
+  "pt-BR": "No quadro — a Biblioteca guarda a única cópia",
+  "zh-Hans": "放到白板上 — 资料库只保留一份",
+  "zh-Hant": "放到白板上 — 資料庫只保留一份"
+ },
  "Once more: System, Light, Dark, round again": {
   "de": "Und noch einmal: System, Hell, Dunkel, wieder von vorn",
   "es": "Una vez más: Sistema, Claro, Oscuro, y vuelta a empezar",
@@ -2689,6 +3950,32 @@
   "pt-BR": "Mais uma vez: Sistema, Claro, Escuro, e recomeça",
   "zh-Hans": "再来一次：跟随系统、浅色、深色，循环往复",
   "zh-Hant": "再一次：依照系統、淺色、深色，循環切換"
+ },
+ "One copy left — tasks and canvases use it": {
+  "de": "Eine Kopie bleibt – Aufgaben und Canvases nutzen sie",
+  "es": "Queda una copia; las tareas y los lienzos la usan",
+  "fr": "Il reste une copie – tâches et canvas l’utilisent",
+  "it": "Resta una copia: attività e canvas la usano",
+  "ja": "残るコピーは1つ――タスクもキャンバスもそれを使う",
+  "ko": "사본 하나만 남습니다 – 작업과 캔버스가 그것을 씁니다",
+  "nl": "Eén kopie blijft over – taken en canvassen gebruiken die",
+  "pl": "Zostaje jedna kopia – używają jej zadania i kanwy",
+  "pt-BR": "Sobra uma cópia; tarefas e canvas a usam",
+  "zh-Hans": "只剩一份——任务和画布都用它",
+  "zh-Hant": "只剩一份——任務和畫布都用它"
+ },
+ "One copy — every project it's pinned to uses it": {
+  "de": "Eine Kopie – jedes Projekt, an das sie angeheftet ist, nutzt sie",
+  "es": "Una sola copia: la usa cada proyecto al que está fijada",
+  "fr": "Une seule copie – chaque projet auquel elle est épinglée l’utilise",
+  "it": "Una sola copia: la usa ogni progetto a cui è fissata",
+  "ja": "コピーは1つ――ピンで留めたすべてのプロジェクトがそれを使う",
+  "ko": "사본은 하나 – 고정된 모든 프로젝트가 그것을 씁니다",
+  "nl": "Eén kopie – elk project waaraan het is vastgezet gebruikt die",
+  "pl": "Jedna kopia – używa jej każdy projekt, do którego jest przypięta",
+  "pt-BR": "Uma só cópia: todo projeto em que ela está fixada a usa",
+  "zh-Hans": "只有一份——每个固定了它的项目都在用",
+  "zh-Hant": "只有一份——每個釘選了它的專案都在用"
  },
  "One task at a time — what's overdue and due today": {
   "de": "Eine Aufgabe nach der anderen — Überfälliges und heute Fälliges",
@@ -2755,6 +4042,45 @@
   "zh-Hans": "打开设置（⌘,）",
   "zh-Hant": "打開設定（⌘,）"
  },
+ "Open a canvas": {
+  "de": "Öffne ein Canvas",
+  "es": "Abre un lienzo",
+  "fr": "Ouvrez un canvas",
+  "it": "Apri un canvas",
+  "ja": "キャンバスを開く",
+  "ko": "캔버스 열기",
+  "nl": "Open een canvas",
+  "pl": "Otwórz kanwę",
+  "pt-BR": "Abra um canvas",
+  "zh-Hans": "打开一个画布",
+  "zh-Hant": "打開一個畫布"
+ },
+ "Open a code file — colored by language": {
+  "de": "Öffne eine Codedatei – farbig nach Sprache",
+  "es": "Abre un archivo de código, coloreado según el lenguaje",
+  "fr": "Ouvrez un fichier de code – coloré selon le langage",
+  "it": "Apri un file di codice, colorato in base al linguaggio",
+  "ja": "コードファイルを開く――言語ごとに色分け",
+  "ko": "코드 파일 열기 – 언어별 색상",
+  "nl": "Open een codebestand – gekleurd per taal",
+  "pl": "Otwórz plik z kodem – pokolorowany według języka",
+  "pt-BR": "Abra um arquivo de código, colorido conforme a linguagem",
+  "zh-Hans": "打开一个代码文件——按语言着色",
+  "zh-Hant": "打開一個程式碼檔案——依語言著色"
+ },
+ "Open a paper's details": {
+  "de": "Öffne die Details eines Papers",
+  "es": "Abre los detalles de un artículo",
+  "fr": "Ouvrez les détails d’un article",
+  "it": "Apri i dettagli di un articolo",
+  "ja": "論文の詳細を開く",
+  "ko": "논문의 세부 정보 열기",
+  "nl": "Open de details van een artikel",
+  "pl": "Otwórz szczegóły artykułu",
+  "pt-BR": "Abra os detalhes de um artigo",
+  "zh-Hans": "打开一篇论文的详细信息",
+  "zh-Hant": "打開一篇論文的詳細資訊"
+ },
  "Open a project": {
   "de": "Öffne ein Projekt",
   "es": "Abre un proyecto",
@@ -2780,6 +4106,45 @@
   "pt-BR": "Abra um projeto e desça até as tarefas",
   "zh-Hans": "打开一个项目，向下滚动到它的任务",
   "zh-Hant": "打開一個專案，向下捲動到它的任務"
+ },
+ "Open a recorded meeting": {
+  "de": "Öffne ein aufgenommenes Meeting",
+  "es": "Abre una reunión grabada",
+  "fr": "Ouvrez une réunion enregistrée",
+  "it": "Apri una riunione registrata",
+  "ja": "録音した会議を開く",
+  "ko": "녹음된 회의 열기",
+  "nl": "Open een opgenomen vergadering",
+  "pl": "Otwórz nagrane spotkanie",
+  "pt-BR": "Abra uma reunião gravada",
+  "zh-Hans": "打开一段会议录音",
+  "zh-Hant": "打開一段會議錄音"
+ },
+ "Open a recording with the mic left running": {
+  "de": "Öffne eine Aufnahme, bei der das Mikrofon weiterlief",
+  "es": "Abre una grabación con el micrófono olvidado en marcha",
+  "fr": "Ouvrez un enregistrement où le micro est resté allumé",
+  "it": "Apri una registrazione con il microfono rimasto acceso",
+  "ja": "マイクが入ったままだった録音を開く",
+  "ko": "마이크가 켜진 채로 남은 녹음 열기",
+  "nl": "Open een opname waarbij de microfoon bleef aanstaan",
+  "pl": "Otwórz nagranie z mikrofonem pozostawionym włączonym",
+  "pt-BR": "Abra uma gravação com o microfone esquecido ligado",
+  "zh-Hans": "打开一段忘了关麦克风的录音",
+  "zh-Hant": "打開一段忘了關麥克風的錄音"
+ },
+ "Open a recording — its transcript beside the player": {
+  "de": "Öffne eine Aufnahme – ihr Transkript neben dem Player",
+  "es": "Abre una grabación: su transcripción junto al reproductor",
+  "fr": "Ouvrez un enregistrement – sa transcription à côté du lecteur",
+  "it": "Apri una registrazione: la trascrizione accanto al player",
+  "ja": "録音を開く――プレーヤーの隣に文字起こし",
+  "ko": "녹음 열기 – 플레이어 옆에 받아쓰기",
+  "nl": "Open een opname – de transcriptie naast de speler",
+  "pl": "Otwórz nagranie – jego transkrypcja obok odtwarzacza",
+  "pt-BR": "Abra uma gravação: a transcrição ao lado do player",
+  "zh-Hans": "打开一段录音——转写内容在播放器旁边",
+  "zh-Hant": "打開一段錄音——轉寫內容在播放器旁邊"
  },
  "Open a task": {
   "de": "Öffne eine Aufgabe",
@@ -2872,6 +4237,45 @@
   "zh-Hans": "打开“甘特图”",
   "zh-Hant": "打開「甘特圖」"
  },
+ "Open the Library": {
+  "de": "Bibliothek öffnen",
+  "es": "Abrir la Biblioteca",
+  "fr": "Ouvrir la bibliothèque",
+  "it": "Apri la Libreria",
+  "ja": "ライブラリを開く",
+  "ko": "라이브러리 열기",
+  "nl": "Bibliotheek openen",
+  "pl": "Otwórz bibliotekę",
+  "pt-BR": "Abrir a Biblioteca",
+  "zh-Hans": "打开资料库",
+  "zh-Hant": "打開資料庫"
+ },
+ "Open the Library (⇧⌘L)": {
+  "de": "Öffne die Bibliothek (⇧⌘L)",
+  "es": "Abre la Biblioteca (⇧⌘L)",
+  "fr": "Ouvrez la bibliothèque (⇧⌘L)",
+  "it": "Apri la Libreria (⇧⌘L)",
+  "ja": "ライブラリを開く（⇧⌘L）",
+  "ko": "라이브러리 열기(⇧⌘L)",
+  "nl": "Open de Bibliotheek (⇧⌘L)",
+  "pl": "Otwórz Bibliotekę (⇧⌘L)",
+  "pt-BR": "Abra a Biblioteca (⇧⌘L)",
+  "zh-Hans": "打开资料库（⇧⌘L）",
+  "zh-Hant": "打開資料庫（⇧⌘L）"
+ },
+ "Open the Library tab": {
+  "de": "Öffne den Tab „Bibliothek“",
+  "es": "Abre la pestaña Biblioteca",
+  "fr": "Ouvrez l’onglet Bibliothèque",
+  "it": "Apri il pannello Libreria",
+  "ja": "「ライブラリ」タブを開く",
+  "ko": "'라이브러리' 탭 열기",
+  "nl": "Open het tabblad Bibliotheek",
+  "pl": "Otwórz kartę Biblioteka",
+  "pt-BR": "Abra a aba Biblioteca",
+  "zh-Hans": "打开“资料库”标签页",
+  "zh-Hant": "打開「資料庫」標籤頁"
+ },
  "Open the Portfolio": {
   "de": "Portfolio öffnen",
   "es": "Abrir el Portafolio",
@@ -2898,6 +4302,19 @@
   "zh-Hans": "打开项目列表",
   "zh-Hant": "打開專案列表"
  },
+ "Open the Projects menu": {
+  "de": "Öffne das Menü „Projekte“",
+  "es": "Abre el menú Proyectos",
+  "fr": "Ouvrez le menu Projets",
+  "it": "Apri il menu Progetti",
+  "ja": "「プロジェクト」メニューを開く",
+  "ko": "'프로젝트' 메뉴 열기",
+  "nl": "Open het menu Projecten",
+  "pl": "Otwórz menu Projekty",
+  "pt-BR": "Abra o menu Projetos",
+  "zh-Hans": "打开“项目”菜单",
+  "zh-Hant": "打開「專案」選單"
+ },
  "Open the filter menu": {
   "de": "Öffne das Filtermenü",
   "es": "Abre el menú de filtros",
@@ -2910,6 +4327,32 @@
   "pt-BR": "Abra o menu de filtros",
   "zh-Hans": "打开筛选菜单",
   "zh-Hant": "打開篩選選單"
+ },
+ "Open the paper": {
+  "de": "Öffne das Paper",
+  "es": "Abre el artículo",
+  "fr": "Ouvrez l’article",
+  "it": "Apri l’articolo",
+  "ja": "論文を開く",
+  "ko": "논문 열기",
+  "nl": "Open het artikel",
+  "pl": "Otwórz artykuł",
+  "pt-BR": "Abra o artigo",
+  "zh-Hans": "打开论文",
+  "zh-Hant": "打開論文"
+ },
+ "Open the picture": {
+  "de": "Öffne das Bild",
+  "es": "Abre la imagen",
+  "fr": "Ouvrez l’image",
+  "it": "Apri l’immagine",
+  "ja": "画像を開く",
+  "ko": "사진 열기",
+  "nl": "Open de afbeelding",
+  "pl": "Otwórz obraz",
+  "pt-BR": "Abra a imagem",
+  "zh-Hans": "打开图片",
+  "zh-Hant": "打開圖片"
  },
  "Open the project": {
   "de": "Öffne das Projekt",
@@ -3145,6 +4588,45 @@
   "zh-Hans": "已逾期、今天到期、里程碑，以及需要你处理的事",
   "zh-Hant": "已逾期、今天到期、里程碑，以及需要您處理的事"
  },
+ "Pages × your reading pace = the time it takes": {
+  "de": "Seiten × dein Lesetempo = die benötigte Zeit",
+  "es": "Páginas × tu ritmo de lectura = el tiempo que lleva",
+  "fr": "Pages × votre rythme de lecture = le temps nécessaire",
+  "it": "Pagine × il tuo ritmo di lettura = il tempo necessario",
+  "ja": "ページ数×読むペース＝かかる時間",
+  "ko": "페이지 수 × 읽는 속도 = 걸리는 시간",
+  "nl": "Pagina's × je leestempo = de tijd die het kost",
+  "pl": "Strony × twoje tempo czytania = potrzebny czas",
+  "pt-BR": "Páginas × seu ritmo de leitura = o tempo necessário",
+  "zh-Hans": "页数 × 你的阅读速度 = 所需时间",
+  "zh-Hant": "頁數 × 你的閱讀速度 = 所需時間"
+ },
+ "Paste notes or an agenda — a list is laid out as written": {
+  "de": "Notizen oder eine Tagesordnung einsetzen — eine Liste wird so angelegt, wie sie geschrieben ist",
+  "es": "Pega notas o un orden del día — una lista se coloca tal como está escrita",
+  "fr": "Collez des notes ou un ordre du jour — une liste est disposée telle qu’écrite",
+  "it": "Incolla appunti o un ordine del giorno — un elenco viene disposto così com’è scritto",
+  "ja": "メモや議題をペースト — リストは書いたとおりに配置されます",
+  "ko": "메모나 안건을 붙여넣기 — 목록은 쓴 그대로 배치됩니다",
+  "nl": "Plak notities of een agenda — een lijst wordt neergezet zoals hij geschreven is",
+  "pl": "Wklej notatki lub porządek obrad — lista jest układana tak, jak ją napisano",
+  "pt-BR": "Cole notas ou uma pauta — uma lista é montada do jeito que foi escrita",
+  "zh-Hans": "粘贴笔记或议程 — 列表会按原样排布",
+  "zh-Hant": "貼上筆記或議程 — 列表會照原樣排列"
+ },
+ "Paste or type the address — Return adds it": {
+  "de": "Füge die Adresse ein oder tippe sie – Return fügt sie hinzu",
+  "es": "Pega o escribe la dirección; Retorno la añade",
+  "fr": "Collez ou tapez l’adresse – Retour l’ajoute",
+  "it": "Incolla o digita l’indirizzo: A capo lo aggiunge",
+  "ja": "アドレスをペーストまたは入力――Returnで追加",
+  "ko": "주소를 붙여넣거나 입력 – Return으로 추가",
+  "nl": "Plak of typ het adres – Return voegt het toe",
+  "pl": "Wklej lub wpisz adres – Return go dodaje",
+  "pt-BR": "Cole ou digite o endereço; Return o adiciona",
+  "zh-Hans": "粘贴或输入地址——按 Return 添加",
+  "zh-Hant": "貼上或輸入網址——按 Return 新增"
+ },
  "Pause when you stop — the time is logged": {
   "de": "Pausieren, wenn du aufhörst — die Zeit ist erfasst",
   "es": "Pausar cuando paras — el tiempo queda registrado",
@@ -3184,6 +4666,19 @@
   "zh-Hans": "选择一种颜色",
   "zh-Hant": "選一種顏色"
  },
+ "Pick a picture": {
+  "de": "Ein Bild auswählen",
+  "es": "Elige una imagen",
+  "fr": "Choisissez une image",
+  "it": "Scegli un’immagine",
+  "ja": "画像を選ぶ",
+  "ko": "사진 고르기",
+  "nl": "Kies een afbeelding",
+  "pl": "Wybierz obraz",
+  "pt-BR": "Escolha uma imagem",
+  "zh-Hans": "选一张图片",
+  "zh-Hant": "選一張圖片"
+ },
  "Pick a priority…": {
   "de": "Wähle eine Priorität…",
   "es": "Elige una prioridad…",
@@ -3209,6 +4704,19 @@
   "pt-BR": "Escolha uma forma",
   "zh-Hans": "选择一种形状",
   "zh-Hant": "選一種形狀"
+ },
+ "Pick a tool — an arrow": {
+  "de": "Wähle ein Werkzeug – einen Pfeil",
+  "es": "Elige una herramienta: una flecha",
+  "fr": "Choisissez un outil – une flèche",
+  "it": "Scegli uno strumento: una freccia",
+  "ja": "ツールを選ぶ――矢印",
+  "ko": "도구 선택 – 화살표",
+  "nl": "Kies een gereedschap – een pijl",
+  "pl": "Wybierz narzędzie – strzałkę",
+  "pt-BR": "Escolha uma ferramenta: uma seta",
+  "zh-Hans": "选一个工具——箭头",
+  "zh-Hant": "選一個工具——箭頭"
  },
  "Pick one — Storyboard": {
   "de": "Wähle eine — „Storyboard“",
@@ -3249,6 +4757,32 @@
   "zh-Hans": "在日历中选择日期 — 或轻点这里输入",
   "zh-Hant": "在日曆中選擇日期 — 或點一下這裡輸入"
  },
+ "Pick the one being spoken": {
+  "de": "Wähle die, die gesprochen wird",
+  "es": "Elige el que se habla",
+  "fr": "Choisissez celle qui est parlée",
+  "it": "Scegli quella parlata",
+  "ja": "話されている言語を選ぶ",
+  "ko": "말하는 언어를 선택",
+  "nl": "Kies de taal die gesproken wordt",
+  "pl": "Wybierz ten, którym się mówi",
+  "pt-BR": "Escolha o que está sendo falado",
+  "zh-Hans": "选择正在说的语言",
+  "zh-Hant": "選擇正在說的語言"
+ },
+ "Pick the project": {
+  "de": "Wähle das Projekt",
+  "es": "Elige el proyecto",
+  "fr": "Choisissez le projet",
+  "it": "Scegli il progetto",
+  "ja": "プロジェクトを選ぶ",
+  "ko": "프로젝트 선택",
+  "nl": "Kies het project",
+  "pl": "Wybierz projekt",
+  "pt-BR": "Escolha o projeto",
+  "zh-Hans": "选择项目",
+  "zh-Hant": "選擇專案"
+ },
  "Pick the task it waits for": {
   "de": "Wähle die Aufgabe, auf die sie wartet",
   "es": "Elige la tarea que espera",
@@ -3275,6 +4809,19 @@
   "zh-Hans": "选择它该去的地方",
   "zh-Hant": "選擇它該去的地方"
  },
+ "Pin to Project": {
+  "de": "An Projekt anheften",
+  "es": "Fijar a un proyecto",
+  "fr": "Épingler au projet",
+  "it": "Fissa al progetto",
+  "ja": "プロジェクトにピン留め",
+  "ko": "프로젝트에 고정",
+  "nl": "Maak vast aan project",
+  "pl": "Przypnij do projektu",
+  "pt-BR": "Fixar em projeto",
+  "zh-Hans": "固定到项目",
+  "zh-Hant": "釘選到專案"
+ },
  "Plan My Week": {
   "de": "Woche planen",
   "es": "Planificar mi semana",
@@ -3287,6 +4834,45 @@
   "pt-BR": "Planejar minha semana",
   "zh-Hans": "规划本周",
   "zh-Hant": "規劃本週"
+ },
+ "Plan Your Year": {
+  "de": "Dein Jahr planen",
+  "es": "Planifica tu año",
+  "fr": "Planifiez votre année",
+  "it": "Pianifica il tuo anno",
+  "ja": "1年を計画",
+  "ko": "한 해 계획하기",
+  "nl": "Plan je jaar",
+  "pl": "Zaplanuj swój rok",
+  "pt-BR": "Planeje seu ano",
+  "zh-Hans": "规划你的一年",
+  "zh-Hant": "規劃你的一年"
+ },
+ "Plan Your Year…": {
+  "de": "Dein Jahr planen …",
+  "es": "Planificar tu año…",
+  "fr": "Planifier votre année…",
+  "it": "Pianifica il tuo anno…",
+  "ja": "1年を計画…",
+  "ko": "한 해 계획하기…",
+  "nl": "Plan je jaar…",
+  "pl": "Zaplanuj swój rok…",
+  "pt-BR": "Planejar seu ano…",
+  "zh-Hans": "规划你的一年…",
+  "zh-Hant": "規劃你的一年…"
+ },
+ "Plan › Save Current Plan": {
+  "de": "Plan › Aktuellen Plan speichern",
+  "es": "Plan › Guardar plan actual",
+  "fr": "Plan › Enregistrer le plan actuel",
+  "it": "Piano › Salva piano attuale",
+  "ja": "計画 › 現在の計画を保存",
+  "ko": "계획 › 현재 계획 저장",
+  "nl": "Plan › Huidig plan opslaan",
+  "pl": "Plan › Zapisz bieżący plan",
+  "pt-BR": "Plano › Salvar plano atual",
+  "zh-Hans": "计划 › 保存当前计划",
+  "zh-Hant": "計畫 › 儲存目前計畫"
  },
  "Planned at the time you dropped it — Undo is in the banner": {
   "de": "Eingeplant genau dort, wo du losgelassen hast — „Widerrufen“ steht im Banner",
@@ -3326,6 +4912,19 @@
   "pt-BR": "Planejado — em volta das reuniões e dos blocos",
   "zh-Hans": "已规划 — 避开会议和时间块",
   "zh-Hant": "已規劃 — 避開會議和時段"
+ },
+ "Portfolio › Goals": {
+  "de": "Portfolio › Ziele",
+  "es": "Portafolio › Objetivos",
+  "fr": "Portefeuille › Objectifs",
+  "it": "Portfolio › Obiettivi",
+  "ja": "ポートフォリオ › 目標",
+  "ko": "포트폴리오 › 목표",
+  "nl": "Portfolio › Doelen",
+  "pl": "Portfolio › Cele",
+  "pt-BR": "Portfólio › Metas",
+  "zh-Hans": "项目组合 › 目标",
+  "zh-Hant": "專案組合 › 目標"
  },
  "Portfolio › Tasks — every project's tasks": {
   "de": "Portfolio › Aufgaben — die Aufgaben aller Projekte",
@@ -3418,6 +5017,19 @@
   "zh-Hans": "把面板往上拉到“子任务”",
   "zh-Hant": "把面板往上拉到「子任務」"
  },
+ "Reached one? Click its flag": {
+  "de": "Einen erreicht? Klicke auf seine Flagge",
+  "es": "¿Alcanzaste uno? Haz clic en su bandera",
+  "fr": "Atteint ? Cliquez sur son drapeau",
+  "it": "Raggiunto? Fai clic sulla bandierina",
+  "ja": "到達したら、旗をクリック",
+  "ko": "도달했나요? 깃발을 클릭",
+  "nl": "Eentje bereikt? Klik op de vlag",
+  "pl": "Osiągnięty? Kliknij jego flagę",
+  "pt-BR": "Alcançou um? Clique na bandeira",
+  "zh-Hans": "达成了？点按它的旗帜",
+  "zh-Hant": "達成了？按一下它的旗標"
+ },
  "Reached one? Tap it…": {
   "de": "Einen erreicht? Tippe darauf…",
   "es": "¿Alcanzaste uno? Tócalo…",
@@ -3430,6 +5042,19 @@
   "pt-BR": "Alcançou um? Toque nele…",
   "zh-Hans": "达成了一个？轻点它…",
   "zh-Hant": "達成了一個？點一下它…"
+ },
+ "Read it without the page's clutter": {
+  "de": "Lies sie ohne den Ballast der Seite",
+  "es": "Léela sin el desorden de la página",
+  "fr": "Lisez-la sans le fouillis de la page",
+  "it": "Leggila senza il disordine della pagina",
+  "ja": "ページの余計なものなしで読む",
+  "ko": "페이지의 군더더기 없이 읽기",
+  "nl": "Lees hem zonder de rommel van de pagina",
+  "pl": "Czytaj bez bałaganu strony",
+  "pt-BR": "Leia sem a bagunça da página",
+  "zh-Hans": "去掉网页上的杂乱内容来阅读",
+  "zh-Hant": "去掉網頁上的雜亂內容來閱讀"
  },
  "Ready-made boards for every kind of work": {
   "de": "Fertige Boards für jede Art von Arbeit",
@@ -3456,6 +5081,19 @@
   "pt-BR": "Planos prontos para trabalhos que as pessoas repetem sempre",
   "zh-Hans": "为反复进行的工作准备的现成计划",
   "zh-Hant": "為反覆進行的工作準備的現成計畫"
+ },
+ "Recording other people? Ask them first": {
+  "de": "Nimmst du andere auf? Frag sie vorher",
+  "es": "¿Grabas a otras personas? Pídeles permiso antes",
+  "fr": "Vous enregistrez d’autres personnes ? Demandez-leur d’abord",
+  "it": "Registri altre persone? Chiedi prima a loro",
+  "ja": "ほかの人を録音する？まず本人に確認を",
+  "ko": "다른 사람을 녹음하나요? 먼저 물어보세요",
+  "nl": "Neem je anderen op? Vraag het ze eerst",
+  "pl": "Nagrywasz innych? Najpierw ich zapytaj",
+  "pt-BR": "Vai gravar outras pessoas? Peça a elas antes",
+  "zh-Hans": "要录别人？先征得他们同意",
+  "zh-Hant": "要錄別人？先徵求他們同意"
  },
  "Remind Me in CommandHQ": {
   "de": "In CommandHQ erinnern",
@@ -3548,6 +5186,19 @@
   "zh-Hans": "按 Return 键添加",
   "zh-Hant": "按 Return 鍵加入"
  },
+ "Return adds the next box": {
+  "de": "Return fügt das nächste Kästchen hinzu",
+  "es": "Retorno añade la siguiente casilla",
+  "fr": "Retour ajoute la case suivante",
+  "it": "A capo aggiunge la casella successiva",
+  "ja": "Returnで次のボックス",
+  "ko": "Return으로 다음 상자 추가",
+  "nl": "Return voegt het volgende vakje toe",
+  "pl": "Return dodaje kolejne pole",
+  "pt-BR": "Return adiciona a próxima caixa",
+  "zh-Hans": "按 Return 添加下一个勾选框",
+  "zh-Hant": "按 Return 新增下一個勾選框"
+ },
  "Return sets it": {
   "de": "Die Eingabetaste übernimmt es",
   "es": "Retorno la fija",
@@ -3573,6 +5224,32 @@
   "pt-BR": "Clique com o botão direito em um projeto",
   "zh-Hans": "右键点按一个项目",
   "zh-Hant": "在一個專案上按右鍵"
+ },
+ "Right-click a project in the sidebar": {
+  "de": "Rechtsklick auf ein Projekt in der Seitenleiste",
+  "es": "Clic secundario en un proyecto de la barra lateral",
+  "fr": "Clic droit sur un projet dans la barre latérale",
+  "it": "Clic destro su un progetto nella barra laterale",
+  "ja": "サイドバーのプロジェクトを右クリック",
+  "ko": "사이드바에서 프로젝트를 오른쪽 클릭",
+  "nl": "Klik met de rechtermuisknop op een project in de navigatiekolom",
+  "pl": "Kliknij prawym przyciskiem projekt na pasku bocznym",
+  "pt-BR": "Clique secundário em um projeto na barra lateral",
+  "zh-Hans": "在边栏中右键点按一个项目",
+  "zh-Hant": "在側邊欄中按右鍵點一下專案"
+ },
+ "Right-click a recording": {
+  "de": "Klicke mit der rechten Maustaste auf eine Aufnahme",
+  "es": "Haz clic con el botón derecho en una grabación",
+  "fr": "Cliquez sur un enregistrement avec le bouton droit",
+  "it": "Fai clic destro su una registrazione",
+  "ja": "録音を右クリック",
+  "ko": "녹음을 오른쪽 클릭",
+  "nl": "Klik met de rechtermuisknop op een opname",
+  "pl": "Kliknij nagranie prawym przyciskiem",
+  "pt-BR": "Clique com o botão direito numa gravação",
+  "zh-Hans": "右键点按一段录音",
+  "zh-Hant": "按右鍵點一下錄音"
  },
  "Right-click a row…": {
   "de": "Klicke mit der rechten Maustaste auf eine Zeile…",
@@ -3600,6 +5277,32 @@
   "zh-Hans": "右键点按一个任务…",
   "zh-Hant": "以右鍵點按一個任務…"
  },
+ "Right-click an empty spot › Select All": {
+  "de": "Rechtsklick auf eine freie Stelle › Alles auswählen",
+  "es": "Clic secundario en un hueco › Seleccionar todo",
+  "fr": "Clic droit sur un endroit vide › Tout sélectionner",
+  "it": "Clic destro su uno spazio vuoto › Seleziona tutto",
+  "ja": "空いている場所を右クリック › すべてを選択",
+  "ko": "빈 곳을 오른쪽 클릭 › 모두 선택",
+  "nl": "Rechtermuisknop op een lege plek › Selecteer alles",
+  "pl": "Prawy przycisk na pustym miejscu › Zaznacz wszystko",
+  "pt-BR": "Clique secundário em um espaço vazio › Selecionar tudo",
+  "zh-Hans": "右键点按空白处 › 全选",
+  "zh-Hant": "在空白處按右鍵 › 全選"
+ },
+ "Right-click an item": {
+  "de": "Klicke mit der rechten Maustaste auf ein Objekt",
+  "es": "Haz clic con el botón derecho en un elemento",
+  "fr": "Cliquez sur un élément avec le bouton droit",
+  "it": "Fai clic destro su un elemento",
+  "ja": "項目を右クリック",
+  "ko": "항목을 오른쪽 클릭",
+  "nl": "Klik met de rechtermuisknop op een onderdeel",
+  "pl": "Kliknij element prawym przyciskiem",
+  "pt-BR": "Clique com o botão direito num item",
+  "zh-Hans": "右键点按一个条目",
+  "zh-Hant": "按右鍵點一下一個項目"
+ },
  "Right-click the block…": {
   "de": "Klicke mit der rechten Maustaste auf den Block…",
   "es": "Haz clic con el botón derecho en el bloque…",
@@ -3626,6 +5329,19 @@
   "zh-Hans": "右键点按任务",
   "zh-Hant": "在任務上按右鍵"
  },
+ "Right-click › Restore Project": {
+  "de": "Rechtsklick › Projekt wiederherstellen",
+  "es": "Clic secundario › Restaurar proyecto",
+  "fr": "Clic droit › Restaurer le projet",
+  "it": "Clic destro › Ripristina progetto",
+  "ja": "右クリック › プロジェクトを復元",
+  "ko": "오른쪽 클릭 › 프로젝트 복원",
+  "nl": "Rechtermuisknop › Herstel project",
+  "pl": "Prawy przycisk › Przywróć projekt",
+  "pt-BR": "Clique secundário › Restaurar projeto",
+  "zh-Hans": "右键点按 › 恢复项目",
+  "zh-Hant": "按右鍵 › 還原專案"
+ },
  "Save": {
   "de": "Sichern",
   "es": "Guardar",
@@ -3638,6 +5354,32 @@
   "pt-BR": "Salvar",
   "zh-Hans": "保存",
   "zh-Hant": "儲存"
+ },
+ "Save Reading Copy keeps the article's text": {
+  "de": "„Lesekopie sichern“ behält den Text des Artikels",
+  "es": "Guardar copia de lectura conserva el texto del artículo",
+  "fr": "Enregistrer une copie de lecture garde le texte de l’article",
+  "it": "Salva copia di lettura conserva il testo dell’articolo",
+  "ja": "「閲覧用コピーを保存」で記事のテキストを保存",
+  "ko": "'읽기용 사본 저장'으로 글의 텍스트를 보관",
+  "nl": "Bewaar leeskopie houdt de tekst van het artikel vast",
+  "pl": "Zapisz kopię do czytania zachowuje tekst artykułu",
+  "pt-BR": "Salvar cópia de leitura guarda o texto do artigo",
+  "zh-Hans": "“保存阅读副本”会保留文章的文字",
+  "zh-Hant": "「儲存閱讀副本」會保留文章的文字"
+ },
+ "Save Reading Copy keeps the page's text": {
+  "de": "„Lesekopie sichern“ behält den Text der Seite",
+  "es": "Guardar copia de lectura conserva el texto de la página",
+  "fr": "Enregistrer une copie de lecture garde le texte de la page",
+  "it": "Salva copia di lettura conserva il testo della pagina",
+  "ja": "「閲覧用コピーを保存」でページのテキストを保存",
+  "ko": "'읽기용 사본 저장'으로 페이지의 텍스트를 보관",
+  "nl": "Bewaar leeskopie houdt de tekst van de pagina vast",
+  "pl": "Zapisz kopię do czytania zachowuje tekst strony",
+  "pt-BR": "Salvar cópia de leitura guarda o texto da página",
+  "zh-Hans": "“保存阅读副本”会保留网页的文字",
+  "zh-Hant": "「儲存閱讀副本」會保留網頁的文字"
  },
  "Save as Filter…": {
   "de": "Als Filter sichern …",
@@ -3678,6 +5420,19 @@
   "zh-Hans": "已保存 — 并同步到你的其他设备",
   "zh-Hant": "已儲存 — 並同步到你的其他裝置"
  },
+ "Saved — searchable, and readable offline": {
+  "de": "Gesichert – durchsuchbar und offline lesbar",
+  "es": "Guardada: se puede buscar y leer sin conexión",
+  "fr": "Enregistrée – consultable par recherche et lisible hors ligne",
+  "it": "Salvata: ricercabile e leggibile offline",
+  "ja": "保存済み――検索でき、オフラインで読める",
+  "ko": "저장됨 – 검색할 수 있고 오프라인으로 읽을 수 있음",
+  "nl": "Bewaard – doorzoekbaar en offline leesbaar",
+  "pl": "Zapisana – do wyszukania i czytania offline",
+  "pt-BR": "Salva: pesquisável e legível offline",
+  "zh-Hans": "已保存——可搜索，也可离线阅读",
+  "zh-Hant": "已儲存——可搜尋，也可離線閱讀"
+ },
  "Say what it is, in your own words": {
   "de": "Sag mit eigenen Worten, worum es geht",
   "es": "Di de qué se trata, con tus propias palabras",
@@ -3717,6 +5472,19 @@
   "zh-Hans": "在全部任务中搜索",
   "zh-Hant": "在全部任務中搜尋"
  },
+ "Search by name — or by words inside the files": {
+  "de": "Suche nach Namen – oder nach Wörtern in den Dateien",
+  "es": "Busca por nombre o por palabras dentro de los archivos",
+  "fr": "Cherchez par nom – ou par les mots contenus dans les fichiers",
+  "it": "Cerca per nome o per parole contenute nei file",
+  "ja": "名前で検索――またはファイル内の言葉で",
+  "ko": "이름으로 검색 – 또는 파일 속 단어로",
+  "nl": "Zoek op naam – of op woorden in de bestanden",
+  "pl": "Szukaj po nazwie – albo po słowach w plikach",
+  "pt-BR": "Busque pelo nome ou por palavras dentro dos arquivos",
+  "zh-Hans": "按名称搜索——或按文件里的文字搜索",
+  "zh-Hant": "依名稱搜尋——或依檔案裡的文字搜尋"
+ },
  "Search the paper (⌘F)": {
   "de": "Durchsuche das Paper (⌘F)",
   "es": "Busca en el artículo (⌘F)",
@@ -3729,6 +5497,19 @@
   "pt-BR": "Busque no artigo (⌘F)",
   "zh-Hans": "搜索论文（⌘F）",
   "zh-Hant": "搜尋論文（⌘F）"
+ },
+ "Search, rename or delete — kept on this device": {
+  "de": "Suchen, umbenennen oder löschen — bleibt auf diesem Gerät",
+  "es": "Busca, renombra o elimina — se quedan en este dispositivo",
+  "fr": "Rechercher, renommer ou supprimer — gardées sur cet appareil",
+  "it": "Cerca, rinomina o elimina — restano su questo dispositivo",
+  "ja": "検索、名前の変更、削除 — このデバイスに保存",
+  "ko": "검색, 이름 변경, 삭제 — 이 기기에 보관",
+  "nl": "Zoek, wijzig de naam of verwijder — blijven op dit apparaat",
+  "pl": "Szukaj, zmieniaj nazwy lub usuwaj — zostają na tym urządzeniu",
+  "pt-BR": "Busque, renomeie ou apague — ficam neste dispositivo",
+  "zh-Hans": "搜索、重命名或删除 — 保存在这台设备上",
+  "zh-Hant": "搜尋、重新命名或刪除 — 保存在這部裝置上"
  },
  "Select a project": {
   "de": "Wähle ein Projekt",
@@ -3743,6 +5524,19 @@
   "zh-Hans": "选择一个项目",
   "zh-Hant": "選擇一個專案"
  },
+ "Select — it's the first one picked": {
+  "de": "Auswählen – es ist das erste ausgewählte",
+  "es": "Seleccionar: es el primero elegido",
+  "fr": "Sélectionner – c’est le premier choisi",
+  "it": "Seleziona: è il primo scelto",
+  "ja": "選択――最初に選んだ項目になる",
+  "ko": "선택 – 처음 고른 항목이 됩니다",
+  "nl": "Selecteer – het is het eerste gekozen onderdeel",
+  "pl": "Wybierz – to pierwszy zaznaczony",
+  "pt-BR": "Selecionar: é o primeiro escolhido",
+  "zh-Hans": "选择——它是第一个选中的",
+  "zh-Hant": "選擇——它是第一個選取的"
+ },
  "Send it, save it to Files, or print it": {
   "de": "Senden, in „Dateien“ sichern oder drucken",
   "es": "Envíalo, guárdalo en Archivos o imprímelo",
@@ -3755,6 +5549,19 @@
   "pt-BR": "Envie, salve em Arquivos ou imprima",
   "zh-Hans": "发送、存储到“文件”，或打印",
   "zh-Hant": "傳送、儲存到「檔案」，或列印"
+ },
+ "Set before you start — per card": {
+  "de": "Vor dem Start festlegen – pro Karte",
+  "es": "Se ajusta antes de empezar, por tarjeta",
+  "fr": "À régler avant de commencer – pour chaque carte",
+  "it": "Da impostare prima di iniziare, per ogni scheda",
+  "ja": "始める前にカードごとに設定",
+  "ko": "시작 전에 설정 – 카드마다",
+  "nl": "Instellen voordat je begint – per kaart",
+  "pl": "Ustaw przed startem – dla każdej karty",
+  "pt-BR": "Defina antes de começar, por cartão",
+  "zh-Hans": "开始前设置——每张卡片单独设置",
+  "zh-Hant": "開始前設定——每張卡片各自設定"
  },
  "Set the filters — priority…": {
   "de": "Setze die Filter — Priorität…",
@@ -3808,6 +5615,58 @@
   "zh-Hans": "设置 — 或按 ⌘,",
   "zh-Hant": "設定 — 或按 ⌘,"
  },
+ "Settings › AI": {
+  "de": "Einstellungen › KI",
+  "es": "Ajustes › IA",
+  "fr": "Réglages › IA",
+  "it": "Impostazioni › IA",
+  "ja": "設定 › AI",
+  "ko": "설정 › AI",
+  "nl": "Instellingen › AI",
+  "pl": "Ustawienia › AI",
+  "pt-BR": "Ajustes › IA",
+  "zh-Hans": "设置 › AI",
+  "zh-Hant": "設定 › AI"
+ },
+ "Settings › AI Assistant": {
+  "de": "Einstellungen › KI-Assistent",
+  "es": "Ajustes › Asistente de IA",
+  "fr": "Réglages › Assistant IA",
+  "it": "Impostazioni › Assistente IA",
+  "ja": "設定 › AIアシスタント",
+  "ko": "설정 › AI 어시스턴트",
+  "nl": "Instellingen › AI-assistent",
+  "pl": "Ustawienia › Asystent AI",
+  "pt-BR": "Ajustes › Assistente de IA",
+  "zh-Hans": "设置 › AI 助手",
+  "zh-Hant": "設定 › AI 助理"
+ },
+ "Settings › Ask CommandHQ…": {
+  "de": "Einstellungen › CommandHQ fragen …",
+  "es": "Ajustes › Preguntar a CommandHQ…",
+  "fr": "Réglages › Demander à CommandHQ…",
+  "it": "Impostazioni › Chiedi a CommandHQ…",
+  "ja": "設定 › CommandHQ に質問…",
+  "ko": "설정 › CommandHQ에 묻기…",
+  "nl": "Instellingen › Vraag het CommandHQ…",
+  "pl": "Ustawienia › Zapytaj CommandHQ…",
+  "pt-BR": "Ajustes › Pergunte ao CommandHQ…",
+  "zh-Hans": "设置 › 询问 CommandHQ…",
+  "zh-Hant": "設定 › 詢問 CommandHQ…"
+ },
+ "Settings › Sync Now": {
+  "de": "Einstellungen › Jetzt synchronisieren",
+  "es": "Ajustes › Sincronizar ahora",
+  "fr": "Réglages › Synchroniser maintenant",
+  "it": "Impostazioni › Sincronizza ora",
+  "ja": "設定 › 今すぐ同期",
+  "ko": "설정 › 지금 동기화",
+  "nl": "Instellingen › Synchroniseer nu",
+  "pl": "Ustawienia › Synchronizuj teraz",
+  "pt-BR": "Ajustes › Sincronizar Agora",
+  "zh-Hans": "设置 › 立即同步",
+  "zh-Hant": "設定 › 立即同步"
+ },
  "Show Minimap — the whole board in the corner": {
   "de": "„Minikarte einblenden“ — das ganze Board in der Ecke",
   "es": "Mostrar minimapa — todo el tablero en la esquina",
@@ -3833,6 +5692,19 @@
   "pt-BR": "Deslize o retângulo — o quadro acompanha",
   "zh-Hans": "滑动方框——画板随之移动",
   "zh-Hant": "滑動方框——畫板隨之移動"
+ },
+ "Speed…": {
+  "de": "Tempo …",
+  "es": "Velocidad…",
+  "fr": "Vitesse…",
+  "it": "Velocità…",
+  "ja": "速度…",
+  "ko": "속도…",
+  "nl": "Snelheid…",
+  "pl": "Prędkość…",
+  "pt-BR": "Velocidade…",
+  "zh-Hans": "速度…",
+  "zh-Hant": "速度…"
  },
  "Stakeholder Update Draft… — AI writes the email": {
   "de": "Entwurf für Stakeholder-Update … — KI schreibt die E-Mail",
@@ -3899,6 +5771,19 @@
   "zh-Hans": "开始日期：你计划开始的那天",
   "zh-Hant": "開始日期：你計畫開始的那天"
  },
+ "Start from a starter — its sections ready": {
+  "de": "Beginne mit einer Vorlage – ihre Abschnitte sind fertig",
+  "es": "Empieza con una plantilla: sus secciones ya están listas",
+  "fr": "Partez d’un modèle – ses sections sont prêtes",
+  "it": "Parti da un modello: le sue sezioni sono pronte",
+  "ja": "テンプレートから始める――セクションは用意済み",
+  "ko": "템플릿에서 시작 – 섹션이 준비되어 있습니다",
+  "nl": "Begin met een sjabloon – de secties staan klaar",
+  "pl": "Zacznij od szablonu – jego sekcje są gotowe",
+  "pt-BR": "Comece de um modelo: as seções já estão prontas",
+  "zh-Hans": "从模板开始——分区已经准备好",
+  "zh-Hant": "從範本開始——區段已經準備好"
+ },
  "Start its timer…": {
   "de": "Starte den Timer…",
   "es": "Inicia su temporizador…",
@@ -3963,6 +5848,19 @@
   "pt-BR": "Pare quando a reunião terminar",
   "zh-Hans": "会议结束时停止",
   "zh-Hant": "會議結束時停止"
+ },
+ "Summary — a few sentences on the whole meeting": {
+  "de": "Zusammenfassung – ein paar Sätze zum ganzen Meeting",
+  "es": "Resumen: unas frases sobre toda la reunión",
+  "fr": "Résumé – quelques phrases sur toute la réunion",
+  "it": "Riassunto: poche frasi sull’intera riunione",
+  "ja": "要約――会議全体を数文で",
+  "ko": "요약 – 회의 전체를 몇 문장으로",
+  "nl": "Samenvatting – een paar zinnen over de hele vergadering",
+  "pl": "Podsumowanie – kilka zdań o całym spotkaniu",
+  "pt-BR": "Resumo: algumas frases sobre a reunião toda",
+  "zh-Hans": "总结——用几句话概括整个会议",
+  "zh-Hant": "總結——用幾句話概括整場會議"
  },
  "Swipe left: start its timer": {
   "de": "Nach links wischen: Timer starten",
@@ -4081,6 +5979,19 @@
   "zh-Hans": "同步与备份",
   "zh-Hant": "同步與備份"
  },
+ "Sync Now": {
+  "de": "Jetzt synchronisieren",
+  "es": "Sincronizar ahora",
+  "fr": "Synchroniser maintenant",
+  "it": "Sincronizza ora",
+  "ja": "今すぐ同期",
+  "ko": "지금 동기화",
+  "nl": "Synchroniseer nu",
+  "pl": "Synchronizuj teraz",
+  "pt-BR": "Sincronizar Agora",
+  "zh-Hans": "立即同步",
+  "zh-Hant": "立即同步"
+ },
  "System Settings › General › Language & Region › Applications › CommandHQ.": {
   "de": "Systemeinstellungen › Allgemein › Sprache & Region › Programme › CommandHQ.",
   "es": "Ajustes del Sistema › General › Idioma y región › Aplicaciones › CommandHQ.",
@@ -4120,6 +6031,19 @@
   "zh-Hans": "表格、代码和公式——同一栏中",
   "zh-Hant": "表格、程式碼和公式——同一列中"
  },
+ "Take Notes on a Canvas": {
+  "de": "Notizen auf einem Canvas machen",
+  "es": "Tomar notas en un lienzo",
+  "fr": "Prendre des notes sur un canvas",
+  "it": "Prendi appunti su un canvas",
+  "ja": "キャンバスでノートを取る",
+  "ko": "캔버스에서 노트 작성",
+  "nl": "Notities maken op een canvas",
+  "pl": "Rób notatki na kanwie",
+  "pt-BR": "Fazer anotações em um canvas",
+  "zh-Hans": "在画布上做笔记",
+  "zh-Hant": "在畫布上做筆記"
+ },
  "Take notes beside the transcript — each note keeps its moment": {
   "de": "Notizen neben dem Transkript – jede behält ihren Moment",
   "es": "Notas junto a la transcripción: cada una guarda su momento",
@@ -4145,6 +6069,19 @@
   "pt-BR": "Toque em + para um novo projeto",
   "zh-Hans": "轻点 + 新建项目",
   "zh-Hant": "點一下 + 新增專案"
+ },
+ "Tap + — photos, files, scans, links or a note": {
+  "de": "Tippe auf + – Fotos, Dateien, Scans, Links oder eine Notiz",
+  "es": "Toca +: fotos, archivos, escaneos, enlaces o una nota",
+  "fr": "Touchez + – photos, fichiers, numérisations, liens ou une note",
+  "it": "Tocca +: foto, file, scansioni, link o una nota",
+  "ja": "+をタップ――写真、ファイル、スキャン、リンク、メモ",
+  "ko": "+ 탭 – 사진, 파일, 스캔, 링크 또는 메모",
+  "nl": "Tik op + – foto's, bestanden, scans, links of een notitie",
+  "pl": "Stuknij + – zdjęcia, pliki, skany, linki lub notatka",
+  "pt-BR": "Toque em +: fotos, arquivos, digitalizações, links ou uma nota",
+  "zh-Hans": "轻点 +——照片、文件、扫描件、链接或笔记",
+  "zh-Hant": "點一下 +——照片、檔案、掃描、連結或筆記"
  },
  "Tap Add Attachment": {
   "de": "Tippe auf „Anhang hinzufügen“",
@@ -4380,6 +6317,32 @@
   "zh-Hans": "轻点“欢迎使用 CommandHQ…”",
   "zh-Hant": "點一下「歡迎使用 CommandHQ…」"
  },
+ "Tap a kind — only the pictures": {
+  "de": "Tippe auf eine Art – nur die Bilder",
+  "es": "Toca un tipo: solo las imágenes",
+  "fr": "Touchez un type – seulement les images",
+  "it": "Tocca un tipo: solo le immagini",
+  "ja": "種類をタップ――画像だけ",
+  "ko": "종류 탭 – 사진만",
+  "nl": "Tik op een soort – alleen de afbeeldingen",
+  "pl": "Stuknij rodzaj – tylko obrazy",
+  "pt-BR": "Toque num tipo: só as imagens",
+  "zh-Hans": "轻点一种类型——只显示图片",
+  "zh-Hant": "點一下一種類型——只顯示圖片"
+ },
+ "Tap a line — the player jumps there": {
+  "de": "Tippe auf eine Zeile – der Player springt dorthin",
+  "es": "Toca una línea: el reproductor salta allí",
+  "fr": "Touchez une ligne – le lecteur y saute",
+  "it": "Tocca una riga: il player salta lì",
+  "ja": "行をタップ――プレーヤーがそこへジャンプ",
+  "ko": "줄 탭 – 플레이어가 그곳으로 이동",
+  "nl": "Tik op een regel – de speler springt erheen",
+  "pl": "Stuknij wiersz – odtwarzacz tam przeskakuje",
+  "pt-BR": "Toque numa linha: o player pula para lá",
+  "zh-Hans": "轻点一行——播放器跳到那里",
+  "zh-Hant": "點一下一行——播放器跳到那裡"
+ },
  "Tap a meeting": {
   "de": "Tippe auf ein Meeting",
   "es": "Toca una reunión",
@@ -4405,6 +6368,32 @@
   "pt-BR": "Toque em um marco…",
   "zh-Hans": "轻点里程碑…",
   "zh-Hant": "點一下里程碑…"
+ },
+ "Tap a page — the paper opens there": {
+  "de": "Tippe auf eine Seite – das Paper öffnet sich dort",
+  "es": "Toca una página: el artículo se abre ahí",
+  "fr": "Touchez une page – l’article s’ouvre là",
+  "it": "Tocca una pagina: l’articolo si apre lì",
+  "ja": "ページをタップ――論文がそこで開く",
+  "ko": "페이지 탭 – 논문이 그곳에서 열립니다",
+  "nl": "Tik op een pagina – het artikel opent daar",
+  "pl": "Stuknij stronę – artykuł otwiera się w tym miejscu",
+  "pt-BR": "Toque numa página: o artigo abre ali",
+  "zh-Hans": "轻点一个页码——论文在那里打开",
+  "zh-Hant": "點一下一個頁碼——論文在那裡打開"
+ },
+ "Tap again — Done": {
+  "de": "Noch einmal tippen — Erledigt",
+  "es": "Toca otra vez — Completada",
+  "fr": "Touchez encore — Terminée",
+  "it": "Tocca ancora — Completata",
+  "ja": "もう一度タップ — 完了",
+  "ko": "한 번 더 탭 — 완료",
+  "nl": "Tik nog eens — Voltooid",
+  "pl": "Stuknij jeszcze raz — Ukończone",
+  "pt-BR": "Toque de novo — Concluída",
+  "zh-Hans": "再轻点一次 — 已完成",
+  "zh-Hant": "再點一下 — 已完成"
  },
  "Tap an arrow — a connected idea": {
   "de": "Tippe auf einen Pfeil — eine verbundene Idee",
@@ -4458,6 +6447,19 @@
   "zh-Hans": "轻点即可打开",
   "zh-Hant": "點一下即可打開"
  },
+ "Tap it — the paper opens on that page": {
+  "de": "Tippe darauf – das Paper öffnet sich auf dieser Seite",
+  "es": "Tócalo: el artículo se abre en esa página",
+  "fr": "Touchez-le – l’article s’ouvre à cette page",
+  "it": "Toccalo: l’articolo si apre a quella pagina",
+  "ja": "タップ――論文がそのページで開く",
+  "ko": "탭 – 논문이 그 페이지에서 열립니다",
+  "nl": "Tik erop – het artikel opent op die pagina",
+  "pl": "Stuknij – artykuł otworzy się na tej stronie",
+  "pt-BR": "Toque: o artigo abre naquela página",
+  "zh-Hans": "轻点它——论文在那一页打开",
+  "zh-Hant": "點一下——論文在那一頁打開"
+ },
  "Tap the block…": {
   "de": "Tippe auf den Block…",
   "es": "Toca el bloque…",
@@ -4484,6 +6486,19 @@
   "zh-Hans": "轻点圆圈推进它",
   "zh-Hant": "點一下圓圈推進它"
  },
+ "Tap the circle — In Progress": {
+  "de": "Auf den Kreis tippen — In Arbeit",
+  "es": "Toca el círculo — En curso",
+  "fr": "Touchez le cercle — En cours",
+  "it": "Tocca il cerchio — In corso",
+  "ja": "丸をタップ — 進行中",
+  "ko": "원을 탭 — 진행 중",
+  "nl": "Tik op het rondje — Bezig",
+  "pl": "Stuknij kółko — W toku",
+  "pt-BR": "Toque no círculo — Em andamento",
+  "zh-Hans": "轻点圆圈 — 进行中",
+  "zh-Hant": "點一下圓圈 — 進行中"
+ },
  "Tap the filter button…": {
   "de": "Tippe auf die Filtertaste…",
   "es": "Toca el botón de filtro…",
@@ -4497,6 +6512,19 @@
   "zh-Hans": "轻点筛选按钮…",
   "zh-Hant": "點一下篩選按鈕…"
  },
+ "Tap the items you want": {
+  "de": "Tippe auf die gewünschten Objekte",
+  "es": "Toca los elementos que quieras",
+  "fr": "Touchez les éléments voulus",
+  "it": "Tocca gli elementi che vuoi",
+  "ja": "目的の項目をタップ",
+  "ko": "원하는 항목 탭",
+  "nl": "Tik op de onderdelen die je wilt",
+  "pl": "Stuknij elementy, które chcesz",
+  "pt-BR": "Toque nos itens que quiser",
+  "zh-Hans": "轻点你想要的条目",
+  "zh-Hant": "點一下你想要的項目"
+ },
  "Tap the list button…": {
   "de": "Tippe auf die Listentaste…",
   "es": "Toca el botón de lista…",
@@ -4509,6 +6537,19 @@
   "pt-BR": "Toque no botão de lista…",
   "zh-Hans": "轻点列表按钮…",
   "zh-Hant": "點一下列表按鈕…"
+ },
+ "Tap the others you want": {
+  "de": "Tippe auf die anderen, die du willst",
+  "es": "Toca los demás que quieras",
+  "fr": "Touchez les autres que vous voulez",
+  "it": "Tocca gli altri che vuoi",
+  "ja": "ほかの項目もタップ",
+  "ko": "원하는 나머지 항목 탭",
+  "nl": "Tik op de andere die je wilt",
+  "pl": "Stuknij pozostałe, które chcesz",
+  "pt-BR": "Toque nos outros que quiser",
+  "zh-Hans": "轻点你想要的其他条目",
+  "zh-Hant": "點一下你想要的其他項目"
  },
  "Tap the sticky note and type": {
   "de": "Tippe auf die Haftnotiz und schreibe",
@@ -4692,6 +6733,19 @@
   "zh-Hans": "“备注”工具可在页面上贴一张便签",
   "zh-Hant": "「備註」工具可在頁面上貼一張便利貼"
  },
+ "The Time view (⌘4) — every project": {
+  "de": "Die Zeitansicht (⌘4) – alle Projekte",
+  "es": "La vista Tiempo (⌘4): todos los proyectos",
+  "fr": "La vue Temps (⌘4) — tous les projets",
+  "it": "La vista Tempo (⌘4): tutti i progetti",
+  "ja": "時間ビュー（⌘4）— すべてのプロジェクト",
+  "ko": "시간 보기(⌘4) — 모든 프로젝트",
+  "nl": "De weergave Tijd (⌘4) – alle projecten",
+  "pl": "Widok Czas (⌘4) — wszystkie projekty",
+  "pt-BR": "A visão Tempo (⌘4) — todos os projetos",
+  "zh-Hans": "时间视图（⌘4）——所有项目",
+  "zh-Hant": "時間檢視（⌘4）——所有專案"
+ },
  "The all-day row: what's due — ! means overdue": {
   "de": "Die Ganztagszeile: was fällig ist — ! heißt überfällig",
   "es": "La fila de todo el día: lo que vence — ! significa atrasado",
@@ -4717,6 +6771,32 @@
   "pt-BR": "A linha de dia inteiro: o que vence — vermelho significa atrasado",
   "zh-Hans": "全天行：到期事项 — 红色表示已逾期",
   "zh-Hant": "整天列：到期事項 — 紅色表示已逾期"
+ },
+ "The bar acts on all of them": {
+  "de": "Die Leiste wirkt auf alle",
+  "es": "La barra actúa sobre todos",
+  "fr": "La barre agit sur tous",
+  "it": "La barra agisce su tutti",
+  "ja": "バーがすべてに作用",
+  "ko": "막대가 모두에 적용",
+  "nl": "De balk werkt op allemaal",
+  "pl": "Pasek działa na wszystkie",
+  "pt-BR": "A barra age em todos",
+  "zh-Hans": "这个栏对所有选中项生效",
+  "zh-Hant": "這個列對所有選取項目生效"
+ },
+ "The bar acts on all of them — Add to Favorites": {
+  "de": "Die Leiste wirkt auf alle – Zu Favoriten hinzufügen",
+  "es": "La barra actúa sobre todos: Añadir a Favoritos",
+  "fr": "La barre agit sur tous – Ajouter aux favoris",
+  "it": "La barra agisce su tutti: Aggiungi ai Preferiti",
+  "ja": "バーがすべてに作用――お気に入りに追加",
+  "ko": "막대가 모두에 적용 – 즐겨찾기에 추가",
+  "nl": "De balk werkt op allemaal – Voeg toe aan favorieten",
+  "pl": "Pasek działa na wszystkie – Dodaj do ulubionych",
+  "pt-BR": "A barra age em todos: Adicionar aos Favoritos",
+  "zh-Hans": "这个栏对所有选中项生效——添加到个人收藏",
+  "zh-Hant": "這個列對所有選取項目生效——加入喜好項目"
  },
  "The bar counts them": {
   "de": "Die Leiste zählt mit",
@@ -4809,6 +6889,45 @@
   "zh-Hans": "一天尽在一处 — 还有为你写好的洞察",
   "zh-Hant": "一天盡在一處 — 還有為你寫好的洞察"
  },
+ "The first line is its title": {
+  "de": "Die erste Zeile ist ihr Titel",
+  "es": "La primera línea es su título",
+  "fr": "La première ligne est son titre",
+  "it": "La prima riga è il titolo",
+  "ja": "最初の行がタイトルになる",
+  "ko": "첫 줄이 제목이 됩니다",
+  "nl": "De eerste regel is de titel",
+  "pl": "Pierwszy wiersz to jej tytuł",
+  "pt-BR": "A primeira linha é o título",
+  "zh-Hans": "第一行就是标题",
+  "zh-Hant": "第一行就是標題"
+ },
+ "The line under Start Recording says where the words are made": {
+  "de": "Die Zeile unter „Aufnahme starten“ sagt, wo die Wörter entstehen",
+  "es": "La línea bajo Empezar a grabar dice dónde se generan las palabras",
+  "fr": "La ligne sous Démarrer l’enregistrement indique où les mots sont produits",
+  "it": "La riga sotto Avvia registrazione dice dove nascono le parole",
+  "ja": "「録音を開始」の下の一行が、言葉がどこで作られるかを示す",
+  "ko": "'녹음 시작' 아래 한 줄이 단어가 어디서 만들어지는지 알려줍니다",
+  "nl": "De regel onder 'Start opname' zegt waar de woorden gemaakt worden",
+  "pl": "Wiersz pod Rozpocznij nagrywanie mówi, gdzie powstają słowa",
+  "pt-BR": "A linha abaixo de Iniciar gravação diz onde as palavras são geradas",
+  "zh-Hans": "“开始录音”下方的一行说明文字在哪里生成",
+  "zh-Hant": "「開始錄音」下方的一行說明文字在哪裡產生"
+ },
+ "The marks sit on top — the picture itself is unchanged": {
+  "de": "Die Markierungen liegen obenauf – das Bild selbst bleibt unverändert",
+  "es": "Las marcas quedan encima; la imagen en sí no cambia",
+  "fr": "Les annotations sont posées par-dessus – l’image elle-même ne change pas",
+  "it": "I segni stanno sopra: l’immagine in sé non cambia",
+  "ja": "書き込みは上に重なるだけ――画像自体は変わらない",
+  "ko": "표시는 위에 얹힐 뿐 – 사진 자체는 바뀌지 않습니다",
+  "nl": "De markeringen liggen erbovenop – de afbeelding zelf verandert niet",
+  "pl": "Oznaczenia leżą na wierzchu – sam obraz się nie zmienia",
+  "pt-BR": "As marcas ficam por cima; a imagem em si não muda",
+  "zh-Hans": "标记叠在上面——图片本身没有改变",
+  "zh-Hant": "標示疊在上面——圖片本身沒有改變"
+ },
  "The next 7 days — around meetings and blocks": {
   "de": "Die nächsten 7 Tage — um Meetings und Blöcke herum",
   "es": "Los próximos 7 días — alrededor de reuniones y bloques",
@@ -4821,6 +6940,19 @@
   "pt-BR": "Os próximos 7 dias — em volta de reuniões e blocos",
   "zh-Hans": "未来7天 — 避开会议和时间块",
   "zh-Hant": "未來7天 — 避開會議和時段"
+ },
+ "The outline jumps to a function": {
+  "de": "Die Gliederung springt zu einer Funktion",
+  "es": "El esquema salta a una función",
+  "fr": "La structure saute à une fonction",
+  "it": "La struttura salta a una funzione",
+  "ja": "アウトラインから関数へジャンプ",
+  "ko": "개요에서 함수로 이동",
+  "nl": "Het overzicht springt naar een functie",
+  "pl": "Konspekt przeskakuje do funkcji",
+  "pt-BR": "A estrutura pula para uma função",
+  "zh-Hans": "大纲跳到一个函数",
+  "zh-Hant": "大綱跳到一個函式"
  },
  "The project arrives with its tasks, headings and milestones": {
   "de": "Das Projekt kommt mit Aufgaben, Überschriften und Meilensteinen",
@@ -4861,6 +6993,19 @@
   "zh-Hans": "项目打开，里程碑和任务都在。",
   "zh-Hant": "專案打開，里程碑和任務都在。"
  },
+ "The project, with its milestones and tasks": {
+  "de": "Das Projekt, mit seinen Meilensteinen und Aufgaben",
+  "es": "El proyecto, con sus hitos y tareas",
+  "fr": "Le projet, avec ses jalons et ses tâches",
+  "it": "Il progetto, con traguardi e attività",
+  "ja": "マイルストーンとタスクがそろったプロジェクト",
+  "ko": "마일스톤과 작업이 갖춰진 프로젝트",
+  "nl": "Het project, met zijn mijlpalen en taken",
+  "pl": "Projekt z kamieniami milowymi i zadaniami",
+  "pt-BR": "O projeto, com seus marcos e tarefas",
+  "zh-Hans": "项目已带有里程碑和任务",
+  "zh-Hant": "專案已帶有里程碑和任務"
+ },
  "The rest of the bar is under More": {
   "de": "Der Rest der Leiste liegt unter „Mehr“",
   "es": "El resto de la barra está en Más",
@@ -4887,6 +7032,19 @@
   "zh-Hans": "这一行会显示它的日期",
   "zh-Hant": "這一列會顯示它的日期"
  },
+ "The saved plan shows what moved": {
+  "de": "Der gespeicherte Plan zeigt, was sich verschoben hat",
+  "es": "El plan guardado muestra qué se movió",
+  "fr": "Le plan enregistré montre ce qui a bougé",
+  "it": "Il piano salvato mostra cosa si è spostato",
+  "ja": "保存した計画で、何がずれたかがわかります",
+  "ko": "저장한 계획이 무엇이 밀렸는지 보여 줘요",
+  "nl": "Het bewaarde plan laat zien wat er verschoof",
+  "pl": "Zapisany plan pokazuje, co się przesunęło",
+  "pt-BR": "O plano salvo mostra o que mudou",
+  "zh-Hans": "保存的计划显示了哪些有变动",
+  "zh-Hant": "儲存的計畫顯示了哪些有變動"
+ },
  "The schedule reads back in words": {
   "de": "Der Plan steht noch einmal in Worten da",
   "es": "La programación se lee en palabras",
@@ -4899,6 +7057,32 @@
   "pt-BR": "A programação aparece por extenso",
   "zh-Hans": "日程会用文字复述一遍",
   "zh-Hant": "排程會用文字複述一遍"
+ },
+ "The steps for this Mac — and buttons that take you there": {
+  "de": "Die Schritte für diesen Mac — und Tasten, die dich direkt hinführen",
+  "es": "Los pasos para este Mac — y botones que te llevan allí",
+  "fr": "Les étapes pour ce Mac — et des boutons qui vous y mènent",
+  "it": "I passaggi per questo Mac — e pulsanti che ti ci portano",
+  "ja": "このMacでの手順 — そこへ連れて行くボタンも",
+  "ko": "이 Mac에서의 단계 — 바로 이동하는 버튼까지",
+  "nl": "De stappen voor deze Mac — en knoppen die je erheen brengen",
+  "pl": "Kroki dla tego Maca — i przyciski, które cię tam zaprowadzą",
+  "pt-BR": "Os passos para este Mac — e botões que levam você até lá",
+  "zh-Hans": "这台 Mac 上的步骤 — 还有带你直达的按钮",
+  "zh-Hant": "這台 Mac 上的步驟 — 還有帶你直達的按鈕"
+ },
+ "The steps for this device — and buttons that take you there": {
+  "de": "Die Schritte für dieses Gerät — und Tasten, die dich direkt hinführen",
+  "es": "Los pasos para este dispositivo — y botones que te llevan allí",
+  "fr": "Les étapes pour cet appareil — et des boutons qui vous y mènent",
+  "it": "I passaggi per questo dispositivo — e pulsanti che ti ci portano",
+  "ja": "このデバイスでの手順 — そこへ連れて行くボタンも",
+  "ko": "이 기기에서의 단계 — 바로 이동하는 버튼까지",
+  "nl": "De stappen voor dit apparaat — en knoppen die je erheen brengen",
+  "pl": "Kroki dla tego urządzenia — i przyciski, które cię tam zaprowadzą",
+  "pt-BR": "Os passos para este dispositivo — e botões que levam você até lá",
+  "zh-Hans": "这台设备上的步骤 — 还有带你直达的按钮",
+  "zh-Hant": "這部裝置上的步驟 — 還有帶你直達的按鈕"
  },
  "The task carries its day and time": {
   "de": "Die Aufgabe trägt jetzt Tag und Uhrzeit",
@@ -5017,6 +7201,32 @@
   "zh-Hans": "整周计划，一目了然",
   "zh-Hant": "整週計畫，一目了然"
  },
+ "The words are made on this Mac — the audio syncs like your other Library files": {
+  "de": "Die Wörter entstehen auf diesem Mac – der Ton wird wie deine anderen Dateien in der Bibliothek synchronisiert",
+  "es": "Las palabras se generan en este Mac; el audio se sincroniza como tus otros archivos de la Biblioteca",
+  "fr": "Les mots sont produits sur ce Mac – l’audio se synchronise comme vos autres fichiers de la bibliothèque",
+  "it": "Le parole nascono su questo Mac; l’audio si sincronizza come gli altri file della Libreria",
+  "ja": "言葉はこのMacで作られる――音声はライブラリのほかのファイルと同じように同期される",
+  "ko": "단어는 이 Mac에서 만들어집니다 – 오디오는 라이브러리의 다른 파일처럼 동기화됩니다",
+  "nl": "De woorden worden op deze Mac gemaakt – het geluid synchroniseert zoals je andere bestanden in de Bibliotheek",
+  "pl": "Słowa powstają na tym Macu – dźwięk synchronizuje się jak inne twoje pliki w Bibliotece",
+  "pt-BR": "As palavras são geradas neste Mac; o áudio sincroniza como seus outros arquivos da Biblioteca",
+  "zh-Hans": "文字在这台 Mac 上生成——音频像资料库里的其他文件一样同步",
+  "zh-Hant": "文字在這台 Mac 上產生——音訊會像資料庫裡的其他檔案一樣同步"
+ },
+ "There": {
+  "de": "Da",
+  "es": "Ahí está",
+  "fr": "Voilà",
+  "it": "Eccolo",
+  "ja": "開きました",
+  "ko": "도착",
+  "nl": "Daar",
+  "pl": "Gotowe",
+  "pt-BR": "Pronto",
+  "zh-Hans": "到了",
+  "zh-Hant": "到了"
+ },
  "There it is — in the project it belongs to": {
   "de": "Da ist sie — im richtigen Projekt",
   "es": "Ahí está — en el proyecto al que pertenece",
@@ -5056,6 +7266,19 @@
   "zh-Hans": "它就在这里等着",
   "zh-Hant": "它就在這裡等著"
  },
+ "This week: three projects, by day and by task": {
+  "de": "Diese Woche: drei Projekte, nach Tag und nach Aufgabe",
+  "es": "Esta semana: tres proyectos, por día y por tarea",
+  "fr": "Cette semaine : trois projets, par jour et par tâche",
+  "it": "Questa settimana: tre progetti, per giorno e per attività",
+  "ja": "今週：3つのプロジェクトを日別・タスク別に",
+  "ko": "이번 주: 세 프로젝트를 날짜별, 작업별로",
+  "nl": "Deze week: drie projecten, per dag en per taak",
+  "pl": "Ten tydzień: trzy projekty, według dni i zadań",
+  "pt-BR": "Esta semana: três projetos, por dia e por tarefa",
+  "zh-Hans": "本周：三个项目，按天、按任务",
+  "zh-Hant": "本週：三個專案，按天、按任務"
+ },
  "Tick a step off when it's done": {
   "de": "Hake einen Schritt ab, wenn er erledigt ist",
   "es": "Marca un paso cuando esté hecho",
@@ -5094,6 +7317,19 @@
   "pt-BR": "Marque a tarefa pela qual ela espera",
   "zh-Hans": "勾选它要等待的任务",
   "zh-Hant": "勾選它要等待的任務"
+ },
+ "Tick them off as you go": {
+  "de": "Hake sie unterwegs ab",
+  "es": "Márcalos a medida que avanzas",
+  "fr": "Cochez-les au fur et à mesure",
+  "it": "Spuntale man mano",
+  "ja": "進みながらチェック",
+  "ko": "하나씩 체크하며 진행",
+  "nl": "Vink ze onderweg af",
+  "pl": "Odhaczaj je na bieżąco",
+  "pt-BR": "Marque-os conforme avança",
+  "zh-Hans": "边做边勾掉",
+  "zh-Hant": "邊做邊勾掉"
  },
  "Titles and due dates come along": {
   "de": "Titel und Fälligkeitsdaten kommen mit",
@@ -5225,6 +7461,19 @@
   "zh-Hans": "按住一个空闲时间",
   "zh-Hant": "按住空閒的時間"
  },
+ "Touch and hold an item": {
+  "de": "Halte ein Objekt gedrückt",
+  "es": "Mantén pulsado un elemento",
+  "fr": "Maintenez le doigt sur un élément",
+  "it": "Tieni premuto un elemento",
+  "ja": "項目を長押し",
+  "ko": "항목을 길게 누르기",
+  "nl": "Houd een onderdeel ingedrukt",
+  "pl": "Przytrzymaj element",
+  "pt-BR": "Mantenha o dedo sobre um item",
+  "zh-Hans": "按住一个条目",
+  "zh-Hant": "按住一個項目"
+ },
  "Touch and hold it again…": {
   "de": "Halte ihn noch einmal gedrückt…",
   "es": "Vuelve a mantenerlo pulsado…",
@@ -5251,6 +7500,19 @@
   "zh-Hans": "按住该时间块…",
   "zh-Hant": "按住該時段…"
  },
+ "Touch and hold the note block": {
+  "de": "Das Notizblatt gedrückt halten",
+  "es": "Mantén pulsada la hoja de notas",
+  "fr": "Touchez longuement la page de notes",
+  "it": "Tocca e tieni premuto il foglio di appunti",
+  "ja": "ノートページを長押し",
+  "ko": "노트 페이지를 길게 누르기",
+  "nl": "Houd het notitieblad vast",
+  "pl": "Przytrzymaj kartkę notatek",
+  "pt-BR": "Toque e segure a folha de notas",
+  "zh-Hans": "按住笔记页",
+  "zh-Hant": "按住筆記頁"
+ },
  "Touch and hold the task": {
   "de": "Halte die Aufgabe gedrückt",
   "es": "Mantén pulsada la tarea",
@@ -5263,6 +7525,19 @@
   "pt-BR": "Mantenha o toque na tarefa",
   "zh-Hans": "按住该任务",
   "zh-Hant": "按住該任務"
+ },
+ "Touch and hold the text": {
+  "de": "Halte den Text gedrückt",
+  "es": "Mantén pulsado el texto",
+  "fr": "Maintenez le doigt sur le texte",
+  "it": "Tieni premuto sul testo",
+  "ja": "テキストを長押し",
+  "ko": "텍스트를 길게 누르기",
+  "nl": "Houd de tekst ingedrukt",
+  "pl": "Przytrzymaj tekst",
+  "pt-BR": "Mantenha o dedo sobre o texto",
+  "zh-Hans": "按住文本",
+  "zh-Hant": "按住文字"
  },
  "Touch and hold the wand": {
   "de": "Halte den Zauberstab gedrückt",
@@ -5342,6 +7617,32 @@
   "zh-Hans": "打开“iCloud 同步”开关",
   "zh-Hant": "打開「iCloud 同步」開關"
  },
+ "Type a few letters": {
+  "de": "Ein paar Buchstaben tippen",
+  "es": "Escribe unas letras",
+  "fr": "Tapez quelques lettres",
+  "it": "Digita qualche lettera",
+  "ja": "数文字入力",
+  "ko": "몇 글자 입력",
+  "nl": "Typ een paar letters",
+  "pl": "Wpisz kilka liter",
+  "pt-BR": "Digite algumas letras",
+  "zh-Hans": "输入几个字母",
+  "zh-Hant": "輸入幾個字母"
+ },
+ "Type a word": {
+  "de": "Ein Wort tippen",
+  "es": "Escribe una palabra",
+  "fr": "Tapez un mot",
+  "it": "Digita una parola",
+  "ja": "言葉を入力",
+  "ko": "단어 입력",
+  "nl": "Typ een woord",
+  "pl": "Wpisz słowo",
+  "pt-BR": "Digite uma palavra",
+  "zh-Hans": "输入一个词",
+  "zh-Hant": "輸入一個詞"
+ },
  "Type it": {
   "de": "Tippe sie ein",
   "es": "Escríbela",
@@ -5367,6 +7668,19 @@
   "pt-BR": "Digite em uma linha: o quê, quando, #projeto, !prioridade",
   "zh-Hans": "一行输入：做什么、何时、#项目、!优先级",
   "zh-Hant": "一行輸入：做什麼、何時、#專案、!優先順序"
+ },
+ "Type items in one line — they sort themselves": {
+  "de": "Tippe Einträge in eine Zeile – sie sortieren sich selbst",
+  "es": "Escribe los artículos en una línea: se ordenan solos",
+  "fr": "Tapez les articles sur une ligne – ils se trient tout seuls",
+  "it": "Scrivi le voci in una riga: si ordinano da sole",
+  "ja": "項目を1行で入力――自動で振り分けられる",
+  "ko": "항목을 한 줄로 입력 – 알아서 분류됩니다",
+  "nl": "Typ onderdelen op één regel – ze sorteren zichzelf",
+  "pl": "Wpisz pozycje w jednym wierszu – same się posortują",
+  "pt-BR": "Digite os itens numa linha: eles se organizam sozinhos",
+  "zh-Hans": "在一行里输入各项——它们会自动归类",
+  "zh-Hant": "在一行裡輸入各項——它們會自動歸類"
  },
  "Type the day the way you'd say it": {
   "de": "Gib den Tag ein, wie du ihn sagen würdest",
@@ -5406,6 +7720,32 @@
   "pt-BR": "Digite suas notas durante a reunião",
   "zh-Hans": "会议进行时输入你的笔记",
   "zh-Hant": "會議進行時輸入你的筆記"
+ },
+ "Type — checkboxes, lists, a heading": {
+  "de": "Tippen — Checkboxen, Listen, eine Überschrift",
+  "es": "Escribe — casillas, listas, un título",
+  "fr": "Tapez — cases à cocher, listes, un titre",
+  "it": "Scrivi — caselle, elenchi, un titolo",
+  "ja": "入力 — チェックボックス、リスト、見出し",
+  "ko": "입력 — 체크박스, 목록, 제목",
+  "nl": "Typ — vinkjes, lijsten, een kop",
+  "pl": "Pisz — pola wyboru, listy, nagłówek",
+  "pt-BR": "Digite — caixas de seleção, listas, um título",
+  "zh-Hans": "打字 — 复选框、列表、标题",
+  "zh-Hant": "打字 — 核取方塊、列表、標題"
+ },
+ "Typed words, right where the ink was": {
+  "de": "Getippte Wörter, genau dort, wo die Tinte war",
+  "es": "Palabras escritas, justo donde estaba la tinta",
+  "fr": "Des mots tapés, là où était l’encre",
+  "it": "Parole digitate, proprio dove c’era l’inchiostro",
+  "ja": "入力された文字が、インクのあった場所に",
+  "ko": "입력된 글자가 잉크가 있던 바로 그 자리에",
+  "nl": "Getypte woorden, precies waar de inkt stond",
+  "pl": "Wpisane słowa, dokładnie tam, gdzie był atrament",
+  "pt-BR": "Palavras digitadas, bem onde estava a tinta",
+  "zh-Hans": "打好的文字，就在墨迹原来的位置",
+  "zh-Hant": "打好的文字，就在墨跡原本的位置"
  },
  "Under Depends On, click Add": {
   "de": "Klicke unter „Abhängig von“ auf „Hinzufügen“",
@@ -5511,6 +7851,19 @@
   "zh-Hans": "近看，一次一个分支",
   "zh-Hant": "近看，一次一個分支"
  },
+ "Up to three goals for the year": {
+  "de": "Bis zu drei Ziele für das Jahr",
+  "es": "Hasta tres objetivos para el año",
+  "fr": "Jusqu’à trois objectifs pour l’année",
+  "it": "Fino a tre obiettivi per l’anno",
+  "ja": "1年の目標を最大3つ",
+  "ko": "한 해의 목표 최대 3개",
+  "nl": "Tot drie doelen voor het jaar",
+  "pl": "Do trzech celów na rok",
+  "pt-BR": "Até três metas para o ano",
+  "zh-Hans": "一年最多三个目标",
+  "zh-Hant": "一年最多三個目標"
+ },
  "Upcoming looks ahead…": {
   "de": "„Anstehend“ blickt voraus …",
   "es": "Próximos mira hacia adelante…",
@@ -5523,6 +7876,19 @@
   "pt-BR": "Em breve olha adiante…",
   "zh-Hans": "“即将到来”往前看…",
   "zh-Hant": "「即將到來」往前看…"
+ },
+ "View › Sync Now (⌘R)": {
+  "de": "Ansicht › Jetzt synchronisieren (⌘R)",
+  "es": "Visualización › Sincronizar ahora (⌘R)",
+  "fr": "Présentation › Synchroniser maintenant (⌘R)",
+  "it": "Vista › Sincronizza ora (⌘R)",
+  "ja": "表示 › 今すぐ同期（⌘R）",
+  "ko": "보기 › 지금 동기화(⌘R)",
+  "nl": "Weergave › Synchroniseer nu (⌘R)",
+  "pl": "Widok › Synchronizuj teraz (⌘R)",
+  "pt-BR": "Visualizar › Sincronizar Agora (⌘R)",
+  "zh-Hans": "显示 › 立即同步（⌘R）",
+  "zh-Hant": "顯示方式 › 立即同步（⌘R）"
  },
  "View › Toggle Appearance (⌘L)": {
   "de": "Ansicht › Erscheinungsbild wechseln (⌘L)",
@@ -5654,6 +8020,19 @@
   "zh-Hans": "想要恢复时…",
   "zh-Hant": "想要恢復時…"
  },
+ "Where the audio goes — said under Start Recording": {
+  "de": "Wohin der Ton geht – steht unter „Aufnahme starten“",
+  "es": "Adónde va el audio: lo dice bajo Empezar a grabar",
+  "fr": "Où va l’audio – indiqué sous Démarrer l’enregistrement",
+  "it": "Dove va l’audio: è scritto sotto Avvia registrazione",
+  "ja": "音声の行き先――「録音を開始」の下に表示",
+  "ko": "오디오가 가는 곳 – '녹음 시작' 아래에 표시",
+  "nl": "Waar het geluid heen gaat – staat onder 'Start opname'",
+  "pl": "Dokąd trafia dźwięk – napisane pod Rozpocznij nagrywanie",
+  "pt-BR": "Para onde vai o áudio: está escrito abaixo de Iniciar gravação",
+  "zh-Hans": "音频去向——写在“开始录音”下方",
+  "zh-Hant": "音訊去向——寫在「開始錄音」下方"
+ },
  "Where the hours went": {
   "de": "Wohin die Stunden gingen",
   "es": "En qué se fueron las horas",
@@ -5666,6 +8045,45 @@
   "pt-BR": "Para onde foram as horas",
   "zh-Hans": "时间都花在了哪里",
   "zh-Hant": "時間都花在了哪裡"
+ },
+ "Who does what, by when — proposed as tasks": {
+  "de": "Wer was bis wann macht – als Aufgaben vorgeschlagen",
+  "es": "Quién hace qué y para cuándo, propuesto como tareas",
+  "fr": "Qui fait quoi, et pour quand – proposé sous forme de tâches",
+  "it": "Chi fa cosa, entro quando: proposto come attività",
+  "ja": "誰が何をいつまでに――タスクとして提案",
+  "ko": "누가 무엇을 언제까지 – 작업으로 제안",
+  "nl": "Wie doet wat, wanneer – voorgesteld als taken",
+  "pl": "Kto co robi i do kiedy – zaproponowane jako zadania",
+  "pt-BR": "Quem faz o quê, até quando: proposto como tarefas",
+  "zh-Hans": "谁做什么、何时完成——以任务形式提出",
+  "zh-Hant": "誰做什麼、何時完成——以任務形式提出"
+ },
+ "Words inside Word, Excel and PowerPoint files are found": {
+  "de": "Wörter in Word-, Excel- und PowerPoint-Dateien werden gefunden",
+  "es": "Se encuentran las palabras dentro de archivos de Word, Excel y PowerPoint",
+  "fr": "Les mots contenus dans les fichiers Word, Excel et PowerPoint sont trouvés",
+  "it": "Si trovano le parole dentro i file Word, Excel e PowerPoint",
+  "ja": "Word、Excel、PowerPointファイル内の言葉も検索される",
+  "ko": "Word, Excel, PowerPoint 파일 속 단어도 검색됩니다",
+  "nl": "Woorden in Word-, Excel- en PowerPoint-bestanden worden gevonden",
+  "pl": "Słowa w plikach Worda, Excela i PowerPointa są wyszukiwane",
+  "pt-BR": "Palavras dentro de arquivos do Word, Excel e PowerPoint são encontradas",
+  "zh-Hans": "Word、Excel 和 PowerPoint 文件里的文字都能被搜到",
+  "zh-Hant": "Word、Excel 和 PowerPoint 檔案裡的文字都能被搜尋到"
+ },
+ "Wrong one? Undo in the banner": {
+  "de": "Die falsche? Widerrufen im Banner",
+  "es": "¿Era otra? Deshacer en el aviso",
+  "fr": "La mauvaise ? Annuler dans la bannière",
+  "it": "Quella sbagliata? Annulla nel banner",
+  "ja": "間違えた？ バナーの「取り消す」",
+  "ko": "잘못 체크했나요? 배너의 실행 취소",
+  "nl": "De verkeerde? Herstel in de melding",
+  "pl": "Nie to? Cofnij na banerze",
+  "pt-BR": "Era outra? Desfazer no aviso",
+  "zh-Hans": "勾错了？点横幅中的“撤销”",
+  "zh-Hant": "勾錯了？點橫幅中的「還原」"
  },
  "Your canvas — add anything from the bar": {
   "de": "Dein Canvas — füge über die Leiste alles hinzu",
@@ -5731,6 +8149,19 @@
   "pt-BR": "Ajustar à tela: tudo à vista",
   "zh-Hans": "“缩放至适合大小”：全部尽收眼底",
   "zh-Hant": "「縮放至適當大小」：全部盡收眼底"
+ },
+ "…1.5×": {
+  "de": "… 1,5×",
+  "es": "… 1,5×",
+  "fr": "… 1,5×",
+  "it": "… 1,5×",
+  "ja": "…1.5×",
+  "ko": "… 1.5×",
+  "nl": "… 1,5×",
+  "pl": "… 1,5×",
+  "pt-BR": "… 1,5×",
+  "zh-Hans": "……1.5×",
+  "zh-Hant": "……1.5×"
  },
  "…Gantt…": {
   "de": "…Gantt…",
@@ -5901,6 +8332,32 @@
   "zh-Hans": "…移到“某天”",
   "zh-Hant": "…移到「某天」"
  },
+ "…Plan › Show Plan Bars": {
+  "de": "…Plan › Planbalken anzeigen",
+  "es": "…Plan › Mostrar barras del plan",
+  "fr": "…Plan › Afficher les barres du plan",
+  "it": "…Piano › Mostra barre del piano",
+  "ja": "…計画 › 計画バーを表示",
+  "ko": "…계획 › 계획 막대 보기",
+  "nl": "…Plan › Planbalken tonen",
+  "pl": "…Plan › Pokaż paski planu",
+  "pt-BR": "…Plano › Mostrar barras do plano",
+  "zh-Hans": "……计划 › 显示计划条",
+  "zh-Hant": "……計畫 › 顯示計畫條"
+ },
+ "…Plan › Show Plan Bars — on since Save": {
+  "de": "…Plan › Planbalken anzeigen – seit dem Sichern an",
+  "es": "…Plan › Mostrar barras del plan: activado desde que guardaste",
+  "fr": "…Plan › Afficher les barres du plan — activé depuis l’enregistrement",
+  "it": "…Piano › Mostra barre del piano: attivo dal salvataggio",
+  "ja": "…計画 › 計画バーを表示 — 保存した時からオン",
+  "ko": "…계획 › 계획 막대 보기 — 저장한 뒤로 켜져 있어요",
+  "nl": "…Plan › Planbalken tonen – aan sinds het bewaren",
+  "pl": "…Plan › Pokaż paski planu — włączone od zapisania",
+  "pt-BR": "…Plano › Mostrar barras do plano — ativado desde que você salvou",
+  "zh-Hans": "……计划 › 显示计划条——保存后已打开",
+  "zh-Hant": "……計畫 › 顯示計畫條——儲存後已開啟"
+ },
  "…Remove from Plan — only the time block goes; the task itself is kept": {
   "de": "…Aus dem Plan entfernen — nur der Zeitblock verschwindet, die Aufgabe selbst bleibt",
   "es": "…Quitar del plan — solo se va el bloque de tiempo; la tarea se conserva",
@@ -5978,6 +8435,19 @@
   "pt-BR": "…A fazer",
   "zh-Hans": "…待办",
   "zh-Hant": "…待辦"
+ },
+ "…Trim cuts it — Undo Trim puts it back": {
+  "de": "… „Kürzen“ schneidet sie heraus – „Kürzen widerrufen“ holt sie zurück",
+  "es": "… Recortar lo quita; Deshacer recorte lo devuelve",
+  "fr": "… Couper le retire – Annuler la coupure le remet",
+  "it": "… Taglia lo elimina, Annulla taglio lo rimette",
+  "ja": "…「カット」で取り除き、「カットを取り消す」で元に戻す",
+  "ko": "… '자르기'로 없애고, '자르기 실행 취소'로 되돌립니다",
+  "nl": "… Inkorten knipt die eruit – Inkorten ongedaan maken zet hem terug",
+  "pl": "… Wytnij ją usuwa – Cofnij wycięcie ją przywraca",
+  "pt-BR": "… Cortar o remove; Desfazer corte o devolve",
+  "zh-Hans": "……“剪除”去掉它，“撤销剪除”再放回来",
+  "zh-Hant": "……「剪除」移除它，「復原剪除」再放回來"
  },
  "…Weekly Digest": {
   "de": "…Wochenübersicht",
@@ -6160,6 +8630,19 @@
   "pt-BR": "…e escolha onde ela fica",
   "zh-Hans": "…然后选取它该去的地方",
   "zh-Hant": "…然後選擇它該去的地方"
+ },
+ "…and plays from that moment": {
+  "de": "… und spielt ab diesem Moment",
+  "es": "… y reproduce desde ese momento",
+  "fr": "… et lit à partir de ce moment",
+  "it": "… e riproduce da quel momento",
+  "ja": "…その時点から再生",
+  "ko": "… 그 순간부터 재생",
+  "nl": "… en speelt af vanaf dat moment",
+  "pl": "… i odtwarza od tego momentu",
+  "pt-BR": "… e toca a partir daquele momento",
+  "zh-Hans": "……并从那一刻开始播放",
+  "zh-Hant": "……並從那一刻開始播放"
  },
  "…and the milestone that would slip at this pace": {
   "de": "…und der Meilenstein, der bei diesem Tempo rutschen würde",
@@ -6434,6 +8917,19 @@
   "zh-Hans": "…找到了，不管它在哪个项目里",
   "zh-Hant": "…找到了，不論它在哪個專案裡"
  },
+ "…in a block beside it": {
+  "de": "… in einem Blatt daneben",
+  "es": "… en una hoja al lado",
+  "fr": "… dans une page à côté",
+  "it": "… in un foglio accanto",
+  "ja": "…隣のページに",
+  "ko": "…옆 페이지에",
+  "nl": "… in een blad ernaast",
+  "pl": "… na kartce obok",
+  "pt-BR": "… em uma folha ao lado",
+  "zh-Hans": "…放在旁边的一页里",
+  "zh-Hant": "…放在旁邊的一頁裡"
+ },
  "…in date order": {
   "de": "…nach Datum sortiert",
   "es": "…por orden de fecha",
@@ -6524,6 +9020,32 @@
   "pt-BR": "…ou Novo projeto bem aqui (⇧⌘P)",
   "zh-Hans": "…或直接点这里的 新建项目 (⇧⌘P)",
   "zh-Hant": "…或直接點這裡的 新增專案 (⇧⌘P)"
+ },
+ "…or everything again": {
+  "de": "… oder wieder alles",
+  "es": "… o todo otra vez",
+  "fr": "… ou de nouveau tout",
+  "it": "… o di nuovo tutto",
+  "ja": "…またはもう一度すべて",
+  "ko": "… 또는 다시 전체",
+  "nl": "… of weer alles",
+  "pl": "… albo znowu wszystko",
+  "pt-BR": "… ou tudo de novo",
+  "zh-Hans": "……或再次显示全部",
+  "zh-Hant": "……或再次顯示全部"
+ },
+ "…or something already in the Library": {
+  "de": "… oder etwas, das schon in der Bibliothek ist",
+  "es": "… o algo que ya está en la Biblioteca",
+  "fr": "… ou quelque chose déjà dans la Bibliothèque",
+  "it": "… o qualcosa che è già nella Libreria",
+  "ja": "…またはライブラリにあるもの",
+  "ko": "…또는 라이브러리에 이미 있는 것",
+  "nl": "… of iets wat al in de Bibliotheek staat",
+  "pl": "… albo coś, co już jest w Bibliotece",
+  "pt-BR": "… ou algo que já está na Biblioteca",
+  "zh-Hans": "…或资料库中已有的内容",
+  "zh-Hant": "…或資料庫中已有的內容"
  },
  "…pick a priority…": {
   "de": "…wähle eine Priorität…",
@@ -6694,6 +9216,19 @@
   "zh-Hans": "…三个",
   "zh-Hant": "…三個"
  },
+ "…today's dates are kept": {
+  "de": "… die heutigen Termine bleiben erhalten",
+  "es": "… se conservan las fechas de hoy",
+  "fr": "… les dates d’aujourd’hui sont conservées",
+  "it": "… le date di oggi restano salvate",
+  "ja": "…今日の日付が残ります",
+  "ko": "…오늘의 날짜가 그대로 남습니다",
+  "nl": "… de data van vandaag blijven bewaard",
+  "pl": "… dzisiejsze daty zostają zachowane",
+  "pt-BR": "… as datas de hoje ficam guardadas",
+  "zh-Hans": "…今天的日期会保留下来",
+  "zh-Hant": "…今天的日期會保留下來"
+ },
  "…two…": {
   "de": "…zwei …",
   "es": "…dos…",
@@ -6719,6 +9254,32 @@
   "pt-BR": "…o que vence hoje…",
   "zh-Hans": "…今天到期的…",
   "zh-Hant": "…今天到期的…"
+ },
+ "…with every project, tag and note the copies had": {
+  "de": "… mit jedem Projekt, Tag und jeder Notiz der Kopien",
+  "es": "… con cada proyecto, etiqueta y nota que tenían las copias",
+  "fr": "… avec chaque projet, tag et note qu’avaient les copies",
+  "it": "… con ogni progetto, tag e nota che avevano le copie",
+  "ja": "…コピーにあったプロジェクト、タグ、メモもすべて引き継ぐ",
+  "ko": "… 사본들에 있던 프로젝트, 태그, 메모를 모두 함께",
+  "nl": "… met elk project, elke tag en notitie die de kopieën hadden",
+  "pl": "… z każdym projektem, tagiem i notatką, które miały kopie",
+  "pt-BR": "… com cada projeto, etiqueta e nota que as cópias tinham",
+  "zh-Hans": "……连同各份所带的每个项目、标签和笔记",
+  "zh-Hant": "……連同各份所帶的每個專案、標籤和筆記"
+ },
+ "…written under the transcript": {
+  "de": "… unter das Transkript geschrieben",
+  "es": "… escrito debajo de la transcripción",
+  "fr": "… écrit sous la transcription",
+  "it": "… scritto sotto la trascrizione",
+  "ja": "…文字起こしの下に書き込まれる",
+  "ko": "… 받아쓰기 아래에 작성됨",
+  "nl": "… onder de transcriptie geschreven",
+  "pl": "… zapisane pod transkrypcją",
+  "pt-BR": "… escrito abaixo da transcrição",
+  "zh-Hans": "……写在转写内容下方",
+  "zh-Hant": "……寫在轉寫內容下方"
  },
  "⋯ More Tools: tables, code, equations": {
   "de": "⋯ „Weitere Werkzeuge“: Tabellen, Code, Formeln",
@@ -6746,6 +9307,32 @@
   "zh-Hans": "按住 ⌘ 点按每个要更改的任务",
   "zh-Hant": "按住 ⌘ 點按每個要變更的任務"
  },
+ "⌘-click the others": {
+  "de": "⌘-Klick auf die anderen",
+  "es": "⌘-clic en los demás",
+  "fr": "⌘-clic sur les autres",
+  "it": "⌘-clic sugli altri",
+  "ja": "ほかの項目を⌘-クリック",
+  "ko": "나머지를 ⌘-클릭",
+  "nl": "⌘-klik op de andere",
+  "pl": "⌘-kliknij pozostałe",
+  "pt-BR": "⌘-clique nos outros",
+  "zh-Hans": "按住 ⌘ 点按其他条目",
+  "zh-Hant": "按住 ⌘ 點一下其他項目"
+ },
+ "⌘K — the command palette": {
+  "de": "⌘K — die Befehlspalette",
+  "es": "⌘K — la paleta de comandos",
+  "fr": "⌘K — la palette de commandes",
+  "it": "⌘K — la palette dei comandi",
+  "ja": "⌘K — コマンドパレット",
+  "ko": "⌘K — 명령 팔레트",
+  "nl": "⌘K — het opdrachtenpalet",
+  "pl": "⌘K — paleta poleceń",
+  "pt-BR": "⌘K — a paleta de comandos",
+  "zh-Hans": "⌘K — 命令面板",
+  "zh-Hant": "⌘K — 指令面板"
+ },
  "⌘N — New Task": {
   "de": "⌘N – Neue Aufgabe",
   "es": "⌘N — Nueva tarea",
@@ -6759,6 +9346,32 @@
   "zh-Hans": "⌘N — 新任务",
   "zh-Hant": "⌘N — 新任務"
  },
+ "⌘Z undoes it": {
+  "de": "⌘Z macht es rückgängig",
+  "es": "⌘Z lo deshace",
+  "fr": "⌘Z l’annule",
+  "it": "⌘Z annulla",
+  "ja": "⌘Zで取り消し",
+  "ko": "⌘Z로 실행 취소",
+  "nl": "⌘Z maakt het ongedaan",
+  "pl": "⌘Z cofa",
+  "pt-BR": "⌘Z desfaz",
+  "zh-Hans": "⌘Z 即可撤销",
+  "zh-Hant": "⌘Z 即可還原"
+ },
+ "▶ plays the recording from that line": {
+  "de": "▶ spielt die Aufnahme ab dieser Zeile ab",
+  "es": "▶ reproduce la grabación desde esa línea",
+  "fr": "▶ lit l’enregistrement à partir de cette ligne",
+  "it": "▶ riproduce la registrazione da quella riga",
+  "ja": "▶でその行から録音を再生",
+  "ko": "▶로 그 줄부터 녹음 재생",
+  "nl": "▶ speelt de opname af vanaf die regel",
+  "pl": "▶ odtwarza nagranie od tego wiersza",
+  "pt-BR": "▶ reproduz a gravação a partir daquela linha",
+  "zh-Hans": "▶ 从那一行开始播放录音",
+  "zh-Hant": "▶ 從那一行開始播放錄音"
+ },
  "✓ — done": {
   "de": "✓ — erledigt",
   "es": "✓ — completada",
@@ -6771,5 +9384,96 @@
   "pt-BR": "✓ — concluída",
   "zh-Hans": "✓ — 已完成",
   "zh-Hant": "✓ — 已完成"
+ },
+ "✨ After the Session": {
+  "de": "✨ Nach der Sitzung",
+  "es": "✨ Después de la sesión",
+  "fr": "✨ Après la séance",
+  "it": "✨ Dopo la sessione",
+  "ja": "✨ セッション後",
+  "ko": "✨ 세션 후",
+  "nl": "✨ Na de sessie",
+  "pl": "✨ Po sesji",
+  "pt-BR": "✨ Depois da sessão",
+  "zh-Hans": "✨ 会后",
+  "zh-Hant": "✨ 會後"
+ },
+ "✨ After the Session › Trim Silence…": {
+  "de": "✨ Nach der Sitzung › Stille kürzen …",
+  "es": "✨ Después de la sesión › Recortar silencios…",
+  "fr": "✨ Après la séance › Couper les silences…",
+  "it": "✨ Dopo la sessione › Taglia silenzi…",
+  "ja": "✨ セッション後 › 無音部分をカット…",
+  "ko": "✨ 세션 후 › 무음 구간 자르기…",
+  "nl": "✨ Na de sessie › Stilte inkorten…",
+  "pl": "✨ Po sesji › Wytnij ciszę…",
+  "pt-BR": "✨ Depois da sessão › Cortar silêncios…",
+  "zh-Hans": "✨ 会后 › 剪除静音…",
+  "zh-Hant": "✨ 會後 › 剪除靜音…"
+ },
+ "✨ Summarize Notes": {
+  "de": "✨ Notizen zusammenfassen",
+  "es": "✨ Resumir notas",
+  "fr": "✨ Résumer les notes",
+  "it": "✨ Riassumi appunti",
+  "ja": "✨ ノートを要約",
+  "ko": "✨ 노트 요약하기",
+  "nl": "✨ Notities samenvatten",
+  "pl": "✨ Podsumuj notatki",
+  "pt-BR": "✨ Resumir notas",
+  "zh-Hans": "✨ 总结笔记",
+  "zh-Hant": "✨ 總結筆記"
+ },
+ "✨ — a summary, with the pages it came from": {
+  "de": "✨ – eine Zusammenfassung mit den Seiten, aus denen sie stammt",
+  "es": "✨: un resumen, con las páginas de las que sale",
+  "fr": "✨ – un résumé, avec les pages d’où il vient",
+  "it": "✨: un riassunto, con le pagine da cui proviene",
+  "ja": "✨――要約と、その元になったページ",
+  "ko": "✨ – 요약과 그 근거가 된 페이지",
+  "nl": "✨ – een samenvatting, met de pagina's waar die vandaan komt",
+  "pl": "✨ – podsumowanie, ze stronami, z których pochodzi",
+  "pt-BR": "✨: um resumo, com as páginas de onde veio",
+  "zh-Hans": "✨——一份总结，附上它出自的页码",
+  "zh-Hant": "✨——一份總結，附上它出自的頁碼"
+ },
+ "📖 The Guide: every entry, area by area": {
+  "de": "📖 Der Leitfaden: jeder Eintrag, Bereich für Bereich",
+  "es": "📖 La guía: cada entrada, área por área",
+  "fr": "📖 Le guide : chaque fiche, domaine par domaine",
+  "it": "📖 La guida: ogni voce, area per area",
+  "ja": "📖 ガイド：すべての項目を分野ごとに",
+  "ko": "📖 가이드: 모든 항목을 영역별로",
+  "nl": "📖 De gids: elk onderwerp, gebied voor gebied",
+  "pl": "📖 Przewodnik: każdy wpis, obszar po obszarze",
+  "pt-BR": "📖 O guia: cada item, área por área",
+  "zh-Hans": "📖 指南：每个条目，按领域排列",
+  "zh-Hant": "📖 指南：每個條目，依領域排列"
+ },
+ "🔍 Search (⌘F)": {
+  "de": "🔍 Suchen (⌘F)",
+  "es": "🔍 Buscar (⌘F)",
+  "fr": "🔍 Rechercher (⌘F)",
+  "it": "🔍 Cerca (⌘F)",
+  "ja": "🔍 検索 (⌘F)",
+  "ko": "🔍 검색(⌘F)",
+  "nl": "🔍 Zoek (⌘F)",
+  "pl": "🔍 Szukaj (⌘F)",
+  "pt-BR": "🔍 Buscar (⌘F)",
+  "zh-Hans": "🔍 搜索（⌘F）",
+  "zh-Hant": "🔍 搜尋（⌘F）"
+ },
+ "🖼+ — a photo, a file, a link…": {
+  "de": "🖼+ — ein Foto, eine Datei, ein Link …",
+  "es": "🖼+ — una foto, un archivo, un enlace…",
+  "fr": "🖼+ — une photo, un fichier, un lien…",
+  "it": "🖼+ — una foto, un file, un link…",
+  "ja": "🖼+ — 写真、ファイル、リンク…",
+  "ko": "🖼+ — 사진, 파일, 링크…",
+  "nl": "🖼+ — een foto, een bestand, een link…",
+  "pl": "🖼+ — zdjęcie, plik, link…",
+  "pt-BR": "🖼+ — uma foto, um arquivo, um link…",
+  "zh-Hans": "🖼+ — 照片、文件、链接…",
+  "zh-Hant": "🖼+ — 照片、檔案、連結…"
  }
 }
